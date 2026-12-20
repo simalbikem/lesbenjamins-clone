@@ -34,8 +34,8 @@ watch(() => route.fullPath, () => {
 </template>
 
 <style scoped>
-.mobile-menu__top { display: block; padding: var(--space-4) 0; border-bottom: 1px solid var(--color-border); font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; }
+.mobile-menu__top { display: block; padding: var(--space-4) 0; border-bottom: 1px solid var(--color-border); font-size: 17px; font-weight: 500; }
 .mobile-menu__list, .mobile-menu__sublist { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-2); }
-.mobile-menu__link { font-weight: 600; text-transform: uppercase; font-size: 12px; }
+.mobile-menu__link { font-weight: 600; font-size: 14px; }
 .mobile-menu__sublist { padding: var(--space-2) 0 var(--space-2) var(--space-4); }
 </style>

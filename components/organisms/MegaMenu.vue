@@ -43,19 +43,19 @@ watch(() => route.fullPath, () => { openIndex.value = null })
 </template>
 
 <style scoped>
-.mega-menu__list { display: flex; gap: var(--space-6); list-style: none; margin: 0; padding: 0; }
-.mega-menu__link { display: block; padding: 22px 0; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; }
+.mega-menu__list { display: flex; gap: 15px; list-style: none; margin: 0; padding: 0; }
+.mega-menu__link { display: block; padding: 22px 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap; }
 .mega-menu__link:hover, .mega-menu__link.router-link-active { text-decoration: underline; text-underline-offset: 6px; }
-.mega-menu__link--sale { color: var(--color-sale); }
-.mega-menu__panel { position: absolute; left: 0; right: 0; top: 100%; background: #fff; border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border); z-index: 50; }
-.mega-menu__columns { display: flex; gap: 64px; max-width: var(--container); margin: 0 auto; padding: var(--space-8) var(--space-8); }
-.mega-menu__heading { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; }
+.mega-menu__link--sale { color: var(--color-sale); font-weight: 700; }
+.mega-menu__panel { color: var(--color-text); position: absolute; left: 0; right: 0; top: 100%; background: #fff; border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border); z-index: 50; }
+.mega-menu__columns { display: flex; gap: 64px;  padding: 36px 28px 48px; }
+.mega-menu__heading { font-size: 16px; font-weight: 600; }
 .mega-menu__sublist { list-style: none; margin: var(--space-3) 0 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-2); }
-.mega-menu__sublink { font-size: 13px; color: #444; }
+.mega-menu__sublink { font-size: 15px; color: #444; }
 .mega-menu__sublink:hover { color: var(--color-text); text-decoration: underline; }
 /* Narrow desktops: keep the menu clear of the centered logo. */
-@media (max-width: 1279px) {
-  .mega-menu__list { gap: var(--space-3); }
-  .mega-menu__link { font-size: 11px; letter-spacing: 0.04em; }
+@media (max-width: 1199px) {
+  .mega-menu__list { gap: 10px; }
+  .mega-menu__link { font-size: 12px; letter-spacing: 0; }
 }
 </style>
