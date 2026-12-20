@@ -3,6 +3,7 @@
 import type { CheckoutStep } from '~/types'
 
 // layout: false because this page fills the checkout layout's named slots itself.
+// The template wraps NuxtLayout in a div: the page transition needs one element root.
 definePageMeta({ layout: false, middleware: 'auth' })
 useSeoMeta({ title: 'Checkout', description: 'Complete your order.', robots: 'noindex' })
 
@@ -19,13 +20,15 @@ const isSuccess = computed(() => current.value === 'success')
 </script>
 
 <template>
-  <NuxtLayout name="checkout">
-    <template v-if="!isSuccess" #steps>
-      <StepIndicator :steps="steps" :current="current" />
-    </template>
-    <NuxtPage />
-    <template v-if="!isSuccess" #summary>
-      <CheckoutSummary :shipping-cost="checkout.shippingCost" />
-    </template>
-  </NuxtLayout>
+  <div class="checkout-page">
+    <NuxtLayout name="checkout">
+      <template v-if="!isSuccess" #steps>
+        <StepIndicator :steps="steps" :current="current" />
+      </template>
+      <NuxtPage />
+      <template v-if="!isSuccess" #summary>
+        <CheckoutSummary :shipping-cost="checkout.shippingCost" />
+      </template>
+    </NuxtLayout>
+  </div>
 </template>
