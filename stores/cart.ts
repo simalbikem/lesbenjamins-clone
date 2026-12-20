@@ -1,8 +1,9 @@
 /**
- * Cart state. Kept in localStorage for guests; synced to Firestore
- * for signed in users (added with the Firebase integration).
+ * Cart state. Kept in localStorage for guests and synced to the
+ * Firestore "carts" collection (one document per user) after login.
  */
 import { defineStore } from 'pinia'
+import { doc, getDoc, setDoc } from 'firebase/firestore'
 import type { CartItem, Product, ProductVariant } from '~/types'
 
 const STORAGE_KEY = 'lb-cart'
@@ -11,6 +12,8 @@ export const FREE_SHIPPING_THRESHOLD = 100
 export const useCartStore = defineStore('cart', () => {
   const items = ref<CartItem[]>([])
   const hydrated = ref(false)
+  /** Set while a user is signed in; changes are then saved to Firestore carts/{uid}. */
+  const remoteUid = ref<string | null>(null)
 
   const count = computed(() => items.value.reduce((sum, i) => sum + i.quantity, 0))
   const subtotal = computed(() => items.value.reduce((sum, i) => sum + i.unitPrice * i.quantity, 0))
@@ -18,7 +21,34 @@ export const useCartStore = defineStore('cart', () => {
   const remainingForFreeShipping = computed(() => Math.max(0, FREE_SHIPPING_THRESHOLD - subtotal.value))
 
   function persist(): void {
-    if (import.meta.client) localStorage.setItem(STORAGE_KEY, JSON.stringify(items.value))
+    if (!import.meta.client) return
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(items.value))
+    if (remoteUid.value) void saveRemote(remoteUid.value)
+  }
+
+  async function saveRemote(uid: string): Promise<void> {
+    const { db } = useFirebase().services()
+    await setDoc(doc(db, 'carts', uid), { items: items.value, updatedAt: new Date().toISOString() })
+  }
+
+  /**
+   * Called after login: merges the guest cart into the saved cart,
+   * then keeps Firestore up to date. Called with null after logout.
+   */
+  async function attachUser(uid: string | null): Promise<void> {
+    remoteUid.value = uid
+    if (!uid) return
+    const { db } = useFirebase().services()
+    const snapshot = await getDoc(doc(db, 'carts', uid))
+    const remote = snapshot.exists() ? ((snapshot.data().items ?? []) as CartItem[]) : []
+    const merged = [...remote]
+    for (const local of items.value) {
+      const existing = merged.find((i) => i.variantId === local.variantId)
+      if (existing) existing.quantity = Math.max(existing.quantity, local.quantity)
+      else merged.push(local)
+    }
+    items.value = merged
+    persist()
   }
 
   /** Reads the saved cart. Call on the client only, after hydration. */
@@ -73,8 +103,15 @@ export const useCartStore = defineStore('cart', () => {
     persist()
   }
 
+  /** Clears the local copy only (used on logout so the next guest starts empty). */
+  function resetLocal(): void {
+    remoteUid.value = null
+    items.value = []
+    if (import.meta.client) localStorage.removeItem(STORAGE_KEY)
+  }
+
   return {
     items, hydrated, count, subtotal, isEmpty, remainingForFreeShipping,
-    load, add, updateQuantity, remove, clear,
+    load, add, updateQuantity, remove, clear, attachUser, resetLocal,
   }
 })
