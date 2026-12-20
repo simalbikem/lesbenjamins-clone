@@ -35,6 +35,57 @@ npx vue-tsc --noEmit
 Without Firebase values in `.env` the store still works (catalog, cart, wishlist in
 localStorage). Account, order and review features show a "Firebase is not configured" message.
 
+## Firebase setup
+
+1. Create a project in the [Firebase console](https://console.firebase.google.com).
+2. Authentication: enable the **Email/Password** provider.
+3. Firestore: create a database, then publish the rules from `firestore.rules`
+   (and the indexes from `firestore.indexes.json`, or click the link Firestore shows on the first query).
+4. Project settings > Your apps > Web app: copy the config values into `.env`.
+5. Test user: register on `/account/register` (for example `test@lbclone.dev` / `password1`),
+   then place an order to create a sample order.
+
+Firestore collections: `users` (with `addresses` subcollection), `carts`, `favorites`, `orders`, `reviews`.
+
+### Local emulators (no cloud project needed)
+
+Needs Java 11 or newer.
+
+```bash
+npm run emulators                      # Auth on :9099, Firestore on :8080, uses firestore.rules
+# in .env: NUXT_PUBLIC_FIREBASE_EMULATOR=true and any non-empty API key / project id demo-lb-clone
+```
+
+## Tests
+
+```bash
+npm run emulators   # terminal 1
+npm run api         # terminal 2
+npm run dev         # terminal 3 (with emulator settings in .env)
+npm run test:e2e    # register -> cart -> checkout -> order -> review -> logout -> login
+```
+
+The end to end test uses `playwright-core` with a local Chrome (`CHROME_PATH` to override the path)
+and saves a screenshot of every step to `tests/screenshots/`.
+
+## Requirement checklist
+
+| Requirement | Minimum | This project |
+|-------------|---------|--------------|
+| Pages (`pages/`) | 15 | 26 route files + `error.vue` |
+| Layouts | 4 | 4 (default, auth, checkout, account) |
+| Atoms / molecules / organisms | 15 / 12 / 8 | 18 / 22 / 25 |
+| Pinia stores | 5 | 9 (auth, cart, favorites, catalog, ui, reviews, addresses, orders, checkout) |
+| Composables | 6 | 6 (useApi, useToast, useDebounce, useProductListing, useFirebase, useFormValidation) |
+| Route middleware | 3 | 4 (auth, guest, cart-not-empty, checkout-step) |
+| Dynamic / nested routes | 4 | 5 dynamic + nested checkout |
+| Express endpoints | 12 | 18 (2 with filter, sort and paging) |
+| Firestore collections | 4 | 5 + addresses subcollection |
+| Render modes | SSR 6, SSG 4, CSR 2 | SSR 7, SSG 4 (7 URLs), CSR 15 |
+| TypeScript types | 12 | 30+ in `types/` |
+| Validated forms | 4 | 7 (login, register, reset, address, payment, profile, contact, review) |
+| Sample data | 100 products, 10 categories, 8 brands | 120 / 13 / 8 |
+
 ## Folder structure
 
 ```
@@ -79,9 +130,12 @@ Base URL: `http://localhost:3001/api`. All responses use `{ data, meta? }`, erro
 
 | Mode | Routes | Why |
 |------|--------|-----|
-| SSR  | `/`, `/collections/**`, `/products/**`, `/search`, `/collabs/**`, `/sale` | SEO and fast first paint, content changes often |
-| SSG  | `/pages/about`, `/pages/contact`, `/pages/faq`, `/policies/*` (4) | Rarely changing, HTML generated at build time |
-| CSR  | `/cart`, `/checkout/**`, `/account/**` | User specific and behind login, no SEO needed |
+| SSR  | `/`, `/collections/[slug]`, `/products/[slug]`, `/search`, `/collabs/[slug]`, `/sale`, 404 | SEO and fast first paint, content changes often |
+| SSG  | `/pages/about`, `/pages/contact`, `/pages/faq`, `/policies/[slug]` (4 URLs) | Rarely changing, HTML generated at build time |
+| CSR  | `/cart`, `/checkout` + 4 steps, `/account/login`, `/account/register`, `/account/reset-password`, `/account`, `/account/orders`, `/account/orders/[id]`, `/account/addresses`, `/account/wishlist`, `/account/reviews` | User specific and behind login, no SEO needed |
+
+User specific bits on SSR pages (cart count, wishlist hearts, reviews) are rendered only on the
+client (`<ClientOnly>` or `onMounted`) so the server HTML always matches the first client render.
 
 ## Pages
 
@@ -89,4 +143,9 @@ See [docs/page-inventory.md](docs/page-inventory.md) for the full list of pages,
 
 ## Known gaps
 
-Work in progress. This section is filled in before delivery.
+- Product images are generated SVG placeholders, not photos.
+- Payment, shipping and stock are simulated. Stock is not reduced after an order.
+- The country / currency selector in the footer is display only.
+- Product `rating` and `reviewCount` come from the sample data and are not recalculated from Firestore reviews.
+- Google sign in (optional in the brief) is not implemented.
+- Demo video and the short report are produced by the student.
