@@ -21,7 +21,7 @@ course. Not published, not commercial. See `docs/page-inventory.md` for every pa
 
 | Layer     | Folder                    | May import                       | Must not                          |
 |-----------|---------------------------|----------------------------------|-----------------------------------|
-| Atom      | `components/atoms/`       | nothing but Vue                  | use stores, composables with data, API calls, other components |
+| Atom      | `components/atoms/`       | only Vue and Nuxt built-ins (`NuxtLink`) | use stores, composables with data, API calls, other components |
 | Molecule  | `components/molecules/`   | atoms                            | access stores or API; use props and emits only |
 | Organism  | `components/organisms/`   | atoms, molecules, composables, stores | import pages or layouts     |
 | Template  | `layouts/`                | organisms (header, footer)       | fetch data                        |
