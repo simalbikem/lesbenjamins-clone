@@ -24,13 +24,16 @@ npm run api               # Express API on http://localhost:3001
 npm run dev               # Nuxt on http://localhost:3000
 ```
 
-Production checks:
+Production checks (keep `npm run api` running, because SSR and prerendering read from it):
 
 ```bash
-npm run build
-npm run generate
+npm run build      # SSR build with the routeRules below
+npm run generate   # full static export, crawls every linked page
 npx vue-tsc --noEmit
 ```
+
+Without Firebase values in `.env` the store still works (catalog, cart, wishlist in
+localStorage). Account, order and review features show a "Firebase is not configured" message.
 
 ## Folder structure
 
