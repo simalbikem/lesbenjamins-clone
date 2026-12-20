@@ -57,7 +57,9 @@ export default defineNuxtConfig({
 
     // CSR: user specific pages behind auth, no SEO needed
     '/cart': { ssr: false },
+    '/checkout': { ssr: false },
     '/checkout/**': { ssr: false },
+    '/account': { ssr: false },
     '/account/**': { ssr: false },
   },
 
