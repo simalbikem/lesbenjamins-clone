@@ -33,14 +33,7 @@ const breadcrumb = computed<BreadcrumbItem[]>(() => [
 
 <template>
   <div v-if="brand">
-    <section class="brand-hero">
-      <AppImage v-if="brand.banner" :src="brand.banner.url" :alt="brand.banner.alt" ratio="auto" eager class="brand-hero__image" />
-      <div class="brand-hero__content">
-        <AppImage v-if="brand.logo" :src="brand.logo.url" :alt="brand.logo.alt" ratio="1 / 1" class="brand-hero__logo" />
-        <AppHeading :level="1" size="xl">{{ brand.name }}</AppHeading>
-        <p class="brand-hero__desc">{{ brand.description }}</p>
-      </div>
-    </section>
+    <EditorialBanner v-if="brand.banner" :image="brand.banner" :title="brand.name" :subtitle="brand.description" :links="[]" :level="1" />
     <div class="page">
       <BreadcrumbNav :items="breadcrumb" />
       <ProductListing
@@ -63,13 +56,8 @@ const breadcrumb = computed<BreadcrumbItem[]>(() => [
 </template>
 
 <style scoped>
-.brand-hero { position: relative; height: 380px; }
-.brand-hero__image { position: absolute; inset: 0; height: 100%; }
-.brand-hero__content { position: absolute; inset: 0; background: rgba(255, 255, 255, 0.72); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--space-3); text-align: center; padding: var(--space-4); }
-.brand-hero__logo { width: 72px; border-radius: 50%; }
-.brand-hero__desc { margin: 0; max-width: 520px; font-size: 14px; }
-.page { max-width: var(--container); margin: 0 auto; padding: var(--space-4); }
+.page { padding: var(--space-4); }
 @media (min-width: 1024px) {
-  .page { padding: var(--space-6) var(--space-8); }
+  .page { padding: 14px 24px; }
 }
 </style>

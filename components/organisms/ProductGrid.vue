@@ -32,6 +32,7 @@ function onToggleFavorite(product: Product): void {
       :key="product.id"
       :product="product"
       :eager="i < 4"
+      align="center"
       :favorite="favorites.has(product.id)"
       @toggle-favorite="onToggleFavorite"
       @quick-view="ui.openQuickView"
@@ -40,10 +41,10 @@ function onToggleFavorite(product: Product): void {
 </template>
 
 <style scoped>
-.product-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-6) var(--space-2); }
+.product-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-4) var(--space-2); }
 .product-grid__skeleton { display: flex; flex-direction: column; gap: var(--space-2); }
 @media (min-width: 768px) {
-  .product-grid { grid-template-columns: repeat(3, 1fr); gap: var(--space-8) var(--space-4); }
+  .product-grid { grid-template-columns: repeat(3, 1fr); gap: var(--space-4) var(--space-3); }
 }
 @media (min-width: 1024px) {
   .product-grid { grid-template-columns: repeat(4, 1fr); }

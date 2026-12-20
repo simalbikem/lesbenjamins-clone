@@ -17,7 +17,8 @@ defineProps<{ items: BreadcrumbItem[] }>()
 </template>
 
 <style scoped>
-.breadcrumb__list { display: flex; flex-wrap: wrap; gap: var(--space-2); list-style: none; margin: 0; padding: 0; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-muted); }
-.breadcrumb__item:not(:last-child)::after { content: '/'; margin-left: var(--space-2); }
-.breadcrumb__item a:hover { color: var(--color-text); }
+.breadcrumb__list { display: flex; flex-wrap: wrap; gap: var(--space-2); list-style: none; margin: 0; padding: 0; font-size: 14px; color: var(--color-muted); }
+.breadcrumb__item:not(:last-child)::after { content: '\203A'; margin-left: var(--space-2); }
+.breadcrumb__item a { color: var(--color-text); }
+.breadcrumb__item a:hover { text-decoration: underline; }
 </style>

@@ -23,12 +23,12 @@ const value = computed<string>({
 
 <template>
   <div class="sort-select">
-    <label for="sort-select" class="sort-select__label">Sort by</label>
+    <label for="sort-select" class="sort-select__label visually-hidden">Sort by</label>
     <AppSelect id="sort-select" v-model="value" :options="options" />
   </div>
 </template>
 
 <style scoped>
 .sort-select { display: flex; align-items: center; gap: var(--space-2); }
-.sort-select__label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; white-space: nowrap; }
+.sort-select :deep(.app-select) { border: 0; padding: 8px 28px 8px 8px; background-position: right 6px center; font-size: 16px; }
 </style>

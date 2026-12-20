@@ -8,6 +8,13 @@ const { data: campaign } = await useAsyncData('sale-campaign', () =>
 
 const listing = await useProductListing('sale', computed(() => ({ onSale: true, collection: 'sale' })))
 
+const catalog = useCatalogStore()
+const { data: categories } = await useAsyncData('categories', () => catalog.fetchCategories())
+const pills = computed(() => [
+  { label: 'All', to: '/collections/all' },
+  ...(categories.value ?? []).map((c) => ({ label: c.name, to: `/collections/${c.slug}` })),
+])
+
 useSeoMeta({
   title: 'Sale',
   description: () => campaign.value?.subtitle ?? 'Selected styles at reduced prices.',
@@ -19,14 +26,9 @@ useSeoMeta({
 
 <template>
   <div>
-    <section v-if="campaign" class="sale-hero">
-      <AppImage :src="campaign.banner.url" :alt="campaign.banner.alt" ratio="auto" eager class="sale-hero__image" />
-      <div class="sale-hero__content">
-        <AppHeading :level="1" size="xl">{{ campaign.title }}</AppHeading>
-        <p class="sale-hero__subtitle">{{ campaign.subtitle }}</p>
-      </div>
-    </section>
+    <EditorialBanner v-if="campaign" :image="campaign.banner" :title="campaign.title" :subtitle="campaign.subtitle" :links="[]" :level="1" />
     <div class="page">
+      <CategoryPills :items="pills" />
       <ProductListing
         :products="listing.products.value"
         :meta="listing.meta.value"
@@ -47,12 +49,8 @@ useSeoMeta({
 </template>
 
 <style scoped>
-.sale-hero { position: relative; height: 320px; }
-.sale-hero__image { position: absolute; inset: 0; height: 100%; }
-.sale-hero__content { position: absolute; inset: 0; background: rgba(255, 255, 255, 0.72); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: var(--color-sale); }
-.sale-hero__subtitle { margin: var(--space-2) 0 0; font-size: 14px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--color-text); }
-.page { max-width: var(--container); margin: 0 auto; padding: var(--space-4); }
+.page { padding: var(--space-4); }
 @media (min-width: 1024px) {
-  .page { padding: var(--space-6) var(--space-8); }
+  .page { padding: 14px 24px; }
 }
 </style>

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Organism: toolbar (count, filter button, sort), filter sidebar or drawer,
+ * Organism: toolbar (filter button, count, sort), filter drawer,
  * product grid and pagination. Pure presentation; state comes from the page.
  */
 import type { FilterFacets, FilterState, PaginationMeta, Product, ProductSort } from '~/types'
@@ -39,13 +39,13 @@ function removeChip(key: 'sizes' | 'colors' | 'genders', value: string): void {
 
 <template>
   <div class="listing">
+    <button type="button" class="listing__filter-btn" @click="ui.openDrawer('filters')">
+      <AppIcon name="filter" :size="18" /> Filter<span v-if="activeFilterCount"> ({{ activeFilterCount }})</span>
+    </button>
     <div class="listing__toolbar">
       <p class="listing__count">
         <template v-if="meta">{{ meta.total }} {{ meta.total === 1 ? 'product' : 'products' }}</template>
       </p>
-      <AppButton class="listing__filter-btn" variant="secondary" size="sm" @click="ui.openDrawer('filters')">
-        <AppIcon name="filter" :size="14" /> Filter<span v-if="activeFilterCount"> ({{ activeFilterCount }})</span>
-      </AppButton>
       <SortSelect v-model="sortModel" />
     </div>
     <div v-if="chips.length" class="listing__chips">
@@ -55,9 +55,6 @@ function removeChip(key: 'sizes' | 'colors' | 'genders', value: string): void {
       <AppButton variant="link" size="sm" @click="emit('clear')">Clear all</AppButton>
     </div>
     <div class="listing__body">
-      <aside class="listing__sidebar" aria-label="Filters">
-        <FilterSidebar v-model="filterModel" :facets="facets" @clear="emit('clear')" />
-      </aside>
       <div class="listing__results">
         <ErrorState v-if="failed" @retry="emit('retry')" />
         <EmptyState
@@ -83,18 +80,10 @@ function removeChip(key: 'sizes' | 'colors' | 'genders', value: string): void {
 </template>
 
 <style scoped>
-.listing__toolbar { display: flex; align-items: center; gap: var(--space-4); padding: var(--space-4) 0; border-bottom: 1px solid var(--color-border); }
-.listing__count { white-space: nowrap; margin: 0 auto 0 0; font-size: 12px; color: var(--color-muted); text-transform: uppercase; letter-spacing: 0.08em; }
-.listing__toolbar :deep(.app-button) { white-space: nowrap; }
+.listing__filter-btn { display: inline-flex; align-items: center; gap: 6px; margin: var(--space-8) 0 14px; padding: 12px; border: 1px solid #b5b5b5; background: #fff; color: inherit; font: inherit; font-size: 17px; cursor: pointer; }
+.listing__filter-btn:hover { border-color: var(--color-accent); }
+.listing__toolbar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); padding: 18px 0 0; border-top: 1px solid #b5b5b5; }
+.listing__count { white-space: nowrap; margin: 0; font-size: 16px; color: var(--color-muted); }
 .listing__chips { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); padding: var(--space-4) 0 0; }
-.listing__body { display: grid; grid-template-columns: 1fr; gap: var(--space-8); padding-top: var(--space-6); }
-.listing__sidebar { display: none; }
-@media (max-width: 767px) {
-  .listing__toolbar :deep(.sort-select__label) { display: none; }
-}
-@media (min-width: 1024px) {
-  .listing__body { grid-template-columns: 240px 1fr; }
-  .listing__sidebar { display: block; }
-  .listing__toolbar .listing__filter-btn { display: none; }
-}
+.listing__body { padding-top: var(--space-6); }
 </style>

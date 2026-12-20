@@ -39,7 +39,7 @@ function update<K extends keyof FilterState>(key: K, value: FilterState[K]): voi
 <style scoped>
 .filter-sidebar { display: flex; flex-direction: column; gap: var(--space-2); }
 .filter-sidebar__price { padding: var(--space-4) 0; border-bottom: 1px solid var(--color-border); }
-.filter-sidebar__title { margin: 0 0 var(--space-3); font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; }
+.filter-sidebar__title { margin: 0 0 var(--space-3); font-size: 14px; font-weight: 600; }
 .filter-sidebar__row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2); }
 .filter-sidebar :deep(.app-button--link) { align-self: flex-start; margin-top: var(--space-4); }
 </style>
