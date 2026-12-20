@@ -26,6 +26,16 @@ watch(debounced, async (value) => {
   }
 })
 
+// Focus the input when the overlay opens so the shopper can type right away.
+watch(
+  () => ui.activeDrawer,
+  async (drawer) => {
+    if (drawer !== 'search') return
+    await nextTick()
+    document.getElementById('search-input')?.focus()
+  },
+)
+
 function close(): void {
   ui.closeDrawer()
   query.value = ''

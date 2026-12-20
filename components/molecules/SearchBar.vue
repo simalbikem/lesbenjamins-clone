@@ -1,9 +1,6 @@
 <script setup lang="ts">
 /** Molecule: search input with submit and clear buttons. */
-withDefaults(defineProps<{ placeholder?: string; autofocus?: boolean }>(), {
-  placeholder: 'Search products',
-  autofocus: false,
-})
+withDefaults(defineProps<{ placeholder?: string }>(), { placeholder: 'Search products' })
 const query = defineModel<string>({ default: '' })
 const emit = defineEmits<{ submit: [query: string]; clear: [] }>()
 
