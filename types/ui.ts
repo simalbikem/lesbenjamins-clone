@@ -1,4 +1,5 @@
 /** Types for UI state (modals, drawers, toasts). */
+import type { Product } from './catalog'
 
 export type ModalName = 'login' | 'address' | 'quick-view' | 'review' | null
 
@@ -34,9 +35,17 @@ export interface CheckoutStep {
   to: string
 }
 
+/** One tab of a product carousel. */
+export interface CarouselTab {
+  label: string
+  products: Product[]
+}
+
 export interface MenuItem {
   label: string
   link: string
+  /** Shown next to the icons on the right side of the header. */
+  secondary?: boolean
   children?: MenuItem[]
 }
 

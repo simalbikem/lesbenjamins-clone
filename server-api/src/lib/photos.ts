@@ -26,7 +26,7 @@ const manifest = JSON.parse(readFileSync(join(photoDir, 'manifest.json'), 'utf8'
 
 /** Hand-picked banner photos (0-based) for the home page; others are picked by hash. */
 const BANNER_PICKS: Record<string, number> = {
-  'hero-1': 4, 'hero-2': 0, 'hero-3': 5, 'promo-men': 1, 'promo-women': 2, 'promo-kids': 6,
+  'hero-1': 4, 'hero-2': 0, 'hero-3': 5, 'promo-men': 0, 'promo-women': 5, 'promo-kids': 6,
 }
 
 /** Parent categories without their own photos borrow a child's pool. */

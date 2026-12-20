@@ -25,6 +25,7 @@ export interface Product {
   currency: 'EUR' | 'TRY' | 'USD'
   categoryIds: string[]
   brandId: string
+  brandName: string
   collectionIds: string[]
   gender: Gender
   tags: string[]

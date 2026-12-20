@@ -180,6 +180,7 @@ for (let i = 0; i < 120; i++) {
     currency: 'EUR',
     categoryIds,
     brandId: brand.id,
+    brandName: brand.name,
     collectionIds: [collection.id],
     gender,
     tags: [category.slug, gender, ...productColors.map((c) => c.toLowerCase())],
