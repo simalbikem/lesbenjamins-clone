@@ -46,6 +46,32 @@ docs/                                      page inventory and reports
 AGENTS.md  AI-LOG.md
 ```
 
+## Catalog API (Express)
+
+Base URL: `http://localhost:3001/api`. All responses use `{ data, meta? }`, errors use
+`{ error: { status, message } }`. Sample data is generated with `npm run api:seed`.
+
+| # | Method | Endpoint | Notes |
+|---|--------|----------|-------|
+| 1 | GET | `/health` | Health check |
+| 2 | GET | `/products` | Filter: `category`, `collection`, `brand`, `gender`, `size`, `color`, `minPrice`, `maxPrice`, `onSale`, `q`. Sort: `featured`, `newest`, `price-asc`, `price-desc`, `rating`. Paging: `page`, `pageSize` |
+| 3 | GET | `/products/:slug` | Product detail |
+| 4 | GET | `/products/:slug/related` | Similar products |
+| 5 | GET | `/categories` | All categories |
+| 6 | GET | `/categories/:slug` | One category |
+| 7 | GET | `/brands` | Lines and collabs |
+| 8 | GET | `/brands/:slug` | One brand |
+| 9 | GET | `/collections` | Seasons and drops, `?type=season` |
+| 10 | GET | `/collections/:slug` | Listing header for any listing slug |
+| 11 | GET | `/campaigns` | Campaigns |
+| 12 | GET | `/campaigns/:slug` | One campaign |
+| 13 | GET | `/banners` | `?placement=hero|promo|strip` |
+| 14 | GET | `/search` | Same filters, sort and paging as `/products`, `q` required |
+| 15 | GET | `/search/suggestions` | Live suggestions, `?q=` |
+| 16 | GET | `/filters` | Facets (sizes, colors, genders, price range) for `?collection=` |
+| 17 | GET | `/menu` | Header navigation |
+| 18 | GET | `/images/:kind/:name.svg` | Placeholder images (no photos from the target site) |
+
 ## Render modes
 
 | Mode | Routes | Why |
