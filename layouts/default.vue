@@ -10,6 +10,8 @@
     <MiniCart />
     <SearchOverlay />
     <QuickViewModal />
+    <LoginModal />
+    <ReviewModal />
     <ToastContainer />
   </div>
 </template>

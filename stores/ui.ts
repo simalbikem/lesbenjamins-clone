@@ -6,6 +6,7 @@ export const useUiStore = defineStore('ui', () => {
   const activeModal = ref<ModalName>(null)
   const activeDrawer = ref<DrawerName>(null)
   const quickViewProduct = ref<Product | null>(null)
+  const reviewProductId = ref<string | null>(null)
   const toasts = ref<Toast[]>([])
   let nextToastId = 1
 
@@ -24,6 +25,10 @@ export const useUiStore = defineStore('ui', () => {
   function closeDrawer(): void {
     activeDrawer.value = null
   }
+  function openReview(productId: string): void {
+    reviewProductId.value = productId
+    openModal('review')
+  }
   function openQuickView(product: Product): void {
     quickViewProduct.value = product
     openModal('quick-view')
@@ -39,7 +44,7 @@ export const useUiStore = defineStore('ui', () => {
   }
 
   return {
-    activeModal, activeDrawer, quickViewProduct, toasts,
-    openModal, closeModal, openDrawer, closeDrawer, openQuickView, pushToast, dismissToast,
+    activeModal, activeDrawer, quickViewProduct, reviewProductId, toasts,
+    openModal, closeModal, openDrawer, closeDrawer, openQuickView, openReview, pushToast, dismissToast,
   }
 })

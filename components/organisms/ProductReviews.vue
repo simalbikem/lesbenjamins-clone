@@ -20,7 +20,7 @@ function writeReview(): void {
     ui.openModal('login')
     return
   }
-  ui.openModal('review')
+  ui.openReview(props.productId)
 }
 </script>
 
