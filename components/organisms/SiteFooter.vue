@@ -4,7 +4,29 @@ const toast = useToast()
 
 const columns = [
   {
-    title: 'Company',
+    title: 'Special pages',
+    links: [
+      { label: 'Winter sale', to: '/sale' },
+      { label: 'New arrivals', to: '/collections/new-arrivals' },
+      { label: 'Bags', to: '/collections/bags' },
+      { label: 'Caps', to: '/collections/caps' },
+    ],
+  },
+  {
+    title: 'Collections',
+    links: [
+      { label: 'All products', to: '/collections/all' },
+      { label: 'Classics', to: '/collections/essentials-line' },
+      { label: 'Silk Route', to: '/collections/silk-route' },
+      { label: 'Hoodies & Sweatshirts', to: '/collections/hoodies-sweatshirts' },
+      { label: 'Jackets', to: '/collections/jackets' },
+      { label: 'T-Shirts', to: '/collections/t-shirts' },
+      { label: 'Knitwear', to: '/collections/knitwear' },
+      { label: 'Shirts', to: '/collections/shirts' },
+    ],
+  },
+  {
+    title: 'Brand',
     links: [
       { label: 'About us', to: '/pages/about' },
       { label: 'Contact', to: '/pages/contact' },
@@ -12,7 +34,7 @@ const columns = [
     ],
   },
   {
-    title: 'Policies',
+    title: 'Customer service',
     links: [
       { label: 'Return & refund policy', to: '/policies/refund-policy' },
       { label: 'Terms of service', to: '/policies/terms-of-service' },
@@ -46,6 +68,10 @@ function onSubscribe(): void {
         </ul>
       </div>
     </div>
+    <div class="site-footer__brand">
+      <AppLogo inverted />
+      <p>Future from Istanbul</p>
+    </div>
     <div class="site-footer__bottom">
       <span>© 2026 LB Clone. Educational project, not a real store.</span>
       <span class="site-footer__currency"><AppIcon name="globe" :size="14" /> Germany (EUR €)</span>
@@ -54,16 +80,21 @@ function onSubscribe(): void {
 </template>
 
 <style scoped>
-.site-footer { background: var(--color-accent); color: #fff; margin-top: 64px; }
-.site-footer__inner { display: grid; grid-template-columns: 1fr; gap: var(--space-8); max-width: var(--container); margin: 0 auto; padding: 48px var(--space-4); }
-.site-footer__title { margin: 0 0 var(--space-4); font-size: 12px; text-transform: uppercase; letter-spacing: 0.12em; }
-.site-footer__list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-2); font-size: 13px; color: #cfcfcf; }
+.site-footer { background: var(--color-accent); color: #fff; margin-top: 64px; padding: 56px var(--gutter) 40px; }
+.site-footer__inner { display: grid; grid-template-columns: 1fr 1fr; gap: 40px var(--space-6); }
+.site-footer__title { margin: 0 0 20px; font-size: 15px; font-weight: 600; text-transform: uppercase; }
+.site-footer__list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 18px; font-size: 16px; color: #b9b9b9; }
 .site-footer__list a:hover { color: #fff; }
+.site-footer__column--wide { grid-column: 1 / -1; }
 .site-footer__column--wide :deep(.app-input) { background: transparent; color: #fff; border-color: #fff; }
-.site-footer__social { display: flex; gap: var(--space-4); list-style: none; margin: var(--space-6) 0 0; padding: 0; font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em; }
-.site-footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-2); max-width: var(--container); margin: 0 auto; padding: var(--space-4); border-top: 1px solid #333; font-size: 11px; color: #9a9a9a; }
+.site-footer__social { display: flex; flex-wrap: wrap; gap: var(--space-4); list-style: none; margin: var(--space-6) 0 0; padding: 0; font-size: 15px; }
+.site-footer__brand { padding: 56px 0 48px; }
+.site-footer__brand :deep(.app-logo) { font-size: 28px; }
+.site-footer__brand p { margin: var(--space-4) 0 0; color: #b9b9b9; }
+.site-footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-2); font-size: 15px; color: #b9b9b9; }
 .site-footer__currency { display: inline-flex; align-items: center; gap: var(--space-1); }
-@media (min-width: 768px) {
-  .site-footer__inner { grid-template-columns: 1fr 1fr 2fr; padding: 64px var(--space-8); }
+@media (min-width: 1024px) {
+  .site-footer__inner { grid-template-columns: repeat(4, 1fr) 1.4fr; }
+  .site-footer__column--wide { grid-column: auto; }
 }
 </style>
