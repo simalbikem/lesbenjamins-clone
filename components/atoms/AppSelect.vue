@@ -1,9 +1,6 @@
 <script setup lang="ts">
 /** Atom: native select with typed options. */
-export interface SelectOption {
-  value: string
-  label: string
-}
+import type { SelectOption } from '~/types'
 
 withDefaults(defineProps<{ id?: string; options: SelectOption[]; invalid?: boolean; label?: string }>(), {
   id: undefined,

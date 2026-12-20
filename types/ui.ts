@@ -12,3 +12,45 @@ export interface Toast {
   message: string
   timeout: number
 }
+
+export interface SelectOption {
+  value: string
+  label: string
+}
+
+export interface SizeOption {
+  size: string
+  available: boolean
+}
+
+export interface BreadcrumbItem {
+  label: string
+  to?: string
+}
+
+export interface CheckoutStep {
+  key: string
+  label: string
+  to: string
+}
+
+export interface MenuItem {
+  label: string
+  link: string
+  children?: MenuItem[]
+}
+
+export interface ListingInfo {
+  slug: string
+  kind: 'list' | 'category' | 'collection'
+  name: string
+  description: string
+  banner: { url: string; alt: string } | null
+}
+
+export interface FilterFacets {
+  sizes: string[]
+  colors: string[]
+  genders: string[]
+  price: { min: number; max: number }
+}
