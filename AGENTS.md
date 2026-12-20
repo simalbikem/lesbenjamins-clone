@@ -55,7 +55,7 @@ Dependencies only point upwards: an atom never imports a molecule, a molecule ne
 
 ## Do not
 
-- Do not copy the target site's logo, product photos or texts. Use placeholders and generated data.
+- Do not copy the target site's logo, product photos or texts. Use generated data, SVG placeholders and free-license stock photos (Unsplash, listed in `server-api/photos/manifest.json`).
 - Do not send requests to the target site's APIs (no scraping).
 - Do not put API keys or Firebase config in code or prompts. Read them from `runtimeConfig` / `.env`.
 - Do not use the Options API, `any`, `json-server`, or UI component libraries.

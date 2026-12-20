@@ -124,7 +124,7 @@ Base URL: `http://localhost:3001/api`. All responses use `{ data, meta? }`, erro
 | 15 | GET | `/search/suggestions` | Live suggestions, `?q=` |
 | 16 | GET | `/filters` | Facets (sizes, colors, genders, price range) for `?collection=` |
 | 17 | GET | `/menu` | Header navigation |
-| 18 | GET | `/images/:kind/:name.svg` | Placeholder images (no photos from the target site) |
+| 18 | GET | `/images/:kind/:name` | Product, category and banner stock photos (`.jpg`), brand logo placeholders (`.svg`) |
 
 ## Render modes
 
@@ -143,7 +143,7 @@ See [docs/page-inventory.md](docs/page-inventory.md) for the full list of pages,
 
 ## Known gaps
 
-- Product images are generated SVG placeholders, not photos.
+- Product, category and banner images are free Unsplash stock photos stored in `server-api/photos` (photographers listed in `server-api/photos/README.md`). They are not the target site's photos, so a product photo does not always match the product name or color. Brand logos are SVG initials.
 - Payment, shipping and stock are simulated. Stock is not reduced after an order.
 - The country / currency selector in the footer is display only.
 - Product `rating` and `reviewCount` come from the sample data and are not recalculated from Firestore reviews.
