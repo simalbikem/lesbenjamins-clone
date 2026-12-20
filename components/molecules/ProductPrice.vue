@@ -1,8 +1,9 @@
 <script setup lang="ts">
 /** Molecule: current price, original price and discount badge. */
-const props = withDefaults(defineProps<{ price: number; compareAtPrice?: number | null; currency?: string }>(), {
+const props = withDefaults(defineProps<{ price: number; compareAtPrice?: number | null; currency?: string; showDiscount?: boolean }>(), {
   compareAtPrice: null,
   currency: 'EUR',
+  showDiscount: false,
 })
 
 const discount = computed(() =>
@@ -14,9 +15,9 @@ const discount = computed(() =>
 
 <template>
   <div class="product-price">
-    <AppPrice :amount="price" :currency="currency" :highlight="discount > 0" />
     <AppPrice v-if="discount > 0 && compareAtPrice" :amount="compareAtPrice" :currency="currency" strike />
-    <AppBadge v-if="discount > 0" variant="sale">-{{ discount }}%</AppBadge>
+    <AppPrice :amount="price" :currency="currency" />
+    <AppBadge v-if="showDiscount && discount > 0">-{{ discount }}% off</AppBadge>
   </div>
 </template>
 

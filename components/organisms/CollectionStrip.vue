@@ -27,8 +27,8 @@ defineProps<{ collections: Collection[] }>()
 .strip__list { display: flex; gap: var(--space-4); overflow-x: auto; list-style: none; margin: 0; padding: 0 0 var(--space-4); scroll-snap-type: x mandatory; }
 .strip__item { flex: 0 0 70%; scroll-snap-align: start; }
 .strip__link { display: flex; flex-direction: column; gap: var(--space-1); }
-.strip__type { margin-top: var(--space-2); font-size: 10px; text-transform: uppercase; letter-spacing: 0.15em; color: var(--color-muted); }
-.strip__name { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+.strip__type { margin-top: var(--space-2); font-size: 14px; color: var(--color-muted); }
+.strip__name { font-size: 14px; font-weight: 700; }
 @media (min-width: 768px) {
   .strip__item { flex-basis: 30%; }
 }

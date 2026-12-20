@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { Banner, Collection, Product } from '~/types'
+import type { Banner, Collection, Product, ProductImage } from '~/types'
 
 useSeoMeta({
   title: 'Home',
@@ -11,18 +11,28 @@ useSeoMeta({
 
 const { get } = useApi()
 const { data, status, error, refresh } = await useAsyncData('home', async () => {
-  const [banners, newest, bestRated, collections] = await Promise.all([
-    get<Banner[]>('/banners'),
-    get<Product[]>('/products', { sort: 'newest', pageSize: 8 }),
-    get<Product[]>('/products', { sort: 'rating', pageSize: 4 }),
-    get<Collection[]>('/collections'),
+  const list = (query: Record<string, string>) =>
+    get<Product[]>('/products', { pageSize: 10, ...query }).then((r) => r.data)
+  const [banners, collections, season, travel, newest, women, men, classics, bags] = await Promise.all([
+    get<Banner[]>('/banners').then((r) => r.data),
+    get<Collection[]>('/collections').then((r) => r.data),
+    list({ collection: 'anatolian-dream' }),
+    list({ collection: 'silk-route' }),
+    list({ sort: 'newest' }),
+    list({ sort: 'newest', collection: 'women' }),
+    list({ sort: 'newest', collection: 'men' }),
+    list({ collection: 'essentials-line' }),
+    list({ collection: 'bags' }),
   ])
+  const image = (slug: string): ProductImage =>
+    collections.find((c) => c.slug === slug)?.banner ?? { url: '', alt: '' }
   return {
-    hero: banners.data.filter((b) => b.placement === 'hero'),
-    promo: banners.data.filter((b) => b.placement === 'promo'),
-    newest: newest.data,
-    bestRated: bestRated.data,
-    collections: collections.data,
+    hero: banners.filter((b) => b.placement === 'hero'),
+    // Women first, like the target site. Kids stay reachable from the menu.
+    promo: ['Women', 'Men'].flatMap((title) => banners.filter((b) => b.placement === 'promo' && b.title === title)),
+    travelImage: image('silk-route'),
+    classicsImage: image('essentials-line'),
+    collections, season, travel, newest, women, men, classics, bags,
   }
 })
 const loading = computed(() => status.value === 'pending')
@@ -31,38 +41,33 @@ const loading = computed(() => status.value === 'pending')
 <template>
   <div class="home">
     <ErrorState v-if="error" @retry="refresh()" />
-    <template v-else>
-      <HeroCarousel :banners="data?.hero ?? []" />
-      <section class="home__section">
-        <div class="home__head">
-          <AppHeading :level="2">New arrivals</AppHeading>
-          <AppButton to="/collections/new-arrivals" variant="link">View all</AppButton>
-        </div>
-        <ProductGrid :products="data?.newest ?? []" :loading="loading" />
+    <template v-else-if="data">
+      <HeroCarousel :banners="data.hero" />
+      <ProductCarousel title="Anatolian Dream" :tabs="[{ label: 'All', products: data.season }]" :loading="loading" link="/collections/anatolian-dream" />
+      <EditorialBanner
+        :image="data.travelImage"
+        title="Silk Route"
+        subtitle="FW26 MAINLINE"
+        :links="[{ label: 'Shop now', to: '/collections/silk-route' }, { label: 'Discover the story', to: '/pages/about' }]"
+      />
+      <ProductCarousel title="Silk Route" :tabs="[{ label: 'All', products: data.travel }]" :loading="loading" link="/collections/silk-route" />
+      <PromoTiles :banners="data.promo" />
+      <ProductCarousel
+        title="New arrivals"
+        :tabs="[{ label: 'All', products: data.newest }, { label: 'Women', products: data.women }, { label: 'Men', products: data.men }]"
+        :loading="loading"
+        link="/collections/new-arrivals"
+      />
+      <EditorialBanner :image="data.classicsImage" title="Classics" :links="[{ label: 'Shop now', to: '/collections/essentials-line' }]" />
+      <ProductCarousel title="Classics" :tabs="[{ label: 'All', products: data.classics }]" :loading="loading" link="/collections/essentials-line" />
+      <section class="home__collections">
+        <CollectionStrip :collections="data.collections" />
       </section>
-      <section class="home__section home__section--flush">
-        <PromoTiles :banners="data?.promo ?? []" />
-      </section>
-      <section class="home__section">
-        <CollectionStrip :collections="data?.collections ?? []" />
-      </section>
-      <section class="home__section">
-        <div class="home__head">
-          <AppHeading :level="2">Best rated</AppHeading>
-          <AppButton to="/collections/all?sort=rating" variant="link">View all</AppButton>
-        </div>
-        <ProductGrid :products="data?.bestRated ?? []" :loading="loading" :skeleton-count="4" />
-      </section>
+      <ProductCarousel title="Bags" :tabs="[{ label: 'All', products: data.bags }]" :loading="loading" link="/collections/bags" />
     </template>
   </div>
 </template>
 
 <style scoped>
-.home__section { max-width: var(--container); margin: 0 auto; padding: 48px var(--space-4); }
-.home__section--flush { max-width: none; padding: 0; }
-.home__head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: var(--space-6); }
-@media (min-width: 1024px) {
-  .home__section { padding: 64px var(--space-8); }
-  .home__section--flush { padding: 0; }
-}
+.home__collections { padding: 0 var(--gutter); }
 </style>

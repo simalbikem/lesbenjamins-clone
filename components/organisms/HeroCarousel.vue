@@ -37,11 +37,12 @@ onBeforeUnmount(() => {
         <div class="hero__content">
           <p class="hero__subtitle">{{ banner.subtitle }}</p>
           <AppHeading :level="i === 0 ? 1 : 2" size="xl">{{ banner.title }}</AppHeading>
-          <AppButton v-if="banner.ctaLabel" :to="banner.ctaLink" variant="secondary" class="hero__cta">{{ banner.ctaLabel }}</AppButton>
+          <AppButton v-if="banner.ctaLabel" :to="banner.ctaLink" variant="outline-light" class="hero__cta">{{ banner.ctaLabel }}</AppButton>
         </div>
       </div>
     </div>
     <div class="hero__dots">
+      <AppIconButton label="Previous slide" @click="go(index - 1); restart()"><AppIcon name="chevron-left" :size="22" /></AppIconButton>
       <button
         v-for="(banner, i) in banners"
         :key="banner.id"
@@ -51,24 +52,22 @@ onBeforeUnmount(() => {
         :aria-label="`Go to slide ${i + 1}`"
         @click="go(i); restart()"
       />
+      <AppIconButton label="Next slide" @click="go(index + 1); restart()"><AppIcon name="chevron-right" :size="22" /></AppIconButton>
     </div>
   </section>
 </template>
 
 <style scoped>
-.hero { position: relative; overflow: hidden; }
+.hero { position: relative; overflow: hidden; color: #fff; }
 .hero__track { display: flex; transition: transform 0.6s ease; }
-.hero__slide { position: relative; flex: 0 0 100%; height: 70vh; min-height: 420px; }
+.hero__slide { position: relative; flex: 0 0 100%; height: calc(100vh - 110px); min-height: 480px; max-height: 820px; }
 .hero__image { position: absolute; inset: 0; height: 100%; }
-/* Photos vary in brightness: a bottom shade keeps the white text readable. */
-.hero__slide::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0) 60%); pointer-events: none; }
-.hero__content { z-index: 1; color: #fff; position: absolute; left: var(--space-4); right: var(--space-4); bottom: 48px; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3); }
-.hero__subtitle { margin: 0; font-size: 12px; text-transform: uppercase; letter-spacing: 0.15em; }
-.hero__cta { background: #fff; }
-.hero__dots { z-index: 1; position: absolute; bottom: var(--space-4); left: 50%; transform: translateX(-50%); display: flex; gap: var(--space-2); }
-.hero__dot { width: 24px; height: 3px; border: 0; padding: 0; background: rgba(255, 255, 255, 0.45); cursor: pointer; }
-.hero__dot--active { background: #fff; }
-@media (min-width: 1024px) {
-  .hero__content { left: 64px; bottom: 80px; }
-}
+/* Photos vary in brightness: a shade keeps the white text readable. */
+.hero__slide::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.08) 65%, rgba(0, 0, 0, 0.3)); pointer-events: none; }
+.hero__content { z-index: 1; position: absolute; left: var(--gutter); right: var(--gutter); bottom: 112px; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3); }
+.hero__subtitle { margin: 0; }
+.hero__cta { margin-top: var(--space-3); }
+.hero__dots { z-index: 1; position: absolute; bottom: 32px; left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: var(--space-4); }
+.hero__dot { width: 10px; height: 10px; border: 0; border-radius: 50%; padding: 0; background: rgba(255, 255, 255, 0.5); cursor: pointer; }
+.hero__dot--active { background: transparent; outline: 2px solid #fff; outline-offset: 2px; }
 </style>
