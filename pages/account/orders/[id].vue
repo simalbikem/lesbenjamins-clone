@@ -39,7 +39,7 @@ async function cancel(): Promise<void> {
         <AppHeading :level="1" size="md">Order #{{ id.slice(0, 8).toUpperCase() }}</AppHeading>
         <OrderStatusBadge :status="orders.current.status" />
       </div>
-      <p class="order__date">Placed on {{ orders.current.createdAt.slice(0, 10) }} · {{ orders.current.shippingMethod }} delivery</p>
+      <p class="order__date">Placed on {{ orders.current.createdAt.slice(0, 10) }} · {{ orders.current.shippingMethod === 'express' ? 'Express' : 'Standard' }} delivery</p>
       <div class="order__grid">
         <div>
           <CartItemRow v-for="item in orders.current.items" :key="item.variantId" :item="item" :editable="false" />
@@ -62,7 +62,7 @@ async function cancel(): Promise<void> {
 .order { display: flex; flex-direction: column; gap: var(--space-4); }
 .order__loading { display: flex; justify-content: center; padding: var(--space-8); }
 .order__head { display: flex; align-items: center; gap: var(--space-3); }
-.order__date { margin: 0; font-size: 13px; color: var(--color-muted); text-transform: capitalize; }
+.order__date { margin: 0; font-size: 13px; color: var(--color-muted); }
 .order__grid { display: grid; grid-template-columns: 1fr; gap: var(--space-6); }
 .order__side { display: flex; flex-direction: column; gap: var(--space-4); }
 .order__totals { margin: 0; display: flex; flex-direction: column; gap: var(--space-2); font-size: 13px; }
