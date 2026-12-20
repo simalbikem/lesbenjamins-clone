@@ -12,6 +12,6 @@ defineEmits<{ remove: [] }>()
 </template>
 
 <style scoped>
-.app-tag { display: inline-flex; align-items: center; gap: var(--space-2); padding: 4px 10px; border: 1px solid var(--color-border); font-size: 12px; }
+.app-tag { display: inline-flex; align-items: center; gap: var(--space-2); padding: 4px 10px; border: 1px solid var(--color-border); font-size: 14px; }
 .app-tag__remove { border: 0; background: none; cursor: pointer; font-size: 16px; line-height: 1; padding: 0; }
 </style>

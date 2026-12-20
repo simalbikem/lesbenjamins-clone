@@ -10,6 +10,6 @@ withDefaults(defineProps<{ inverted?: boolean }>(), { inverted: false })
 </template>
 
 <style scoped>
-.app-logo { font-size: 20px; font-weight: 800; letter-spacing: 0.25em; color: var(--color-text); white-space: nowrap; }
+.app-logo { font-size: 20px; font-weight: 800; letter-spacing: 0.08em; color: inherit; white-space: nowrap; }
 .app-logo--inverted { color: #fff; }
 </style>

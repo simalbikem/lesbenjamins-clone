@@ -33,5 +33,5 @@ const stars = computed(() => {
   background: linear-gradient(90deg, var(--color-accent) 50%, #d0d0d0 50%);
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
-.app-rating__count { margin-left: var(--space-1); font-size: 12px; color: var(--color-muted); }
+.app-rating__count { margin-left: var(--space-1); font-size: 14px; color: var(--color-muted); }
 </style>

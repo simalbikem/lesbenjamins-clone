@@ -13,7 +13,7 @@ const model = defineModel<string>({ default: '' })
 </template>
 
 <style scoped>
-.app-radio { display: inline-flex; align-items: center; gap: var(--space-2); cursor: pointer; font-size: 13px; }
+.app-radio { display: inline-flex; align-items: center; gap: var(--space-2); cursor: pointer; font-size: 14px; }
 .app-radio__input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 .app-radio__dot { width: 16px; height: 16px; border: 1px solid var(--color-accent); border-radius: 50%; }
 .app-radio__input:checked + .app-radio__dot { background: var(--color-accent); box-shadow: inset 0 0 0 3px #fff; }

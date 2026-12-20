@@ -29,8 +29,8 @@ const hex = computed(() => COLOR_MAP[props.color.toLowerCase()] ?? '#cccccc')
 
 <style scoped>
 .app-swatch {
-  width: 24px; height: 24px; border-radius: 50%; background: var(--swatch); border: 1px solid var(--color-border);
-  cursor: pointer; padding: 0; outline-offset: 2px;
+  width: 28px; height: 28px; border-radius: 50%; background: var(--swatch); border: 1px solid var(--color-border);
+  cursor: pointer; padding: 0; outline-offset: 3px;
 }
 .app-swatch--selected { outline: 1px solid var(--color-accent); }
 .app-swatch:disabled { opacity: 0.35; cursor: not-allowed; }

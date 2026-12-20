@@ -5,7 +5,7 @@ export default defineNuxtConfig({
 
   modules: ['@pinia/nuxt'],
 
-  css: ['~/assets/css/main.css'],
+  css: ['@fontsource-variable/figtree/index.css', '~/assets/css/main.css'],
 
   // Atomic Design folders: register components without the folder prefix
   // so <AppButton> resolves from components/atoms/AppButton.vue.

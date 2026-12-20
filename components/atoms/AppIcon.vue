@@ -2,7 +2,7 @@
 /** Atom: inline SVG icon. Stroke icons drawn on a 24x24 grid. */
 export type IconName =
   | 'search' | 'bag' | 'user' | 'heart' | 'heart-filled' | 'menu' | 'close'
-  | 'chevron-down' | 'chevron-left' | 'chevron-right' | 'plus' | 'minus'
+  | 'arrow-left' | 'arrow-right' | 'chevron-down' | 'chevron-left' | 'chevron-right' | 'plus' | 'minus'
   | 'star' | 'star-filled' | 'filter' | 'trash' | 'check' | 'globe' | 'eye'
 
 const props = withDefaults(defineProps<{ name: IconName; size?: number; label?: string }>(), {
@@ -21,6 +21,8 @@ const paths: Record<IconName, string> = {
   'chevron-down': 'M6 9l6 6 6-6',
   'chevron-left': 'M15 6l-6 6 6 6',
   'chevron-right': 'M9 6l6 6-6 6',
+  'arrow-left': 'M22 12H2M8 6l-6 6 6 6',
+  'arrow-right': 'M2 12h20M16 6l6 6-6 6',
   plus: 'M12 5v14M5 12h14',
   minus: 'M5 12h14',
   star: 'M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9L12 3z',

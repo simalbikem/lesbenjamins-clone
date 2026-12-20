@@ -9,6 +9,6 @@
 </template>
 
 <style scoped>
-.app-divider { display: flex; align-items: center; gap: var(--space-3); color: var(--color-muted); font-size: 12px; text-transform: uppercase; }
+.app-divider { display: flex; align-items: center; gap: var(--space-3); color: var(--color-muted); font-size: 14px; }
 .app-divider::before, .app-divider::after { content: ''; flex: 1; height: 1px; background: var(--color-border); }
 </style>

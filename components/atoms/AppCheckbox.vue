@@ -13,7 +13,7 @@ const model = defineModel<boolean>({ default: false })
 </template>
 
 <style scoped>
-.app-checkbox { display: inline-flex; align-items: center; gap: var(--space-2); cursor: pointer; font-size: 13px; }
+.app-checkbox { display: inline-flex; align-items: center; gap: var(--space-2); cursor: pointer; font-size: 14px; }
 .app-checkbox__input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 .app-checkbox__box { width: 16px; height: 16px; border: 1px solid var(--color-accent); display: inline-block; }
 .app-checkbox__input:checked + .app-checkbox__box { background: var(--color-accent); box-shadow: inset 0 0 0 3px #fff; }

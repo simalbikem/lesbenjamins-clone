@@ -19,6 +19,6 @@ defineEmits<{ click: [event: MouseEvent] }>()
 .app-icon-button:disabled { opacity: 0.35; cursor: not-allowed; }
 .app-icon-button__count {
   position: absolute; top: 4px; right: 2px; min-width: 16px; height: 16px; padding: 0 4px;
-  border-radius: 8px; background: var(--color-accent); color: #fff; font-size: 10px; line-height: 16px;
+  border-radius: 8px; background: var(--color-accent); color: #fff; font-size: 14px; line-height: 16px;
 }
 </style>

@@ -19,7 +19,7 @@ const formatted = computed(() =>
 </template>
 
 <style scoped>
-.app-price { font-size: 14px; font-weight: 500; }
+.app-price { font-size: inherit; font-weight: 400; }
 .app-price--strike { color: var(--color-muted); font-weight: 400; }
 .app-price--highlight { color: var(--color-sale); }
 </style>
