@@ -21,7 +21,11 @@ export function placeholderImage(req: Request, res: Response): void {
   const name = String(req.params.name ?? 'image').replace(/\.svg$/, '')
   const size = kind === 'banner' ? { w: 1600, h: 800 } : kind === 'brand' ? { w: 400, h: 400 } : { w: 600, h: 800 }
   const bg = PALETTE[hash(name) % PALETTE.length] ?? '#e8e2d6'
-  const label = escapeXml(name.replace(/-/g, ' ').toUpperCase())
+  // Banners carry their own headline, so they get no label. Brand logos show initials.
+  const words = name.replace(/-(logo|banner|collection)$/, '').split('-').filter((w) => w !== 'x')
+  const label = kind === 'banner' ? ''
+    : kind === 'brand' ? escapeXml(words.map((w) => w.charAt(0)).join('').toUpperCase())
+    : escapeXml(name.replace(/-/g, ' ').toUpperCase())
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${size.w}" height="${size.h}" viewBox="0 0 ${size.w} ${size.h}">
 <rect width="100%" height="100%" fill="${bg}"/>
 <text x="50%" y="50%" font-family="Helvetica, Arial, sans-serif" font-size="${Math.round(size.w / 22)}" fill="#55524c" text-anchor="middle" dominant-baseline="middle" letter-spacing="2">${label}</text>

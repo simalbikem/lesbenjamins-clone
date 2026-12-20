@@ -172,7 +172,7 @@ for (let i = 0; i < 120; i++) {
     id,
     slug,
     name,
-    description: `${name} from the ${collection.name} collection. Made from soft, durable fabric with a ${pick(['relaxed', 'regular', 'oversized'])} fit. Sample product for an educational clone.`,
+    description: `${name} from the ${collection.name} collection. Made from soft, durable fabric with ${pick(['a relaxed', 'a regular', 'an oversized'])} fit. Sample product for an educational clone.`,
     price,
     compareAtPrice,
     currency: 'EUR',
