@@ -1,5 +1,5 @@
 /** Types for UI state (modals, drawers, toasts). */
-import type { Product } from './catalog'
+import type { Product } from './catalog.js'
 
 export type ModalName = 'login' | 'address' | 'quick-view' | 'review' | null
 
