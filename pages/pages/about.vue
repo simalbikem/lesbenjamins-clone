@@ -28,5 +28,5 @@ useSeoMeta({
 <style scoped>
 .static-page { max-width: 820px; margin: 0 auto; padding: var(--space-6) var(--space-4) 0; display: flex; flex-direction: column; gap: var(--space-6); }
 .static-page__body { font-size: 15px; line-height: 1.7; }
-.static-page__body h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.1em; margin-top: var(--space-8); }
+.static-page__body h2 { font-size: 14px; margin-top: var(--space-8); }
 </style>

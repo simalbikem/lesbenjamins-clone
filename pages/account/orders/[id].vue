@@ -62,10 +62,10 @@ async function cancel(): Promise<void> {
 .order { display: flex; flex-direction: column; gap: var(--space-4); }
 .order__loading { display: flex; justify-content: center; padding: var(--space-8); }
 .order__head { display: flex; align-items: center; gap: var(--space-3); }
-.order__date { margin: 0; font-size: 13px; color: var(--color-muted); }
+.order__date { margin: 0; font-size: 14px; color: var(--color-muted); }
 .order__grid { display: grid; grid-template-columns: 1fr; gap: var(--space-6); }
 .order__side { display: flex; flex-direction: column; gap: var(--space-4); }
-.order__totals { margin: 0; display: flex; flex-direction: column; gap: var(--space-2); font-size: 13px; }
+.order__totals { margin: 0; display: flex; flex-direction: column; gap: var(--space-2); font-size: 14px; }
 .order__totals div { display: flex; justify-content: space-between; }
 .order__totals dd { margin: 0; }
 .order__total { font-weight: 700; padding-top: var(--space-2); border-top: 1px solid var(--color-border); }

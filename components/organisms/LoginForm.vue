@@ -38,6 +38,6 @@ async function submit(): Promise<void> {
 
 <style scoped>
 .auth-form { display: flex; flex-direction: column; gap: var(--space-4); }
-.auth-form__error { margin: 0; padding: var(--space-3); background: #fbeaec; color: var(--color-sale); font-size: 13px; }
-.auth-form__link { font-size: 12px; text-decoration: underline; align-self: flex-start; }
+.auth-form__error { margin: 0; padding: var(--space-3); background: #fbeaec; color: var(--color-sale); font-size: 14px; }
+.auth-form__link { font-size: 14px; text-decoration: underline; align-self: flex-start; }
 </style>

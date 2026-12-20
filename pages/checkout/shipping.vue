@@ -43,13 +43,13 @@ function priceFor(price: number, method: string): number {
 
 <style scoped>
 .step { display: flex; flex-direction: column; gap: var(--space-6); }
-.step__address { display: flex; justify-content: space-between; gap: var(--space-4); padding: var(--space-3) var(--space-4); border: 1px solid var(--color-border); font-size: 13px; }
+.step__address { display: flex; justify-content: space-between; gap: var(--space-4); padding: var(--space-3) var(--space-4); border: 1px solid var(--color-border); font-size: 14px; }
 .step__change { text-decoration: underline; }
 .step__options { display: flex; flex-direction: column; gap: var(--space-3); }
 .step__option { display: flex; justify-content: space-between; align-items: center; padding: var(--space-4); border: 1px solid var(--color-border); cursor: pointer; }
 .step__option--active { border-color: var(--color-accent); }
 .step__label { display: block; font-weight: 600; }
-.step__days { display: block; font-size: 12px; color: var(--color-muted); }
-.step__price { font-size: 13px; }
+.step__days { display: block; font-size: 14px; color: var(--color-muted); }
+.step__price { font-size: 14px; }
 .step__nav { display: flex; justify-content: space-between; align-items: center; padding-top: var(--space-6); border-top: 1px solid var(--color-border); }
 </style>

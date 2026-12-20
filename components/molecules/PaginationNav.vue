@@ -42,7 +42,7 @@ function go(page: number): void {
 
 <style scoped>
 .pagination { display: flex; justify-content: center; align-items: center; gap: var(--space-1); padding: var(--space-8) 0; }
-.pagination__page { min-width: 36px; height: 36px; border: 1px solid transparent; background: none; font: inherit; font-size: 13px; cursor: pointer; }
+.pagination__page { min-width: 36px; height: 36px; border: 1px solid transparent; background: none; font: inherit; font-size: 14px; cursor: pointer; }
 .pagination__page--active { border-color: var(--color-accent); font-weight: 700; }
 .pagination__gap { padding: 0 var(--space-2); color: var(--color-muted); }
 </style>

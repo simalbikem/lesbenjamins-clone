@@ -44,8 +44,8 @@ onMounted(load)
 <style scoped>
 .orders { display: flex; flex-direction: column; gap: var(--space-6); }
 .orders__skeleton { display: flex; flex-direction: column; gap: var(--space-2); }
-.orders__table { width: 100%; border-collapse: collapse; font-size: 13px; }
-.orders__table th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-muted); padding: var(--space-2) var(--space-2) var(--space-2) 0; border-bottom: 1px solid var(--color-border); }
+.orders__table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.orders__table th { text-align: left; font-size: 14px; color: var(--color-muted); padding: var(--space-2) var(--space-2) var(--space-2) 0; border-bottom: 1px solid var(--color-border); }
 .orders__table td { padding: var(--space-4) var(--space-2) var(--space-4) 0; border-bottom: 1px solid var(--color-border); }
 .orders__link { text-decoration: underline; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }

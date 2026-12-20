@@ -53,7 +53,7 @@ useSeoMeta({
 .page { max-width: var(--container); margin: 0 auto; padding: var(--space-4); }
 .page__header { display: flex; flex-direction: column; gap: var(--space-4); padding: var(--space-6) 0 var(--space-2); }
 .page__search { max-width: 640px; }
-.page__summary { margin: 0; font-size: 13px; color: var(--color-muted); }
+.page__summary { margin: 0; font-size: 14px; color: var(--color-muted); }
 @media (min-width: 1024px) {
   .page { padding: var(--space-6) var(--space-8); }
 }

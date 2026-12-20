@@ -30,6 +30,6 @@ function toggle(option: string, checked: boolean): void {
 
 <style scoped>
 .filter-group { border-bottom: 1px solid var(--color-border); }
-.filter-group__toggle { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: var(--space-4) 0; border: 0; background: none; font: inherit; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; cursor: pointer; }
+.filter-group__toggle { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: var(--space-4) 0; border: 0; background: none; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
 .filter-group__list { list-style: none; margin: 0; padding: 0 0 var(--space-4); display: flex; flex-direction: column; gap: var(--space-2); }
 </style>

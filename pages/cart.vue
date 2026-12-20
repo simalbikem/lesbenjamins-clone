@@ -57,9 +57,9 @@ async function checkout(): Promise<void> {
 .cart-page { max-width: 1200px; margin: 0 auto; padding: var(--space-6) var(--space-4) 0; display: flex; flex-direction: column; gap: var(--space-6); }
 .cart-page__loading { display: flex; justify-content: center; padding: 64px; }
 .cart-page__grid { display: grid; grid-template-columns: 1fr; gap: var(--space-8); align-items: start; }
-.cart-page__shipping { margin: 0; padding: var(--space-3) var(--space-4); background: #f7f7f7; font-size: 13px; }
+.cart-page__shipping { margin: 0; padding: var(--space-3) var(--space-4); background: #f7f7f7; font-size: 14px; }
 .cart-page__continue { margin-top: var(--space-4); }
-.cart-page__hint { margin: 0; font-size: 12px; color: var(--color-muted); text-align: center; }
+.cart-page__hint { margin: 0; font-size: 14px; color: var(--color-muted); text-align: center; }
 @media (min-width: 1024px) {
   .cart-page__grid { grid-template-columns: 1fr 380px; }
 }

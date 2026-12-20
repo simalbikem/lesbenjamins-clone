@@ -72,8 +72,8 @@ async function submit(): Promise<void> {
 .auth-page { width: 100%; max-width: 480px; display: flex; flex-direction: column; gap: var(--space-6); }
 .auth-page__form { display: flex; flex-direction: column; gap: var(--space-4); }
 .auth-page__row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3); }
-.auth-page__error { margin: 0; padding: var(--space-3); background: #fbeaec; color: var(--color-sale); font-size: 13px; }
-.auth-page__field-error { margin: var(--space-1) 0 0; font-size: 12px; color: var(--color-sale); }
+.auth-page__error { margin: 0; padding: var(--space-3); background: #fbeaec; color: var(--color-sale); font-size: 14px; }
+.auth-page__field-error { margin: var(--space-1) 0 0; font-size: 14px; color: var(--color-sale); }
 .auth-page__link { text-decoration: underline; }
-.auth-page__switch { margin: 0; font-size: 13px; text-align: center; }
+.auth-page__switch { margin: 0; font-size: 14px; text-align: center; }
 </style>

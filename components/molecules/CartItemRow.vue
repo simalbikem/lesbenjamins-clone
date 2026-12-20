@@ -36,7 +36,7 @@ const quantity = computed({
 .cart-item { display: grid; grid-template-columns: 96px 1fr; gap: var(--space-4); padding: var(--space-4) 0; border-bottom: 1px solid var(--color-border); }
 .cart-item--compact { grid-template-columns: 72px 1fr; }
 .cart-item__info { display: flex; flex-direction: column; gap: var(--space-1); }
-.cart-item__name { font-size: 13px; font-weight: 600; text-transform: uppercase; }
-.cart-item__meta { margin: 0; font-size: 12px; color: var(--color-muted); }
+.cart-item__name { font-size: 14px; font-weight: 600; }
+.cart-item__meta { margin: 0; font-size: 14px; color: var(--color-muted); }
 .cart-item__actions { display: flex; align-items: center; gap: var(--space-4); margin-top: var(--space-2); }
 </style>

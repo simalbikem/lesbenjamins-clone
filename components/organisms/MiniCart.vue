@@ -44,11 +44,11 @@ const progress = computed(() => Math.min(100, (cart.subtotal / FREE_SHIPPING_THR
 </template>
 
 <style scoped>
-.mini-cart__shipping { padding: var(--space-4) 0; font-size: 12px; }
+.mini-cart__shipping { padding: var(--space-4) 0; font-size: 14px; }
 .mini-cart__shipping p { margin: 0 0 var(--space-2); }
 .mini-cart__bar { height: 3px; background: var(--color-border); }
 .mini-cart__bar span { display: block; height: 100%; background: var(--color-accent); transition: width 0.3s; }
-.mini-cart__total { display: flex; justify-content: space-between; font-weight: 700; text-transform: uppercase; font-size: 13px; }
-.mini-cart__note { margin: var(--space-2) 0 var(--space-4); font-size: 11px; color: var(--color-muted); }
+.mini-cart__total { display: flex; justify-content: space-between; font-weight: 700; font-size: 14px; }
+.mini-cart__note { margin: var(--space-2) 0 var(--space-4); font-size: 14px; color: var(--color-muted); }
 .mini-cart__actions { display: grid; gap: var(--space-2); }
 </style>

@@ -43,6 +43,6 @@ async function submit(): Promise<void> {
 .auth-page { width: 100%; max-width: 420px; display: flex; flex-direction: column; gap: var(--space-6); }
 .auth-page__form { display: flex; flex-direction: column; gap: var(--space-4); }
 .auth-page__text { margin: 0; font-size: 14px; color: var(--color-muted); }
-.auth-page__error { margin: 0; padding: var(--space-3); background: #fbeaec; color: var(--color-sale); font-size: 13px; }
-.auth-page__link { font-size: 13px; text-decoration: underline; text-align: center; }
+.auth-page__error { margin: 0; padding: var(--space-3); background: #fbeaec; color: var(--color-sale); font-size: 14px; }
+.auth-page__link { font-size: 14px; text-decoration: underline; text-align: center; }
 </style>

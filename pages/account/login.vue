@@ -23,5 +23,5 @@ async function onSuccess(): Promise<void> {
 
 <style scoped>
 .auth-page { width: 100%; max-width: 420px; display: flex; flex-direction: column; gap: var(--space-6); }
-.auth-page__notice { margin: 0; padding: var(--space-3); background: #fff7e0; font-size: 13px; }
+.auth-page__notice { margin: 0; padding: var(--space-3); background: #fff7e0; font-size: 14px; }
 </style>

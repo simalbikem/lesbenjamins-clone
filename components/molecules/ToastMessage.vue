@@ -17,7 +17,7 @@ defineEmits<{ dismiss: [id: number] }>()
 </template>
 
 <style scoped>
-.toast { display: flex; align-items: center; gap: var(--space-3); min-width: 280px; max-width: 380px; padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4); background: var(--color-accent); color: #fff; font-size: 13px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); }
+.toast { display: flex; align-items: center; gap: var(--space-3); min-width: 280px; max-width: 380px; padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4); background: var(--color-accent); color: #fff; font-size: 14px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); }
 .toast--error { background: var(--color-sale); }
 .toast__text { flex: 1; }
 </style>

@@ -32,9 +32,9 @@ async function logout(): Promise<void> {
 
 <style scoped>
 .account-nav { display: flex; flex-direction: column; gap: var(--space-4); }
-.account-nav__hello { margin: 0; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+.account-nav__hello { margin: 0; font-size: 14px; font-weight: 700; }
 .account-nav__list { list-style: none; margin: 0; padding: 0; display: flex; gap: var(--space-4); overflow-x: auto; }
-.account-nav__link { font-size: 13px; white-space: nowrap; color: var(--color-muted); }
+.account-nav__link { font-size: 14px; white-space: nowrap; color: var(--color-muted); }
 .account-nav__link--active, .account-nav__link:hover { color: var(--color-text); text-decoration: underline; text-underline-offset: 4px; }
 .account-nav :deep(.app-button--link) { align-self: flex-start; }
 @media (min-width: 768px) {

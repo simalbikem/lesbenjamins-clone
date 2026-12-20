@@ -79,8 +79,8 @@ async function submit(q: string): Promise<void> {
 .search-overlay__item { display: block; padding: var(--space-2) 0; font-size: 14px; }
 .search-overlay__item:hover { text-decoration: underline; }
 .search-overlay__item--query { font-weight: 700; }
-.search-overlay__type { display: inline-block; width: 80px; font-size: 10px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-muted); }
-.search-overlay__empty { max-width: 900px; margin: var(--space-4) auto 0; color: var(--color-muted); font-size: 13px; }
+.search-overlay__type { display: inline-block; width: 80px; font-size: 14px; color: var(--color-muted); }
+.search-overlay__empty { max-width: 900px; margin: var(--space-4) auto 0; color: var(--color-muted); font-size: 14px; }
 .search-enter-active, .search-leave-active { transition: opacity 0.2s; }
 .search-enter-from, .search-leave-to { opacity: 0; }
 </style>

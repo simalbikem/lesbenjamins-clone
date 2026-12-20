@@ -20,7 +20,7 @@ withDefaults(defineProps<{ label: string; forId: string; error?: string | null; 
 
 <style scoped>
 .form-field { display: flex; flex-direction: column; gap: 6px; }
-.form-field__label { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; }
-.form-field__error { margin: 0; font-size: 12px; color: var(--color-sale); }
-.form-field__hint { margin: 0; font-size: 12px; color: var(--color-muted); }
+.form-field__label { font-size: 14px; font-weight: 600; }
+.form-field__error { margin: 0; font-size: 14px; color: var(--color-sale); }
+.form-field__hint { margin: 0; font-size: 14px; color: var(--color-muted); }
 </style>

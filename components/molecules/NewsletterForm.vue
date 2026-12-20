@@ -31,8 +31,8 @@ function onSubmit(): void {
 
 <style scoped>
 .newsletter { display: flex; flex-direction: column; gap: var(--space-2); }
-.newsletter__label { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; }
+.newsletter__label { font-size: 14px; font-weight: 600; }
 .newsletter__row { display: flex; }
-.newsletter__error { margin: 0; font-size: 12px; color: var(--color-sale); }
+.newsletter__error { margin: 0; font-size: 14px; color: var(--color-sale); }
 .newsletter--inverted :deep(.app-button) { border-color: #fff; color: #fff; }
 </style>

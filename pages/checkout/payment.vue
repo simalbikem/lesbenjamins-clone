@@ -72,7 +72,7 @@ async function pay(): Promise<void> {
 
 <style scoped>
 .step { display: flex; flex-direction: column; gap: var(--space-6); }
-.step__notice { margin: 0; padding: var(--space-3) var(--space-4); background: #fff7e0; font-size: 13px; }
+.step__notice { margin: 0; padding: var(--space-3) var(--space-4); background: #fff7e0; font-size: 14px; }
 .step__form { display: flex; flex-direction: column; gap: var(--space-4); }
 .step__row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3); }
 .step__nav { display: flex; justify-content: space-between; align-items: center; padding-top: var(--space-6); border-top: 1px solid var(--color-border); }

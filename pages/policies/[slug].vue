@@ -32,9 +32,9 @@ useSeoMeta({
 
 <style scoped>
 .policy { max-width: 820px; margin: 0 auto; padding: var(--space-6) var(--space-4) 0; display: flex; flex-direction: column; gap: var(--space-4); }
-.policy__updated { margin: 0; font-size: 12px; color: var(--color-muted); }
-.policy__section h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.1em; margin: var(--space-4) 0 var(--space-2); }
+.policy__updated { margin: 0; font-size: 14px; color: var(--color-muted); }
+.policy__section h2 { font-size: 14px; margin: var(--space-4) 0 var(--space-2); }
 .policy__section p { margin: 0; font-size: 15px; line-height: 1.7; }
-.policy__nav { display: flex; flex-wrap: wrap; gap: var(--space-4); padding-top: var(--space-8); border-top: 1px solid var(--color-border); font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; }
+.policy__nav { display: flex; flex-wrap: wrap; gap: var(--space-4); padding-top: var(--space-8); border-top: 1px solid var(--color-border); font-size: 14px; }
 .policy__nav a.router-link-active { text-decoration: underline; }
 </style>

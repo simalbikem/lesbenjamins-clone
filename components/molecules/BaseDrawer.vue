@@ -50,7 +50,7 @@ onBeforeUnmount(() => {
 .drawer--right { justify-content: flex-end; }
 .drawer__panel { display: flex; flex-direction: column; width: 100%; height: 100%; background: #fff; }
 .drawer__header { display: flex; justify-content: space-between; align-items: center; padding: var(--space-3) var(--space-3) var(--space-3) var(--space-6); border-bottom: 1px solid var(--color-border); }
-.drawer__title { margin: 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.12em; }
+.drawer__title { margin: 0; font-size: 14px; }
 .drawer__body { flex: 1; overflow-y: auto; padding: 0 var(--space-6); }
 .drawer__footer { padding: var(--space-4) var(--space-6); border-top: 1px solid var(--color-border); }
 .drawer-right-enter-active, .drawer-right-leave-active, .drawer-left-enter-active, .drawer-left-leave-active { transition: opacity 0.25s; }

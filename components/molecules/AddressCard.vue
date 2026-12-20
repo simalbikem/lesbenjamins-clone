@@ -34,8 +34,8 @@ defineEmits<{ select: []; edit: []; remove: [] }>()
 .address-card { padding: var(--space-4); border: 1px solid var(--color-border); display: flex; flex-direction: column; gap: var(--space-2); }
 .address-card--selectable { cursor: pointer; }
 .address-card--selected { border-color: var(--color-accent); }
-.address-card__head { display: flex; align-items: center; gap: var(--space-2); font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; }
+.address-card__head { display: flex; align-items: center; gap: var(--space-2); font-size: 14px; }
 .address-card__check { margin-left: auto; }
-.address-card__text { margin: 0; font-size: 13px; line-height: 1.6; color: #333; }
+.address-card__text { margin: 0; font-size: 14px; line-height: 1.6; color: #333; }
 .address-card__actions { display: flex; gap: var(--space-4); }
 </style>

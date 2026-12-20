@@ -77,9 +77,9 @@ watch(() => route.path, () => {
 <style scoped>
 .review-form { display: flex; flex-direction: column; gap: var(--space-4); }
 .review-form__stars { border: 0; padding: 0; margin: 0; }
-.review-form__legend { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: var(--space-2); }
+.review-form__legend { font-size: 14px; font-weight: 600; margin-bottom: var(--space-2); }
 .review-form__star { border: 0; background: none; font-size: 28px; color: #d0d0d0; cursor: pointer; padding: 0 2px; }
 .review-form__star--on { color: var(--color-accent); }
-.review-form__error { margin: var(--space-1) 0 0; font-size: 12px; color: var(--color-sale); }
+.review-form__error { margin: var(--space-1) 0 0; font-size: 14px; color: var(--color-sale); }
 .review-form__textarea { width: 100%; padding: 12px 14px; font: inherit; font-size: 14px; border: 1px solid var(--color-border); resize: vertical; }
 </style>

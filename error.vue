@@ -30,7 +30,7 @@ function goHome(): void {
 <style scoped>
 .error-page { padding: 96px var(--space-4); text-align: center; }
 .error-page__code { font-size: 64px; font-weight: 700; margin: 0; }
-.error-page__title { text-transform: uppercase; letter-spacing: 0.1em; }
+.error-page__title { }
 .error-page__text { color: var(--color-muted); }
-.error-page__button { margin-top: var(--space-6); padding: var(--space-3) var(--space-8); background: var(--color-accent); color: #fff; border: 0; text-transform: uppercase; letter-spacing: 0.1em; cursor: pointer; }
+.error-page__button { margin-top: var(--space-6); padding: var(--space-3) var(--space-8); background: var(--color-accent); color: #fff; border: 0; cursor: pointer; }
 </style>

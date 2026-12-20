@@ -32,9 +32,9 @@ const total = computed(() => cart.subtotal + (props.shippingCost ?? 0))
 
 <style scoped>
 .summary { padding: var(--space-6); background: #f7f7f7; display: flex; flex-direction: column; gap: var(--space-4); }
-.summary__lines { margin: 0; display: flex; flex-direction: column; gap: var(--space-2); font-size: 13px; }
+.summary__lines { margin: 0; display: flex; flex-direction: column; gap: var(--space-2); font-size: 14px; }
 .summary__line { display: flex; justify-content: space-between; }
 .summary__line dd { margin: 0; }
-.summary__line--total { padding-top: var(--space-3); border-top: 1px solid var(--color-border); font-weight: 700; text-transform: uppercase; }
+.summary__line--total { padding-top: var(--space-3); border-top: 1px solid var(--color-border); font-weight: 700; }
 .summary__muted { color: var(--color-muted); }
 </style>

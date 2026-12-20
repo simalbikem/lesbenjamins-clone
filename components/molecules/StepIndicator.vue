@@ -24,7 +24,7 @@ defineProps<{ steps: CheckoutStep[]; current: string }>()
 </template>
 
 <style scoped>
-.steps { display: flex; gap: var(--space-6); list-style: none; margin: 0; padding: 0; font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-muted); }
+.steps { display: flex; gap: var(--space-6); list-style: none; margin: 0; padding: 0; font-size: 14px; color: var(--color-muted); }
 .steps__item--active { color: var(--color-text); font-weight: 700; }
 .steps__item--done { color: var(--color-text); }
 .steps__item--done a { text-decoration: underline; text-underline-offset: 3px; }

@@ -59,7 +59,7 @@ function writeReview(): void {
 .reviews__item { padding: var(--space-4) 0; border-bottom: 1px solid var(--color-border); }
 .reviews__title { margin: var(--space-2) 0 var(--space-1); font-weight: 700; font-size: 14px; }
 .reviews__body { margin: 0; font-size: 14px; line-height: 1.6; }
-.reviews__meta { margin: var(--space-2) 0 0; font-size: 12px; color: var(--color-muted); }
+.reviews__meta { margin: var(--space-2) 0 0; font-size: 14px; color: var(--color-muted); }
 @media (min-width: 1024px) {
   .reviews { grid-template-columns: 280px 1fr; }
 }
