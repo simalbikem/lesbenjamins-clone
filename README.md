@@ -74,7 +74,7 @@ and saves a screenshot of every step to `tests/screenshots/`.
 |-------------|---------|--------------|
 | Pages (`pages/`) | 15 | 26 route files + `error.vue` |
 | Layouts | 4 | 4 (default, auth, checkout, account) |
-| Atoms / molecules / organisms | 15 / 12 / 8 | 18 / 22 / 25 |
+| Atoms / molecules / organisms | 15 / 12 / 8 | 18 / 23 / 27 |
 | Pinia stores | 5 | 9 (auth, cart, favorites, catalog, ui, reviews, addresses, orders, checkout) |
 | Composables | 6 | 6 (useApi, useToast, useDebounce, useProductListing, useFirebase, useFormValidation) |
 | Route middleware | 3 | 4 (auth, guest, cart-not-empty, checkout-step) |

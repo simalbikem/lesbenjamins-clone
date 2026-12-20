@@ -66,10 +66,11 @@ Note: the target site has no FAQ page. The PDF requires one, so it is added in t
 | Country / currency      | Dropdown       | Footer and header selector           | ui             |
 | Toast notifications     | Toast          | Cart, wishlist, form results         | ui             |
 
-## Main navigation (from the target site)
+## Main navigation
 
+- Left: Sale, Women, Men, New, Classics, Collections, Accessories
+- Classics: Men, Women, Kids, clothing categories
 - Collections: Seasons, Collabs, Drops, Essentials
-- Classics: Men, Women, Kids
-- Halo, Core
 - Accessories: Bags, Caps, Eyewear, Towels, Slides
-- Footer: About, Contact, Return and refund, Terms, Shipping, Privacy, newsletter, social links
+- Right: Halo, Core, search, account, wishlist, cart
+- Footer: special pages, collections, brand, customer service, newsletter, social links
