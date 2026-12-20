@@ -1,0 +1,61 @@
+<script setup lang="ts">
+/** Molecule: product tile used in grids and carousels. */
+import type { Product } from '~/types'
+
+const props = withDefaults(defineProps<{ product: Product; favorite?: boolean; eager?: boolean }>(), {
+  favorite: false,
+  eager: false,
+})
+defineEmits<{ 'toggle-favorite': [product: Product]; 'quick-view': [product: Product] }>()
+
+const soldOut = computed(() => props.product.variants.every((v) => v.stock === 0))
+const secondImage = computed(() => props.product.images[1] ?? props.product.images[0])
+const colorCount = computed(() => new Set(props.product.variants.map((v) => v.color)).size)
+</script>
+
+<template>
+  <article class="product-card">
+    <div class="product-card__media">
+      <NuxtLink :to="`/products/${product.slug}`" class="product-card__link">
+        <AppImage v-if="product.images[0]" :src="product.images[0].url" :alt="product.images[0].alt" :eager="eager" />
+        <AppImage v-if="secondImage" :src="secondImage.url" :alt="secondImage.alt" class="product-card__hover" />
+      </NuxtLink>
+      <div class="product-card__badges">
+        <AppBadge v-if="soldOut" variant="muted">Sold out</AppBadge>
+        <AppBadge v-else-if="product.compareAtPrice" variant="sale">Sale</AppBadge>
+        <AppBadge v-else-if="product.isNew" variant="new">New</AppBadge>
+      </div>
+      <AppIconButton
+        class="product-card__fav"
+        :label="favorite ? 'Remove from wishlist' : 'Add to wishlist'"
+        @click="$emit('toggle-favorite', product)"
+      >
+        <AppIcon :name="favorite ? 'heart-filled' : 'heart'" :size="18" />
+      </AppIconButton>
+      <AppButton class="product-card__quick" variant="secondary" size="sm" block @click="$emit('quick-view', product)">
+        Quick view
+      </AppButton>
+    </div>
+    <div class="product-card__body">
+      <NuxtLink :to="`/products/${product.slug}`" class="product-card__name">{{ product.name }}</NuxtLink>
+      <ProductPrice :price="product.price" :compare-at-price="product.compareAtPrice" :currency="product.currency" />
+      <p v-if="colorCount > 1" class="product-card__colors">{{ colorCount }} colors</p>
+    </div>
+  </article>
+</template>
+
+<style scoped>
+.product-card__media { position: relative; overflow: hidden; }
+.product-card__link { display: block; position: relative; }
+.product-card__hover { position: absolute; inset: 0; opacity: 0; transition: opacity 0.25s; }
+.product-card__badges { position: absolute; top: var(--space-2); left: var(--space-2); }
+.product-card__fav { position: absolute; top: 0; right: 0; }
+.product-card__quick { position: absolute; left: var(--space-2); right: var(--space-2); bottom: var(--space-2); width: auto; background: #fff; opacity: 0; transform: translateY(8px); transition: opacity 0.2s, transform 0.2s; }
+.product-card__body { display: flex; flex-direction: column; gap: var(--space-1); padding: var(--space-3) 0; }
+.product-card__name { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; }
+.product-card__colors { margin: 0; font-size: 11px; color: var(--color-muted); }
+@media (hover: hover) {
+  .product-card__media:hover .product-card__hover { opacity: 1; }
+  .product-card__media:hover .product-card__quick { opacity: 1; transform: none; }
+}
+</style>
