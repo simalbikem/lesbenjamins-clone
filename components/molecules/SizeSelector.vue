@@ -29,10 +29,10 @@ const selected = defineModel<string>({ default: '' })
 
 <style scoped>
 .size-selector { border: 0; padding: 0; margin: 0; }
-.size-selector__legend { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: var(--space-2); }
-.size-selector__grid { display: flex; flex-wrap: wrap; gap: var(--space-2); }
-.size-selector__option { min-width: 48px; padding: 10px; border: 1px solid var(--color-border); background: #fff; font: inherit; font-size: 12px; cursor: pointer; }
-.size-selector__option--active { border-color: var(--color-accent); background: var(--color-accent); color: #fff; }
+.size-selector__legend { font-size: 16px; margin-bottom: var(--space-2); }
+.size-selector__grid { display: flex; flex-wrap: wrap; gap: 6px; }
+.size-selector__option { min-width: 50px; height: 47px; padding: 0 18px; border: 1px solid #b5b5b5; background: #fff; color: inherit; font: inherit; font-size: 17px; cursor: pointer; }
+.size-selector__option--active { border-color: var(--color-accent); box-shadow: inset 0 0 0 1px var(--color-accent); }
 .size-selector__option:disabled { color: #bbb; text-decoration: line-through; cursor: not-allowed; }
-.size-selector__error { color: var(--color-sale); font-size: 12px; margin: var(--space-2) 0 0; }
+.size-selector__error { color: var(--color-sale); font-size: 14px; margin: var(--space-2) 0 0; }
 </style>

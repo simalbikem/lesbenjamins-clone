@@ -46,6 +46,7 @@ function goTo(i: number): void {
 .gallery__dot--active { background: var(--color-accent); }
 @media (min-width: 1024px) {
   .gallery__track { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2); overflow: visible; }
+  .gallery__item:first-child, .gallery__item:last-child:nth-child(even) { grid-column: 1 / -1; }
   .gallery__dots { display: none; }
 }
 </style>

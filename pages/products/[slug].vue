@@ -67,8 +67,8 @@ useSeoMeta({
 .pdp__section { padding-top: 64px; }
 .pdp__title { margin-bottom: var(--space-6); }
 @media (min-width: 1024px) {
-  .pdp { padding: var(--space-6) var(--space-8); }
-  .pdp__main { grid-template-columns: 1.6fr 1fr; gap: 48px; }
+  .pdp { padding: 26px var(--gutter); }
+  .pdp__main { grid-template-columns: 1.27fr 1fr; gap: 40px; }
   .pdp__info { position: sticky; top: 100px; align-self: start; }
 }
 </style>

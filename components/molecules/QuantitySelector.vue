@@ -25,7 +25,8 @@ function change(step: number): void {
 </template>
 
 <style scoped>
-.qty { display: inline-flex; align-items: center; border: 1px solid var(--color-border); }
-.qty__value { min-width: 28px; text-align: center; font-size: 13px; }
+.qty { display: inline-flex; align-items: center; border: 1px solid #b5b5b5; }
+.qty__value { min-width: 28px; text-align: center; font-size: 16px; }
+.qty--md { height: 50px; }
 .qty--sm :deep(.app-icon-button) { width: 30px; height: 30px; }
 </style>
