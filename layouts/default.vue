@@ -1,15 +1,16 @@
-<!-- Template: storefront layout with header and footer. No data, slots only. -->
+<!-- Template: storefront layout. Places the header, footer and global overlays around the page. -->
 <template>
   <div class="layout layout--default">
-    <header class="layout__header">
-      <slot name="header" />
-    </header>
+    <SiteHeader />
     <main class="layout__main">
       <slot />
     </main>
-    <footer class="layout__footer">
-      <slot name="footer" />
-    </footer>
+    <SiteFooter />
+    <MobileMenu />
+    <MiniCart />
+    <SearchOverlay />
+    <QuickViewModal />
+    <ToastContainer />
   </div>
 </template>
 

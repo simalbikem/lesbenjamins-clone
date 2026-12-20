@@ -1,20 +1,20 @@
-<!-- Template: account area with a side menu slot. -->
+<!-- Template: account area with header, side menu slot and footer. -->
 <template>
   <div class="layout layout--account">
-    <header class="layout__header">
-      <slot name="header" />
-    </header>
+    <SiteHeader />
     <div class="layout__body">
-      <nav class="layout__nav">
+      <nav class="layout__nav" aria-label="Account">
         <slot name="nav" />
       </nav>
       <main class="layout__main">
         <slot />
       </main>
     </div>
-    <footer class="layout__footer">
-      <slot name="footer" />
-    </footer>
+    <SiteFooter />
+    <MobileMenu />
+    <MiniCart />
+    <SearchOverlay />
+    <ToastContainer />
   </div>
 </template>
 
