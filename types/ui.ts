@@ -54,3 +54,12 @@ export interface FilterFacets {
   genders: string[]
   price: { min: number; max: number }
 }
+
+/** Selected filters on a listing page. Prices are kept as strings from inputs. */
+export interface FilterState {
+  sizes: string[]
+  colors: string[]
+  genders: string[]
+  minPrice: string
+  maxPrice: string
+}
