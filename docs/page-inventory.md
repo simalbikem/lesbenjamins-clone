@@ -18,32 +18,36 @@ placeholder or AI generated images and generated sample data.
 | 5  | `/collabs/[slug]`              | `collabs/[slug].vue`                   | Shopping     | SSR    | default  |                   |
 | 6  | `/sale`                        | `sale.vue`                             | Shopping     | SSR    | default  |                   |
 | 7  | `/cart`                        | `cart.vue`                             | Purchase     | CSR    | default  |                   |
-| 8  | `/checkout` (parent)           | `checkout.vue`                         | Purchase     | CSR    | checkout | auth, cart-not-empty |
-| 9  | `/checkout/address`            | `checkout/address.vue`                 | Purchase     | CSR    | checkout | (parent)          |
-| 10 | `/checkout/shipping`           | `checkout/shipping.vue`                | Purchase     | CSR    | checkout | (parent)          |
-| 11 | `/checkout/payment`            | `checkout/payment.vue`                 | Purchase     | CSR    | checkout | (parent)          |
-| 12 | `/checkout/success`            | `checkout/success.vue`                 | Purchase     | CSR    | checkout | auth              |
+| 8  | `/checkout` (parent)           | `checkout.vue`                         | Purchase     | CSR    | checkout | auth              |
+| 9  | `/checkout/address`            | `checkout/address.vue`                 | Purchase     | CSR    | checkout | cart-not-empty, checkout-step |
+| 10 | `/checkout/shipping`           | `checkout/shipping.vue`                | Purchase     | CSR    | checkout | cart-not-empty, checkout-step |
+| 11 | `/checkout/payment`            | `checkout/payment.vue`                 | Purchase     | CSR    | checkout | cart-not-empty, checkout-step |
+| 12 | `/checkout/success`            | `checkout/success.vue`                 | Purchase     | CSR    | checkout | (parent: auth)    |
 | 13 | `/account/login`               | `account/login.vue`                    | Identity     | CSR    | auth     | guest             |
 | 14 | `/account/register`            | `account/register.vue`                 | Identity     | CSR    | auth     | guest             |
 | 15 | `/account/reset-password`      | `account/reset-password.vue`           | Identity     | CSR    | auth     | guest             |
-| 16 | `/account` (parent)            | `account.vue`                          | Account      | CSR    | account  | auth              |
-| 17 | `/account` (profile)           | `account/index.vue`                    | Account      | CSR    | account  | (parent)          |
-| 18 | `/account/orders`              | `account/orders/index.vue`             | Account      | CSR    | account  | (parent)          |
-| 19 | `/account/orders/[id]`         | `account/orders/[id].vue`              | Account      | CSR    | account  | (parent)          |
-| 20 | `/account/addresses`           | `account/addresses.vue`                | Account      | CSR    | account  | (parent)          |
-| 21 | `/account/wishlist`            | `account/wishlist.vue`                 | Account      | CSR    | account  | (parent)          |
-| 22 | `/account/reviews`             | `account/reviews.vue`                  | Account      | CSR    | account  | (parent)          |
-| 23 | `/pages/about`                 | `pages/about.vue`                      | Information  | SSG    | default  |                   |
-| 24 | `/pages/contact`               | `pages/contact.vue`                    | Information  | SSG    | default  |                   |
-| 25 | `/pages/faq`                   | `pages/faq.vue`                        | Information  | SSG    | default  |                   |
-| 26 | `/policies/[slug]`             | `policies/[slug].vue` (privacy, refund, terms, shipping) | Information | SSG | default | |
-| 27 | 404 (any unknown path)         | `[...slug].vue` + `error.vue`          | System       | SSR    | default  |                   |
-| 28 | General error                  | `error.vue`                            | System       | n/a    | default  |                   |
+| 16 | `/account` (profile)           | `account/index.vue`                    | Account      | CSR    | account  | auth              |
+| 17 | `/account/orders`              | `account/orders/index.vue`             | Account      | CSR    | account  | auth              |
+| 18 | `/account/orders/[id]`         | `account/orders/[id].vue`              | Account      | CSR    | account  | auth              |
+| 19 | `/account/addresses`           | `account/addresses.vue`                | Account      | CSR    | account  | auth              |
+| 20 | `/account/wishlist`            | `account/wishlist.vue`                 | Account      | CSR    | account  | auth              |
+| 21 | `/account/reviews`             | `account/reviews.vue`                  | Account      | CSR    | account  | auth              |
+| 22 | `/pages/about`                 | `pages/about.vue`                      | Information  | SSG    | default  |                   |
+| 23 | `/pages/contact`               | `pages/contact.vue`                    | Information  | SSG    | default  |                   |
+| 24 | `/pages/faq`                   | `pages/faq.vue`                        | Information  | SSG    | default  |                   |
+| 25 | `/policies/[slug]`             | `policies/[slug].vue` (privacy, refund, terms, shipping) | Information | SSG | default | |
+| 26 | 404 (any unknown path)         | `[...slug].vue` + `error.vue`          | System       | SSR    | default  |                   |
+| 27 | General error                  | `error.vue`                            | System       | n/a    | default  |                   |
 
-Totals: 27 route files (minimum 15). Render: 8 SSR, 4+ SSG routes (7 prerendered URLs), 15 CSR.
+Totals: 26 route files plus `error.vue` (minimum 15). Render: 7 SSR route files, 4 SSG route files
+(7 prerendered URLs), 15 CSR route files.
+
+Note: an `account.vue` parent route was planned, but it would also wrap the login and register
+pages (they live under `/account/`). Each account page therefore declares `layout: 'account'` and
+`middleware: 'auth'` itself, and the account side menu lives in the account layout.
 
 Dynamic and nested routes (minimum 4): `collections/[slug]`, `products/[slug]`, `collabs/[slug]`,
-`policies/[slug]`, `account/orders/[id]`, nested `checkout/*` and `account/*`.
+`policies/[slug]`, `account/orders/[id]`, and the nested `checkout.vue` parent with 4 child steps.
 
 Note: the target site has no FAQ page. The PDF requires one, so it is added in the target's style.
 
