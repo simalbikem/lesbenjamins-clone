@@ -65,8 +65,16 @@ export default defineNuxtConfig({
 
   nitro: {
     prerender: {
-      // Static info page URLs are added here in step 3, when the pages exist.
-      routes: [],
+      // Static information pages rendered to HTML at build time.
+      routes: [
+        '/pages/about',
+        '/pages/contact',
+        '/pages/faq',
+        '/policies/privacy-policy',
+        '/policies/refund-policy',
+        '/policies/terms-of-service',
+        '/policies/shipping-policy',
+      ],
       failOnError: true,
     },
   },
