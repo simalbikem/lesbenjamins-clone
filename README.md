@@ -83,7 +83,7 @@ and saves a screenshot of every step to `tests/screenshots/`.
 | Firestore collections | 4 | 5 + addresses subcollection |
 | Render modes | SSR 6, SSG 4, CSR 2 | SSR 7, SSG 4 (7 URLs), CSR 15 |
 | TypeScript types | 12 | 30+ in `types/` |
-| Validated forms | 4 | 7 (login, register, reset, address, payment, profile, contact, review) |
+| Validated forms | 4 | 8 (login, register, reset, address, payment, profile, contact, review) |
 | Sample data | 100 products, 10 categories, 8 brands | 120 / 13 / 8 |
 
 ## Folder structure
