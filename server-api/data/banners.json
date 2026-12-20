@@ -1,0 +1,86 @@
+[
+  {
+    "id": "ban-1",
+    "title": "Anatolian Dream",
+    "subtitle": "The new season is here",
+    "ctaLabel": "Shop now",
+    "ctaLink": "/collections/anatolian-dream",
+    "image": {
+      "url": "/images/banner/hero-1.svg",
+      "alt": "New season hero"
+    },
+    "placement": "hero"
+  },
+  {
+    "id": "ban-2",
+    "title": "LB x Pixel Arcade",
+    "subtitle": "A playful collaboration",
+    "ctaLabel": "Discover",
+    "ctaLink": "/collabs/lb-x-pixel-arcade",
+    "image": {
+      "url": "/images/banner/hero-2.svg",
+      "alt": "Collaboration hero"
+    },
+    "placement": "hero"
+  },
+  {
+    "id": "ban-3",
+    "title": "Winter Sale",
+    "subtitle": "Up to 40% off",
+    "ctaLabel": "Shop sale",
+    "ctaLink": "/sale",
+    "image": {
+      "url": "/images/banner/hero-3.svg",
+      "alt": "Sale hero"
+    },
+    "placement": "hero"
+  },
+  {
+    "id": "ban-4",
+    "title": "Men",
+    "subtitle": "Classics",
+    "ctaLabel": "Shop men",
+    "ctaLink": "/collections/men",
+    "image": {
+      "url": "/images/banner/promo-men.svg",
+      "alt": "Men"
+    },
+    "placement": "promo"
+  },
+  {
+    "id": "ban-5",
+    "title": "Women",
+    "subtitle": "Classics",
+    "ctaLabel": "Shop women",
+    "ctaLink": "/collections/women",
+    "image": {
+      "url": "/images/banner/promo-women.svg",
+      "alt": "Women"
+    },
+    "placement": "promo"
+  },
+  {
+    "id": "ban-6",
+    "title": "Kids",
+    "subtitle": "Classics",
+    "ctaLabel": "Shop kids",
+    "ctaLink": "/collections/kids",
+    "image": {
+      "url": "/images/banner/promo-kids.svg",
+      "alt": "Kids"
+    },
+    "placement": "promo"
+  },
+  {
+    "id": "ban-7",
+    "title": "Free delivery on all orders over €100",
+    "subtitle": "",
+    "ctaLabel": "",
+    "ctaLink": "/policies/shipping-policy",
+    "image": {
+      "url": "/images/banner/strip.svg",
+      "alt": "Announcement"
+    },
+    "placement": "strip"
+  }
+]

@@ -10,7 +10,8 @@
     "postinstall": "nuxt prepare",
     "typecheck": "nuxt typecheck",
     "api": "tsx watch server-api/src/index.ts",
-    "api:start": "tsx server-api/src/index.ts"
+    "api:start": "tsx server-api/src/index.ts",
+    "api:seed": "tsx server-api/scripts/generate-data.ts"
   },
   "dependencies": {
     "@pinia/nuxt": "^0.11.3",

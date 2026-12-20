@@ -1,0 +1,132 @@
+[
+  {
+    "id": "cat-01",
+    "slug": "t-shirts",
+    "name": "T-Shirts",
+    "parentId": null,
+    "image": {
+      "url": "/images/category/t-shirts.svg",
+      "alt": "T-Shirts"
+    }
+  },
+  {
+    "id": "cat-02",
+    "slug": "hoodies-sweatshirts",
+    "name": "Hoodies & Sweatshirts",
+    "parentId": null,
+    "image": {
+      "url": "/images/category/hoodies-sweatshirts.svg",
+      "alt": "Hoodies & Sweatshirts"
+    }
+  },
+  {
+    "id": "cat-03",
+    "slug": "jackets",
+    "name": "Jackets",
+    "parentId": null,
+    "image": {
+      "url": "/images/category/jackets.svg",
+      "alt": "Jackets"
+    }
+  },
+  {
+    "id": "cat-04",
+    "slug": "shirts",
+    "name": "Shirts",
+    "parentId": null,
+    "image": {
+      "url": "/images/category/shirts.svg",
+      "alt": "Shirts"
+    }
+  },
+  {
+    "id": "cat-05",
+    "slug": "pants",
+    "name": "Pants",
+    "parentId": null,
+    "image": {
+      "url": "/images/category/pants.svg",
+      "alt": "Pants"
+    }
+  },
+  {
+    "id": "cat-06",
+    "slug": "shorts",
+    "name": "Shorts",
+    "parentId": null,
+    "image": {
+      "url": "/images/category/shorts.svg",
+      "alt": "Shorts"
+    }
+  },
+  {
+    "id": "cat-07",
+    "slug": "knitwear",
+    "name": "Knitwear",
+    "parentId": null,
+    "image": {
+      "url": "/images/category/knitwear.svg",
+      "alt": "Knitwear"
+    }
+  },
+  {
+    "id": "cat-08",
+    "slug": "accessories",
+    "name": "Accessories",
+    "parentId": null,
+    "image": {
+      "url": "/images/category/accessories.svg",
+      "alt": "Accessories"
+    }
+  },
+  {
+    "id": "cat-09",
+    "slug": "bags",
+    "name": "Bags",
+    "parentId": "cat-08",
+    "image": {
+      "url": "/images/category/bags.svg",
+      "alt": "Bags"
+    }
+  },
+  {
+    "id": "cat-10",
+    "slug": "caps",
+    "name": "Caps",
+    "parentId": "cat-08",
+    "image": {
+      "url": "/images/category/caps.svg",
+      "alt": "Caps"
+    }
+  },
+  {
+    "id": "cat-11",
+    "slug": "eyewear",
+    "name": "Eyewear",
+    "parentId": "cat-08",
+    "image": {
+      "url": "/images/category/eyewear.svg",
+      "alt": "Eyewear"
+    }
+  },
+  {
+    "id": "cat-12",
+    "slug": "towels",
+    "name": "Towels",
+    "parentId": "cat-08",
+    "image": {
+      "url": "/images/category/towels.svg",
+      "alt": "Towels"
+    }
+  },
+  {
+    "id": "cat-13",
+    "slug": "slides",
+    "name": "Slides",
+    "parentId": "cat-08",
+    "image": {
+      "url": "/images/category/slides.svg",
+      "alt": "Slides"
+    }
+  }
+]

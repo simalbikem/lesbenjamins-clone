@@ -1,0 +1,90 @@
+[
+  {
+    "id": "col-1",
+    "slug": "anatolian-dream",
+    "name": "Anatolian Dream",
+    "type": "season",
+    "description": "Patterns inspired by old kilims and desert roads.",
+    "banner": {
+      "url": "/images/banner/anatolian-dream-collection.svg",
+      "alt": "Anatolian Dream collection"
+    }
+  },
+  {
+    "id": "col-2",
+    "slug": "bosphorus-nights",
+    "name": "Bosphorus Nights",
+    "type": "season",
+    "description": "Dark tones and city lights.",
+    "banner": {
+      "url": "/images/banner/bosphorus-nights-collection.svg",
+      "alt": "Bosphorus Nights collection"
+    }
+  },
+  {
+    "id": "col-3",
+    "slug": "silk-route",
+    "name": "Silk Route",
+    "type": "season",
+    "description": "A journey across continents in prints.",
+    "banner": {
+      "url": "/images/banner/silk-route-collection.svg",
+      "alt": "Silk Route collection"
+    }
+  },
+  {
+    "id": "col-4",
+    "slug": "far-east-express",
+    "name": "Far East Express",
+    "type": "season",
+    "description": "Travel themed graphics and utility pieces.",
+    "banner": {
+      "url": "/images/banner/far-east-express-collection.svg",
+      "alt": "Far East Express collection"
+    }
+  },
+  {
+    "id": "col-5",
+    "slug": "resort",
+    "name": "Resort",
+    "type": "drop",
+    "description": "Light fabrics for warm days.",
+    "banner": {
+      "url": "/images/banner/resort-collection.svg",
+      "alt": "Resort collection"
+    }
+  },
+  {
+    "id": "col-6",
+    "slug": "court-club",
+    "name": "Court Club",
+    "type": "drop",
+    "description": "Sport inspired pieces with a retro feel.",
+    "banner": {
+      "url": "/images/banner/court-club-collection.svg",
+      "alt": "Court Club collection"
+    }
+  },
+  {
+    "id": "col-7",
+    "slug": "flying-rug",
+    "name": "Flying Rug",
+    "type": "drop",
+    "description": "Playful graphics and bright colors.",
+    "banner": {
+      "url": "/images/banner/flying-rug-collection.svg",
+      "alt": "Flying Rug collection"
+    }
+  },
+  {
+    "id": "col-8",
+    "slug": "essentials-line",
+    "name": "Essentials",
+    "type": "essentials",
+    "description": "Wardrobe basics, always available.",
+    "banner": {
+      "url": "/images/banner/essentials-collection.svg",
+      "alt": "Essentials collection"
+    }
+  }
+]

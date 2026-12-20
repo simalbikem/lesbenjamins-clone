@@ -1,0 +1,41 @@
+[
+  {
+    "id": "camp-1",
+    "slug": "winter-sale",
+    "title": "Winter Sale",
+    "subtitle": "Up to 40% off selected styles",
+    "discountPercent": 40,
+    "startsAt": "2026-12-01T00:00:00.000Z",
+    "endsAt": "2027-01-31T23:59:59.000Z",
+    "banner": {
+      "url": "/images/banner/winter-sale.svg",
+      "alt": "Winter sale"
+    }
+  },
+  {
+    "id": "camp-2",
+    "slug": "free-shipping",
+    "title": "Free Shipping",
+    "subtitle": "On all orders over €100",
+    "discountPercent": 0,
+    "startsAt": "2026-01-01T00:00:00.000Z",
+    "endsAt": "2027-12-31T23:59:59.000Z",
+    "banner": {
+      "url": "/images/banner/free-shipping.svg",
+      "alt": "Free shipping"
+    }
+  },
+  {
+    "id": "camp-3",
+    "slug": "new-year-drop",
+    "title": "New Year Drop",
+    "subtitle": "Limited pieces for the new year",
+    "discountPercent": 15,
+    "startsAt": "2026-12-20T00:00:00.000Z",
+    "endsAt": "2027-01-10T23:59:59.000Z",
+    "banner": {
+      "url": "/images/banner/new-year-drop.svg",
+      "alt": "New year drop"
+    }
+  }
+]
