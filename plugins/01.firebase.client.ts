@@ -4,8 +4,8 @@
  * and user features show a "Firebase is not configured" message.
  */
 import { initializeApp, getApps } from 'firebase/app'
-import { getAuth } from 'firebase/auth'
-import { getFirestore } from 'firebase/firestore'
+import { connectAuthEmulator, getAuth } from 'firebase/auth'
+import { connectFirestoreEmulator, getFirestore } from 'firebase/firestore'
 import type { FirebaseServices } from '~/types'
 
 export default defineNuxtPlugin(() => {
@@ -22,6 +22,12 @@ export default defineNuxtPlugin(() => {
       appId: config.firebaseAppId,
     })
     services = { app, auth: getAuth(app), db: getFirestore(app) }
+    // Local development and tests can use the Firebase emulators instead of the cloud project.
+    // Nuxt parses env values, so "true" in .env arrives as a boolean.
+    if (String(config.firebaseEmulator) === 'true') {
+      connectAuthEmulator(services.auth, 'http://127.0.0.1:9099', { disableWarnings: true })
+      connectFirestoreEmulator(services.db, '127.0.0.1', 8080)
+    }
   } else {
     console.info('[firebase] No config found in .env, user features are disabled.')
   }
