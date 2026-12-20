@@ -6,7 +6,7 @@
     "ctaLabel": "Shop now",
     "ctaLink": "/collections/anatolian-dream",
     "image": {
-      "url": "/images/banner/hero-1.svg",
+      "url": "/images/banner/hero-1.jpg",
       "alt": "New season hero"
     },
     "placement": "hero"
@@ -18,7 +18,7 @@
     "ctaLabel": "Discover",
     "ctaLink": "/collabs/lb-x-pixel-arcade",
     "image": {
-      "url": "/images/banner/hero-2.svg",
+      "url": "/images/banner/hero-2.jpg",
       "alt": "Collaboration hero"
     },
     "placement": "hero"
@@ -30,7 +30,7 @@
     "ctaLabel": "Shop sale",
     "ctaLink": "/sale",
     "image": {
-      "url": "/images/banner/hero-3.svg",
+      "url": "/images/banner/hero-3.jpg",
       "alt": "Sale hero"
     },
     "placement": "hero"
@@ -42,7 +42,7 @@
     "ctaLabel": "Shop men",
     "ctaLink": "/collections/men",
     "image": {
-      "url": "/images/banner/promo-men.svg",
+      "url": "/images/banner/promo-men.jpg",
       "alt": "Men"
     },
     "placement": "promo"
@@ -54,7 +54,7 @@
     "ctaLabel": "Shop women",
     "ctaLink": "/collections/women",
     "image": {
-      "url": "/images/banner/promo-women.svg",
+      "url": "/images/banner/promo-women.jpg",
       "alt": "Women"
     },
     "placement": "promo"
@@ -66,7 +66,7 @@
     "ctaLabel": "Shop kids",
     "ctaLink": "/collections/kids",
     "image": {
-      "url": "/images/banner/promo-kids.svg",
+      "url": "/images/banner/promo-kids.jpg",
       "alt": "Kids"
     },
     "placement": "promo"
@@ -78,7 +78,7 @@
     "ctaLabel": "",
     "ctaLink": "/policies/shipping-policy",
     "image": {
-      "url": "/images/banner/strip.svg",
+      "url": "/images/banner/strip.jpg",
       "alt": "Announcement"
     },
     "placement": "strip"

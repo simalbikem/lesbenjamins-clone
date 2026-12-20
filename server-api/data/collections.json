@@ -6,7 +6,7 @@
     "type": "season",
     "description": "Patterns inspired by old kilims and desert roads.",
     "banner": {
-      "url": "/images/banner/anatolian-dream-collection.svg",
+      "url": "/images/banner/anatolian-dream-collection.jpg",
       "alt": "Anatolian Dream collection"
     }
   },
@@ -17,7 +17,7 @@
     "type": "season",
     "description": "Dark tones and city lights.",
     "banner": {
-      "url": "/images/banner/bosphorus-nights-collection.svg",
+      "url": "/images/banner/bosphorus-nights-collection.jpg",
       "alt": "Bosphorus Nights collection"
     }
   },
@@ -28,7 +28,7 @@
     "type": "season",
     "description": "A journey across continents in prints.",
     "banner": {
-      "url": "/images/banner/silk-route-collection.svg",
+      "url": "/images/banner/silk-route-collection.jpg",
       "alt": "Silk Route collection"
     }
   },
@@ -39,7 +39,7 @@
     "type": "season",
     "description": "Travel themed graphics and utility pieces.",
     "banner": {
-      "url": "/images/banner/far-east-express-collection.svg",
+      "url": "/images/banner/far-east-express-collection.jpg",
       "alt": "Far East Express collection"
     }
   },
@@ -50,7 +50,7 @@
     "type": "drop",
     "description": "Light fabrics for warm days.",
     "banner": {
-      "url": "/images/banner/resort-collection.svg",
+      "url": "/images/banner/resort-collection.jpg",
       "alt": "Resort collection"
     }
   },
@@ -61,7 +61,7 @@
     "type": "drop",
     "description": "Sport inspired pieces with a retro feel.",
     "banner": {
-      "url": "/images/banner/court-club-collection.svg",
+      "url": "/images/banner/court-club-collection.jpg",
       "alt": "Court Club collection"
     }
   },
@@ -72,7 +72,7 @@
     "type": "drop",
     "description": "Playful graphics and bright colors.",
     "banner": {
-      "url": "/images/banner/flying-rug-collection.svg",
+      "url": "/images/banner/flying-rug-collection.jpg",
       "alt": "Flying Rug collection"
     }
   },
@@ -83,7 +83,7 @@
     "type": "essentials",
     "description": "Wardrobe basics, always available.",
     "banner": {
-      "url": "/images/banner/essentials-collection.svg",
+      "url": "/images/banner/essentials-collection.jpg",
       "alt": "Essentials collection"
     }
   }

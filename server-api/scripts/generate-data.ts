@@ -39,7 +39,9 @@ function slugify(text: string): string {
   return text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
 }
 function img(kind: string, name: string, alt: string) {
-  return { url: `/images/${kind}/${name}.svg`, alt }
+  // Brand logos are SVG initials; products, categories and banners are stock photos.
+  const ext = kind === 'brand' ? 'svg' : 'jpg'
+  return { url: `/images/${kind}/${name}.${ext}`, alt }
 }
 
 // Categories: product types, accessories are children of "accessories"

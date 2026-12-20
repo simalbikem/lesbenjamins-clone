@@ -9,7 +9,7 @@
       "alt": "LB Mainline logo"
     },
     "banner": {
-      "url": "/images/banner/lb-mainline-banner.svg",
+      "url": "/images/banner/lb-mainline-banner.jpg",
       "alt": "LB Mainline banner"
     }
   },
@@ -23,7 +23,7 @@
       "alt": "Halo logo"
     },
     "banner": {
-      "url": "/images/banner/halo-banner.svg",
+      "url": "/images/banner/halo-banner.jpg",
       "alt": "Halo banner"
     }
   },
@@ -37,7 +37,7 @@
       "alt": "Core logo"
     },
     "banner": {
-      "url": "/images/banner/core-banner.svg",
+      "url": "/images/banner/core-banner.jpg",
       "alt": "Core banner"
     }
   },
@@ -51,7 +51,7 @@
       "alt": "Essentials logo"
     },
     "banner": {
-      "url": "/images/banner/essentials-banner.svg",
+      "url": "/images/banner/essentials-banner.jpg",
       "alt": "Essentials banner"
     }
   },
@@ -65,7 +65,7 @@
       "alt": "LB x Orbit Motors logo"
     },
     "banner": {
-      "url": "/images/banner/lb-x-orbit-motors-banner.svg",
+      "url": "/images/banner/lb-x-orbit-motors-banner.jpg",
       "alt": "LB x Orbit Motors banner"
     }
   },
@@ -79,7 +79,7 @@
       "alt": "LB x Pixel Arcade logo"
     },
     "banner": {
-      "url": "/images/banner/lb-x-pixel-arcade-banner.svg",
+      "url": "/images/banner/lb-x-pixel-arcade-banner.jpg",
       "alt": "LB x Pixel Arcade banner"
     }
   },
@@ -93,7 +93,7 @@
       "alt": "LB x Atlas Surf logo"
     },
     "banner": {
-      "url": "/images/banner/lb-x-atlas-surf-banner.svg",
+      "url": "/images/banner/lb-x-atlas-surf-banner.jpg",
       "alt": "LB x Atlas Surf banner"
     }
   },
@@ -107,7 +107,7 @@
       "alt": "LB Kids logo"
     },
     "banner": {
-      "url": "/images/banner/lb-kids-banner.svg",
+      "url": "/images/banner/lb-kids-banner.jpg",
       "alt": "LB Kids banner"
     }
   }

@@ -5,7 +5,7 @@
     "name": "T-Shirts",
     "parentId": null,
     "image": {
-      "url": "/images/category/t-shirts.svg",
+      "url": "/images/category/t-shirts.jpg",
       "alt": "T-Shirts"
     }
   },
@@ -15,7 +15,7 @@
     "name": "Hoodies & Sweatshirts",
     "parentId": null,
     "image": {
-      "url": "/images/category/hoodies-sweatshirts.svg",
+      "url": "/images/category/hoodies-sweatshirts.jpg",
       "alt": "Hoodies & Sweatshirts"
     }
   },
@@ -25,7 +25,7 @@
     "name": "Jackets",
     "parentId": null,
     "image": {
-      "url": "/images/category/jackets.svg",
+      "url": "/images/category/jackets.jpg",
       "alt": "Jackets"
     }
   },
@@ -35,7 +35,7 @@
     "name": "Shirts",
     "parentId": null,
     "image": {
-      "url": "/images/category/shirts.svg",
+      "url": "/images/category/shirts.jpg",
       "alt": "Shirts"
     }
   },
@@ -45,7 +45,7 @@
     "name": "Pants",
     "parentId": null,
     "image": {
-      "url": "/images/category/pants.svg",
+      "url": "/images/category/pants.jpg",
       "alt": "Pants"
     }
   },
@@ -55,7 +55,7 @@
     "name": "Shorts",
     "parentId": null,
     "image": {
-      "url": "/images/category/shorts.svg",
+      "url": "/images/category/shorts.jpg",
       "alt": "Shorts"
     }
   },
@@ -65,7 +65,7 @@
     "name": "Knitwear",
     "parentId": null,
     "image": {
-      "url": "/images/category/knitwear.svg",
+      "url": "/images/category/knitwear.jpg",
       "alt": "Knitwear"
     }
   },
@@ -75,7 +75,7 @@
     "name": "Accessories",
     "parentId": null,
     "image": {
-      "url": "/images/category/accessories.svg",
+      "url": "/images/category/accessories.jpg",
       "alt": "Accessories"
     }
   },
@@ -85,7 +85,7 @@
     "name": "Bags",
     "parentId": "cat-08",
     "image": {
-      "url": "/images/category/bags.svg",
+      "url": "/images/category/bags.jpg",
       "alt": "Bags"
     }
   },
@@ -95,7 +95,7 @@
     "name": "Caps",
     "parentId": "cat-08",
     "image": {
-      "url": "/images/category/caps.svg",
+      "url": "/images/category/caps.jpg",
       "alt": "Caps"
     }
   },
@@ -105,7 +105,7 @@
     "name": "Eyewear",
     "parentId": "cat-08",
     "image": {
-      "url": "/images/category/eyewear.svg",
+      "url": "/images/category/eyewear.jpg",
       "alt": "Eyewear"
     }
   },
@@ -115,7 +115,7 @@
     "name": "Towels",
     "parentId": "cat-08",
     "image": {
-      "url": "/images/category/towels.svg",
+      "url": "/images/category/towels.jpg",
       "alt": "Towels"
     }
   },
@@ -125,7 +125,7 @@
     "name": "Slides",
     "parentId": "cat-08",
     "image": {
-      "url": "/images/category/slides.svg",
+      "url": "/images/category/slides.jpg",
       "alt": "Slides"
     }
   }

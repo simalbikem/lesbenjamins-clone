@@ -8,7 +8,7 @@
     "startsAt": "2026-12-01T00:00:00.000Z",
     "endsAt": "2027-01-31T23:59:59.000Z",
     "banner": {
-      "url": "/images/banner/winter-sale.svg",
+      "url": "/images/banner/winter-sale.jpg",
       "alt": "Winter sale"
     }
   },
@@ -21,7 +21,7 @@
     "startsAt": "2026-01-01T00:00:00.000Z",
     "endsAt": "2027-12-31T23:59:59.000Z",
     "banner": {
-      "url": "/images/banner/free-shipping.svg",
+      "url": "/images/banner/free-shipping.jpg",
       "alt": "Free shipping"
     }
   },
@@ -34,7 +34,7 @@
     "startsAt": "2026-12-20T00:00:00.000Z",
     "endsAt": "2027-01-10T23:59:59.000Z",
     "banner": {
-      "url": "/images/banner/new-year-drop.svg",
+      "url": "/images/banner/new-year-drop.jpg",
       "alt": "New year drop"
     }
   }
