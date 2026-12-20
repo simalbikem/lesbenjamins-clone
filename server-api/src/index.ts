@@ -5,7 +5,7 @@
 import cors from 'cors'
 import express from 'express'
 import { errorHandler, notFoundHandler } from './lib/errors.js'
-import { placeholderImage } from './lib/images.js'
+import { imageHandler } from './lib/photos.js'
 import { send } from './lib/respond.js'
 import { catalogRouter } from './routes/catalog.js'
 import { navigationRouter } from './routes/navigation.js'
@@ -26,7 +26,7 @@ app.use('/api/search', searchRouter)
 app.get('/api/filters', filtersHandler)
 app.use('/api/menu', navigationRouter)
 app.use('/api', catalogRouter)
-app.get('/images/:kind/:name', placeholderImage)
+app.get('/images/:kind/:name', imageHandler)
 
 app.use(notFoundHandler)
 app.use(errorHandler)
