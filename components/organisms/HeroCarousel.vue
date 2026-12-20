@@ -60,12 +60,14 @@ onBeforeUnmount(() => {
 .hero__track { display: flex; transition: transform 0.6s ease; }
 .hero__slide { position: relative; flex: 0 0 100%; height: 70vh; min-height: 420px; }
 .hero__image { position: absolute; inset: 0; height: 100%; }
-.hero__content { position: absolute; left: var(--space-4); right: var(--space-4); bottom: 48px; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3); }
+/* Photos vary in brightness: a bottom shade keeps the white text readable. */
+.hero__slide::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0) 60%); pointer-events: none; }
+.hero__content { z-index: 1; color: #fff; position: absolute; left: var(--space-4); right: var(--space-4); bottom: 48px; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3); }
 .hero__subtitle { margin: 0; font-size: 12px; text-transform: uppercase; letter-spacing: 0.15em; }
 .hero__cta { background: #fff; }
-.hero__dots { position: absolute; bottom: var(--space-4); left: 50%; transform: translateX(-50%); display: flex; gap: var(--space-2); }
-.hero__dot { width: 24px; height: 3px; border: 0; padding: 0; background: rgba(0, 0, 0, 0.25); cursor: pointer; }
-.hero__dot--active { background: var(--color-accent); }
+.hero__dots { z-index: 1; position: absolute; bottom: var(--space-4); left: 50%; transform: translateX(-50%); display: flex; gap: var(--space-2); }
+.hero__dot { width: 24px; height: 3px; border: 0; padding: 0; background: rgba(255, 255, 255, 0.45); cursor: pointer; }
+.hero__dot--active { background: #fff; }
 @media (min-width: 1024px) {
   .hero__content { left: 64px; bottom: 80px; }
 }

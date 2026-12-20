@@ -65,7 +65,7 @@ const breadcrumb = computed<BreadcrumbItem[]>(() => [
 <style scoped>
 .brand-hero { position: relative; height: 380px; }
 .brand-hero__image { position: absolute; inset: 0; height: 100%; }
-.brand-hero__content { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--space-3); text-align: center; padding: var(--space-4); }
+.brand-hero__content { position: absolute; inset: 0; background: rgba(255, 255, 255, 0.72); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--space-3); text-align: center; padding: var(--space-4); }
 .brand-hero__logo { width: 72px; border-radius: 50%; }
 .brand-hero__desc { margin: 0; max-width: 520px; font-size: 14px; }
 .page { max-width: var(--container); margin: 0 auto; padding: var(--space-4); }

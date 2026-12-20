@@ -20,7 +20,8 @@ defineProps<{ banners: Banner[] }>()
 <style scoped>
 .promo-tiles { display: grid; grid-template-columns: 1fr; gap: var(--space-2); }
 .promo-tiles__tile { position: relative; display: block; }
-.promo-tiles__label { position: absolute; left: var(--space-6); bottom: var(--space-6); display: flex; flex-direction: column; }
+.promo-tiles__tile::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0) 55%); pointer-events: none; }
+.promo-tiles__label { z-index: 1; color: #fff; position: absolute; left: var(--space-6); bottom: var(--space-6); display: flex; flex-direction: column; }
 .promo-tiles__sub { font-size: 11px; text-transform: uppercase; letter-spacing: 0.15em; }
 .promo-tiles__title { font-size: 28px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; }
 .promo-tiles__tile:hover .promo-tiles__title { text-decoration: underline; text-underline-offset: 6px; }

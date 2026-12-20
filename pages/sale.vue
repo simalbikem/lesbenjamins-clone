@@ -49,7 +49,7 @@ useSeoMeta({
 <style scoped>
 .sale-hero { position: relative; height: 320px; }
 .sale-hero__image { position: absolute; inset: 0; height: 100%; }
-.sale-hero__content { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: var(--color-sale); }
+.sale-hero__content { position: absolute; inset: 0; background: rgba(255, 255, 255, 0.72); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: var(--color-sale); }
 .sale-hero__subtitle { margin: var(--space-2) 0 0; font-size: 14px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--color-text); }
 .page { max-width: var(--container); margin: 0 auto; padding: var(--space-4); }
 @media (min-width: 1024px) {
