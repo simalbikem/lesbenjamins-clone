@@ -53,4 +53,9 @@ watch(() => route.fullPath, () => { openIndex.value = null })
 .mega-menu__sublist { list-style: none; margin: var(--space-3) 0 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-2); }
 .mega-menu__sublink { font-size: 13px; color: #444; }
 .mega-menu__sublink:hover { color: var(--color-text); text-decoration: underline; }
+/* Narrow desktops: keep the menu clear of the centered logo. */
+@media (max-width: 1279px) {
+  .mega-menu__list { gap: var(--space-3); }
+  .mega-menu__link { font-size: 11px; letter-spacing: 0.04em; }
+}
 </style>

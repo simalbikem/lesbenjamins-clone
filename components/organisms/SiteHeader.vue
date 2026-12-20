@@ -58,5 +58,9 @@ await useAsyncData('menu', () => catalog.fetchMenu())
   .site-header__bar { padding: 0 var(--space-8); }
   .site-header__bar .site-header__burger { display: none; }
   .site-header__nav { display: block; }
+  .site-header__left { min-width: 0; padding-right: var(--space-6); }
+}
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .site-header__bar .site-header__logo { font-size: 17px; letter-spacing: 0.18em; }
 }
 </style>
