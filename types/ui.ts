@@ -1,6 +1,6 @@
 /** Types for UI state (modals, drawers, toasts). */
 
-export type ModalName = 'login' | 'address' | 'quick-view' | null
+export type ModalName = 'login' | 'address' | 'quick-view' | 'review' | null
 
 export type DrawerName = 'mini-cart' | 'mobile-menu' | 'filters' | 'search' | null
 
