@@ -1,14 +1,9 @@
 import { Router } from 'express'
+import type { MenuItem } from '../../../types/ui.js'
 import { db } from '../data.js'
 import { send } from '../lib/respond.js'
 
 export const navigationRouter = Router()
-
-export interface MenuItem {
-  label: string
-  link: string
-  children?: MenuItem[]
-}
 
 /** GET /api/menu  header navigation, built from the catalog data */
 navigationRouter.get('/', (req, res) => {
