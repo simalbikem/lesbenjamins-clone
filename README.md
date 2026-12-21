@@ -15,6 +15,9 @@ That gives more than the required 15 pages and a good set of modals and drawers.
 Nuxt 3 · Vue 3 (`<script setup lang="ts">`) · TypeScript strict · Pinia · SSR / SSG / CSR via
 `routeRules` · Express 5 API on local JSON · Firebase Auth + Firestore · Atomic Design
 
+The store UI is in Turkish and prices are in Turkish lira (sample prices). Code, comments and
+commit messages are in English.
+
 ## Getting started
 
 ```bash
@@ -139,7 +142,37 @@ client (`<ClientOnly>` or `onMounted`) so the server HTML always matches the fir
 
 ## Pages
 
-See [docs/page-inventory.md](docs/page-inventory.md) for the full list of pages, modals and drawers.
+| # | Route | Render | Layout |
+|---|-------|--------|--------|
+| 1 | `/` | SSR | default |
+| 2 | `/collections/[slug]` | SSR | default |
+| 3 | `/products/[slug]` | SSR | default |
+| 4 | `/search` | SSR | default |
+| 5 | `/collabs/[slug]` | SSR | default |
+| 6 | `/sale` | SSR | default |
+| 7 | `/cart` | CSR | default |
+| 8 | `/checkout` (parent) | CSR | checkout |
+| 9 | `/checkout/address` | CSR | checkout |
+| 10 | `/checkout/shipping` | CSR | checkout |
+| 11 | `/checkout/payment` | CSR | checkout |
+| 12 | `/checkout/success` | CSR | checkout |
+| 13 | `/account/login` | CSR | auth |
+| 14 | `/account/register` | CSR | auth |
+| 15 | `/account/reset-password` | CSR | auth |
+| 16 | `/account` (profile) | CSR | account |
+| 17 | `/account/orders` | CSR | account |
+| 18 | `/account/orders/[id]` | CSR | account |
+| 19 | `/account/addresses` | CSR | account |
+| 20 | `/account/wishlist` | CSR | account |
+| 21 | `/account/reviews` | CSR | account |
+| 22 | `/pages/about` | SSG | default |
+| 23 | `/pages/contact` | SSG | default |
+| 24 | `/pages/faq` | SSG | default |
+| 25 | `/policies/[slug]` | SSG | default |
+| 26 | 404 (any unknown path) | SSR | default |
+| 27 | General error | n/a | default |
+
+Files, middleware, modals and drawers are listed in [docs/page-inventory.md](docs/page-inventory.md).
 
 ## Known gaps
 

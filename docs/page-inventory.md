@@ -5,7 +5,7 @@ Routes mirror the target site's URL style (`/collections`, `/products`, `/pages`
 so the side by side comparison in the demo video is easy to follow.
 
 Branding, product photos and texts are **not** copied. The clone uses the name "LB Clone",
-placeholder or AI generated images and generated sample data.
+free Unsplash stock photos (see `server-api/photos/README.md`) and generated sample data.
 
 ## Pages (`pages/`)
 
