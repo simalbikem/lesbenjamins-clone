@@ -9,11 +9,11 @@ export type Rule = (value: string) => string | true
 export type Schema<T extends Record<string, string>> = { [K in keyof T]?: Rule[] }
 
 export const rules = {
-  required: (message = 'This field is required.'): Rule => (v) => v.trim() !== '' || message,
-  email: (message = 'Please enter a valid e-mail address.'): Rule => (v) => v.trim() === '' || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) || message,
-  minLength: (min: number, message?: string): Rule => (v) => v.length >= min || (message ?? `Must be at least ${min} characters.`),
+  required: (message = 'Bu alan zorunludur.'): Rule => (v) => v.trim() !== '' || message,
+  email: (message = 'Lütfen geçerli bir e-posta adresi girin.'): Rule => (v) => v.trim() === '' || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) || message,
+  minLength: (min: number, message?: string): Rule => (v) => v.length >= min || (message ?? `En az ${min} karakter olmalıdır.`),
   pattern: (regex: RegExp, message: string): Rule => (v) => v.trim() === '' || regex.test(v.replace(/\s/g, '')) || message,
-  sameAs: (other: () => string, message = 'Values do not match.'): Rule => (v) => v === other() || message,
+  sameAs: (other: () => string, message = 'Değerler eşleşmiyor.'): Rule => (v) => v === other() || message,
 }
 
 export function useFormValidation<T extends Record<string, string>>(form: Ref<T>, schema: Schema<T>) {

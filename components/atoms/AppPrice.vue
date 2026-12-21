@@ -2,11 +2,11 @@
 /** Atom: formatted price. Uses a fixed locale so SSR and client output match. */
 const props = withDefaults(
   defineProps<{ amount: number; currency?: string; strike?: boolean; highlight?: boolean }>(),
-  { currency: 'EUR', strike: false, highlight: false },
+  { currency: 'TRY', strike: false, highlight: false },
 )
 
 const formatted = computed(() =>
-  new Intl.NumberFormat('en-IE', { style: 'currency', currency: props.currency, minimumFractionDigits: 2 }).format(props.amount),
+  new Intl.NumberFormat('tr-TR', { style: 'currency', currency: props.currency, minimumFractionDigits: 2 }).format(props.amount),
 )
 </script>
 

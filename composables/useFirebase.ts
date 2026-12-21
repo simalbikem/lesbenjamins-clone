@@ -3,7 +3,7 @@ import type { FirebaseServices } from '~/types'
 
 export class FirebaseNotConfiguredError extends Error {
   constructor() {
-    super('Firebase is not configured. Add your keys to .env (see .env.example).')
+    super('Firebase yapılandırılmamış. Anahtarlarınızı .env dosyasına ekleyin (bkz. .env.example).')
   }
 }
 

@@ -4,8 +4,8 @@ import type { Address, Order, ShippingMethod } from '~/types'
 import { FREE_SHIPPING_THRESHOLD } from './cart'
 
 export const SHIPPING_OPTIONS: Array<{ method: ShippingMethod; label: string; days: string; price: number }> = [
-  { method: 'standard', label: 'Standard delivery', days: '3 to 5 business days', price: 7.9 },
-  { method: 'express', label: 'Express delivery', days: '1 to 2 business days', price: 14.9 },
+  { method: 'standard', label: 'Standart teslimat', days: '3-5 iş günü', price: 149.9 },
+  { method: 'express', label: 'Hızlı teslimat', days: '1-2 iş günü', price: 299.9 },
 ]
 
 export const useCheckoutStore = defineStore('checkout', () => {
@@ -24,7 +24,7 @@ export const useCheckoutStore = defineStore('checkout', () => {
   async function placeOrder(): Promise<Order> {
     const cart = useCartStore()
     const orders = useOrdersStore()
-    if (!address.value || !shippingMethod.value) throw new Error('Checkout is incomplete.')
+    if (!address.value || !shippingMethod.value) throw new Error('Ödeme adımları tamamlanmadı.')
     placing.value = true
     try {
       await new Promise((resolve) => setTimeout(resolve, 800))

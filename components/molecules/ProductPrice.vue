@@ -2,7 +2,7 @@
 /** Molecule: current price, original price and discount badge. */
 const props = withDefaults(defineProps<{ price: number; compareAtPrice?: number | null; currency?: string; showDiscount?: boolean }>(), {
   compareAtPrice: null,
-  currency: 'EUR',
+  currency: 'TRY',
   showDiscount: false,
 })
 
@@ -17,7 +17,7 @@ const discount = computed(() =>
   <div class="product-price">
     <AppPrice v-if="discount > 0 && compareAtPrice" :amount="compareAtPrice" :currency="currency" strike />
     <AppPrice :amount="price" :currency="currency" />
-    <AppBadge v-if="showDiscount && discount > 0">-{{ discount }}% off</AppBadge>
+    <AppBadge v-if="showDiscount && discount > 0">%{{ discount }} indirim</AppBadge>
   </div>
 </template>
 

@@ -38,7 +38,7 @@ export const useReviewsStore = defineStore('reviews', () => {
 
   async function add(input: NewReview): Promise<void> {
     const auth = useAuthStore()
-    if (!auth.user) throw new Error('Please sign in to write a review.')
+    if (!auth.user) throw new Error('Yorum yazmak için giriş yapın.')
     const review: Omit<Review, 'id'> = {
       ...input,
       userId: auth.user.uid,

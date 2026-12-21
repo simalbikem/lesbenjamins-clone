@@ -18,16 +18,16 @@ export interface RegisterInput {
 function friendlyError(error: unknown): string {
   const code = typeof error === 'object' && error !== null && 'code' in error ? String(error.code) : ''
   const messages: Record<string, string> = {
-    'auth/invalid-credential': 'E-mail or password is incorrect.',
-    'auth/user-not-found': 'No account found with this e-mail.',
-    'auth/wrong-password': 'E-mail or password is incorrect.',
-    'auth/email-already-in-use': 'An account with this e-mail already exists.',
-    'auth/weak-password': 'Password must be at least 6 characters.',
-    'auth/too-many-requests': 'Too many attempts. Please try again later.',
-    'auth/network-request-failed': 'Network error. Check your connection.',
+    'auth/invalid-credential': 'E-posta veya şifre hatalı.',
+    'auth/user-not-found': 'Bu e-postayla kayıtlı hesap bulunamadı.',
+    'auth/wrong-password': 'E-posta veya şifre hatalı.',
+    'auth/email-already-in-use': 'Bu e-postayla zaten bir hesap var.',
+    'auth/weak-password': 'Şifre en az 6 karakter olmalıdır.',
+    'auth/too-many-requests': 'Çok fazla deneme yapıldı. Lütfen daha sonra tekrar deneyin.',
+    'auth/network-request-failed': 'Ağ hatası. Bağlantınızı kontrol edin.',
   }
   if (messages[code]) return messages[code]
-  return error instanceof Error ? error.message : 'Something went wrong.'
+  return error instanceof Error ? error.message : 'Bir şeyler ters gitti.'
 }
 
 export const useAuthStore = defineStore('auth', () => {
@@ -121,7 +121,7 @@ export const useAuthStore = defineStore('auth', () => {
 
   async function updateUserProfile(changes: Pick<User, 'firstName' | 'lastName' | 'phone'>): Promise<void> {
     await run(async () => {
-      if (!user.value) throw new Error('Not signed in')
+      if (!user.value) throw new Error('Giriş yapılmadı')
       await updateDoc(doc(useFirebase().services().db, 'users', user.value.uid), { ...changes })
       user.value = { ...user.value, ...changes }
     })

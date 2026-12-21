@@ -15,7 +15,7 @@ export const useAddressesStore = defineStore('addresses', () => {
 
   function addressesRef() {
     const auth = useAuthStore()
-    if (!auth.user) throw new Error('Please sign in first.')
+    if (!auth.user) throw new Error('Lütfen önce giriş yapın.')
     return collection(useFirebase().services().db, 'users', auth.user.uid, 'addresses')
   }
 

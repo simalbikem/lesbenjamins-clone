@@ -15,7 +15,7 @@ export const useOrdersStore = defineStore('orders', () => {
   }
   function uid(): string {
     const auth = useAuthStore()
-    if (!auth.user) throw new Error('Please sign in first.')
+    if (!auth.user) throw new Error('Lütfen önce giriş yapın.')
     return auth.user.uid
   }
 

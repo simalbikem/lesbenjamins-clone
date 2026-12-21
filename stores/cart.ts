@@ -7,7 +7,8 @@ import { doc, getDoc, setDoc } from 'firebase/firestore'
 import type { CartItem, Product, ProductVariant } from '~/types'
 
 const STORAGE_KEY = 'lb-cart'
-export const FREE_SHIPPING_THRESHOLD = 100
+/** In Turkish lira, like every price in the catalog. */
+export const FREE_SHIPPING_THRESHOLD = 5000
 
 export const useCartStore = defineStore('cart', () => {
   const items = ref<CartItem[]>([])
