@@ -12,21 +12,21 @@ const { data: brand, error: brandError } = await useAsyncData(
   () => get<Brand>(`/brands/${slug.value}`).then((r) => r.data),
 )
 if (brandError.value || !brand.value) {
-  throw createError({ statusCode: 404, statusMessage: 'Brand not found', fatal: true })
+  throw createError({ statusCode: 404, statusMessage: 'Marka bulunamadı', fatal: true })
 }
 
 const listing = await useProductListing(`brand-products-${slug.value}`, computed(() => ({ brand: slug.value })))
 
 useSeoMeta({
-  title: () => brand.value?.name ?? 'Brand',
+  title: () => brand.value?.name ?? 'Marka',
   description: () => brand.value?.description ?? '',
-  ogTitle: () => brand.value?.name ?? 'Brand',
+  ogTitle: () => brand.value?.name ?? 'Marka',
   ogDescription: () => brand.value?.description ?? '',
   ogImage: () => brand.value?.banner?.url,
 })
 
 const breadcrumb = computed<BreadcrumbItem[]>(() => [
-  { label: 'Home', to: '/' },
+  { label: 'Ana sayfa', to: '/' },
   { label: brand.value?.name ?? '' },
 ])
 </script>

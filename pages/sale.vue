@@ -11,15 +11,15 @@ const listing = await useProductListing('sale', computed(() => ({ onSale: true, 
 const catalog = useCatalogStore()
 const { data: categories } = await useAsyncData('categories', () => catalog.fetchCategories())
 const pills = computed(() => [
-  { label: 'All', to: '/collections/all' },
+  { label: 'Tümü', to: '/collections/all' },
   ...(categories.value ?? []).map((c) => ({ label: c.name, to: `/collections/${c.slug}` })),
 ])
 
 useSeoMeta({
-  title: 'Sale',
-  description: () => campaign.value?.subtitle ?? 'Selected styles at reduced prices.',
-  ogTitle: 'Sale',
-  ogDescription: () => campaign.value?.subtitle ?? 'Selected styles at reduced prices.',
+  title: 'İndirim',
+  description: () => campaign.value?.subtitle ?? 'Seçili ürünlerde indirimli fiyatlar.',
+  ogTitle: 'İndirim',
+  ogDescription: () => campaign.value?.subtitle ?? 'Seçili ürünlerde indirimli fiyatlar.',
   ogImage: () => campaign.value?.banner.url,
 })
 </script>

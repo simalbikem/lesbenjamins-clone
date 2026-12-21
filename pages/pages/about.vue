@@ -1,25 +1,25 @@
 <script setup lang="ts">
 useSeoMeta({
-  title: 'About us',
-  description: 'About the LB Clone project.',
-  ogTitle: 'About us',
-  ogDescription: 'About the LB Clone project.',
+  title: 'Hakkımızda',
+  description: 'LB Clone projesi hakkında.',
+  ogTitle: 'Hakkımızda',
+  ogDescription: 'LB Clone projesi hakkında.',
 })
 </script>
 
 <template>
   <article class="static-page">
-    <BreadcrumbNav :items="[{ label: 'Home', to: '/' }, { label: 'About us' }]" />
-    <AppHeading :level="1" size="lg">About us</AppHeading>
-    <AppImage src="/images/about-placeholder.svg" alt="Studio placeholder" ratio="16 / 7" class="static-page__image" />
+    <BreadcrumbNav :items="[{ label: 'Ana sayfa', to: '/' }, { label: 'Hakkımızda' }]" />
+    <AppHeading :level="1" size="lg">Hakkımızda</AppHeading>
+    <AppImage src="/images/about-placeholder.svg" alt="Stüdyo görseli" ratio="16 / 7" class="static-page__image" />
     <div class="static-page__body">
-      <p>LB Clone is a student project that rebuilds the shopping experience of a streetwear store from Istanbul. The goal is to practise a modern front-end stack: Nuxt 3, Vue 3, TypeScript, Pinia, Express and Firebase.</p>
-      <p>Every page, drawer and modal of the original store was mapped and rebuilt with our own components following Atomic Design. Product data, images and texts are generated for the project.</p>
-      <h2>What makes it different</h2>
+      <p>LB Clone, İstanbullu bir streetwear mağazasının alışveriş deneyimini yeniden kuran bir öğrenci projesidir. Amaç modern bir front-end yığınını uygulamaktır: Nuxt 3, Vue 3, TypeScript, Pinia, Express ve Firebase.</p>
+      <p>Orijinal mağazanın her sayfası, çekmecesi ve modalı listelendi ve Atomic Design ile kendi bileşenlerimizle yeniden yapıldı. Ürün verileri, görseller ve metinler proje için üretildi.</p>
+      <h2>Projeyi farklı kılan ne?</h2>
       <ul>
-        <li>Server side rendering for shopping pages, static HTML for information pages, client rendering for the account area.</li>
-        <li>A small Express API serving the catalog from JSON files.</li>
-        <li>Firebase for accounts, carts, wishlists, orders and reviews.</li>
+        <li>Alışveriş sayfaları için sunucu tarafı render, bilgi sayfaları için statik HTML, hesap alanı için istemci tarafı render.</li>
+        <li>Kataloğu JSON dosyalarından sunan küçük bir Express API.</li>
+        <li>Hesaplar, sepetler, favoriler, siparişler ve yorumlar için Firebase.</li>
       </ul>
     </div>
   </article>

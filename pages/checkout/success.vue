@@ -17,20 +17,20 @@ onMounted(async () => {
 <template>
   <section class="success">
     <AppIcon name="check" :size="40" />
-    <AppHeading :level="1" size="lg">Thank you for your order</AppHeading>
-    <p class="success__text">Order number <strong>#{{ orderId.slice(0, 8).toUpperCase() }}</strong>. A confirmation would be sent to your e-mail (simulated).</p>
+    <AppHeading :level="1" size="lg">Siparişin için teşekkürler</AppHeading>
+    <p class="success__text">Sipariş numarası <strong>#{{ orderId.slice(0, 8).toUpperCase() }}</strong>. E-postana bir onay gönderilir (simülasyon).</p>
     <AppSpinner v-if="orders.loading" />
-    <ErrorState v-else-if="failed" message="We could not load the order details." @retry="orders.fetchOne(orderId)" />
+    <ErrorState v-else-if="failed" message="Sipariş detayları yüklenemedi." @retry="orders.fetchOne(orderId)" />
     <div v-else-if="orders.current" class="success__box">
       <CartItemRow v-for="item in orders.current.items" :key="item.variantId" :item="item" compact :editable="false" />
       <dl class="success__totals">
-        <div><dt>Shipping</dt><dd><AppPrice :amount="orders.current.shippingCost" /></dd></div>
-        <div><dt>Total</dt><dd><AppPrice :amount="orders.current.total" /></dd></div>
+        <div><dt>Kargo</dt><dd><AppPrice :amount="orders.current.shippingCost" /></dd></div>
+        <div><dt>Toplam</dt><dd><AppPrice :amount="orders.current.total" /></dd></div>
       </dl>
     </div>
     <div class="success__actions">
-      <AppButton :to="`/account/orders/${orderId}`" variant="secondary">View order</AppButton>
-      <AppButton to="/collections/all">Continue shopping</AppButton>
+      <AppButton :to="`/account/orders/${orderId}`" variant="secondary">Siparişi görüntüle</AppButton>
+      <AppButton to="/collections/all">Alışverişe devam et</AppButton>
     </div>
   </section>
 </template>

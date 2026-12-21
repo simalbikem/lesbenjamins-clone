@@ -1,6 +1,6 @@
 <script setup lang="ts">
 definePageMeta({ layout: 'account', middleware: 'auth' })
-useSeoMeta({ title: 'Addresses', description: 'Your saved addresses.', robots: 'noindex' })
+useSeoMeta({ title: 'Adreslerim', description: 'Kayıtlı adresleriniz.', robots: 'noindex' })
 
 const addresses = useAddressesStore()
 const ui = useUiStore()
@@ -12,7 +12,7 @@ async function load(): Promise<void> {
   try {
     await addresses.fetch()
   } catch (e) {
-    error.value = e instanceof Error ? e.message : 'Could not load your addresses.'
+    error.value = e instanceof Error ? e.message : 'Adresleriniz yüklenemedi.'
   }
 }
 onMounted(load)
@@ -28,9 +28,9 @@ function edit(id: string): void {
 async function remove(id: string): Promise<void> {
   try {
     await addresses.remove(id)
-    toast.info('Address deleted')
+    toast.info('Adres silindi')
   } catch (e) {
-    toast.error(e instanceof Error ? e.message : 'Could not delete the address.')
+    toast.error(e instanceof Error ? e.message : 'Adres silinemedi.')
   }
 }
 </script>
@@ -38,14 +38,14 @@ async function remove(id: string): Promise<void> {
 <template>
   <section class="addresses">
     <div class="addresses__head">
-      <AppHeading :level="1" size="md">Addresses</AppHeading>
-      <AppButton variant="secondary" size="sm" @click="addNew"><AppIcon name="plus" :size="14" /> Add address</AppButton>
+      <AppHeading :level="1" size="md">Adreslerim</AppHeading>
+      <AppButton variant="secondary" size="sm" @click="addNew"><AppIcon name="plus" :size="14" /> Adres ekle</AppButton>
     </div>
     <div v-if="addresses.loading" class="addresses__grid">
       <AppSkeleton v-for="n in 2" :key="n" height="160px" />
     </div>
     <ErrorState v-else-if="error" :message="error" @retry="load" />
-    <EmptyState v-else-if="addresses.items.length === 0" title="No saved addresses" text="Add an address to check out faster." />
+    <EmptyState v-else-if="addresses.items.length === 0" title="Kayıtlı adres yok" text="Daha hızlı ödeme için bir adres ekle." />
     <div v-else class="addresses__grid">
       <AddressCard v-for="address in addresses.items" :key="address.id" :address="address" @edit="edit(address.id)" @remove="remove(address.id)" />
     </div>

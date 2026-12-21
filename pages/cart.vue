@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { FREE_SHIPPING_THRESHOLD } from '~/stores/cart'
 
-useSeoMeta({ title: 'Cart', description: 'Your shopping cart.', robots: 'noindex' })
+useSeoMeta({ title: 'Sepet', description: 'Alışveriş sepetiniz.', robots: 'noindex' })
 
 const cart = useCartStore()
 const auth = useAuthStore()
@@ -19,22 +19,22 @@ async function checkout(): Promise<void> {
 
 <template>
   <div class="cart-page">
-    <AppHeading :level="1" size="lg">Cart</AppHeading>
+    <AppHeading :level="1" size="lg">Sepet</AppHeading>
     <div v-if="!cart.hydrated" class="cart-page__loading"><AppSpinner /></div>
     <EmptyState
       v-else-if="cart.isEmpty"
-      title="Your cart is empty"
-      text="Looks like you have not added anything yet."
-      action-label="Continue shopping"
+      title="Sepetin boş"
+      text="Henüz bir şey eklemedin gibi görünüyor."
+      action-label="Alışverişe devam et"
       action-to="/collections/all"
     />
     <div v-else class="cart-page__grid">
-      <section aria-label="Cart items">
+      <section aria-label="Sepetteki ürünler">
         <p class="cart-page__shipping">
           <template v-if="cart.remainingForFreeShipping > 0">
-            Spend <AppPrice :amount="cart.remainingForFreeShipping" /> more for free delivery (over €{{ FREE_SHIPPING_THRESHOLD }}).
+            Ücretsiz kargo için <AppPrice :amount="cart.remainingForFreeShipping" /> daha harca ({{ FREE_SHIPPING_THRESHOLD.toLocaleString('tr-TR') }} TL üzeri).
           </template>
-          <template v-else>Your order qualifies for free delivery.</template>
+          <template v-else>Siparişin ücretsiz kargo için uygun.</template>
         </p>
         <CartItemRow
           v-for="item in cart.items"
@@ -43,11 +43,11 @@ async function checkout(): Promise<void> {
           @update:quantity="cart.updateQuantity(item.variantId, $event)"
           @remove="cart.remove(item.variantId)"
         />
-        <AppButton to="/collections/all" variant="link" class="cart-page__continue">Continue shopping</AppButton>
+        <AppButton to="/collections/all" variant="link" class="cart-page__continue">Alışverişe devam et</AppButton>
       </section>
       <CheckoutSummary :show-items="false">
-        <AppButton block size="lg" @click="checkout">Checkout</AppButton>
-        <p v-if="!auth.isLoggedIn" class="cart-page__hint">You will be asked to sign in first.</p>
+        <AppButton block size="lg" @click="checkout">Ödemeye geç</AppButton>
+        <p v-if="!auth.isLoggedIn" class="cart-page__hint">Önce giriş yapman istenecek.</p>
       </CheckoutSummary>
     </div>
   </div>

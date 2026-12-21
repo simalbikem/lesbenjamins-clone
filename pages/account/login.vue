@@ -1,6 +1,6 @@
 <script setup lang="ts">
 definePageMeta({ layout: 'auth', middleware: 'guest' })
-useSeoMeta({ title: 'Login', description: 'Sign in to your account.', robots: 'noindex' })
+useSeoMeta({ title: 'Giriş yap', description: 'Hesabınıza giriş yapın.', robots: 'noindex' })
 
 const route = useRoute()
 const { isConfigured } = useFirebase()
@@ -13,11 +13,11 @@ async function onSuccess(): Promise<void> {
 
 <template>
   <div class="auth-page">
-    <AppHeading :level="1" size="md">Login</AppHeading>
-    <p v-if="!isConfigured" class="auth-page__notice">Firebase is not configured. Add your keys to .env to enable accounts.</p>
+    <AppHeading :level="1" size="md">Giriş yap</AppHeading>
+    <p v-if="!isConfigured" class="auth-page__notice">Firebase yapılandırılmamış. Hesapları açmak için anahtarlarınızı .env dosyasına ekleyin.</p>
     <LoginForm @success="onSuccess" />
-    <AppDivider>New here?</AppDivider>
-    <AppButton to="/account/register" variant="secondary" block>Create account</AppButton>
+    <AppDivider>Yeni misin?</AppDivider>
+    <AppButton to="/account/register" variant="secondary" block>Hesap oluştur</AppButton>
   </div>
 </template>
 

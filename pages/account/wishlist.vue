@@ -2,7 +2,7 @@
 import type { Product } from '~/types'
 
 definePageMeta({ layout: 'account', middleware: 'auth' })
-useSeoMeta({ title: 'Wishlist', description: 'Products you saved.', robots: 'noindex' })
+useSeoMeta({ title: 'Favorilerim', description: 'Kaydettiğiniz ürünler.', robots: 'noindex' })
 
 const favorites = useFavoritesStore()
 const { get } = useApi()
@@ -18,7 +18,7 @@ async function load(): Promise<void> {
     const results = await Promise.allSettled(favorites.items.map((f) => get<Product>(`/products/${f.productId}`)))
     products.value = results.flatMap((r) => (r.status === 'fulfilled' ? [r.value.data] : []))
   } catch (e) {
-    error.value = e instanceof Error ? e.message : 'Could not load your wishlist.'
+    error.value = e instanceof Error ? e.message : 'Favorileriniz yüklenemedi.'
   } finally {
     loading.value = false
   }
@@ -29,9 +29,9 @@ watch(() => favorites.count, load)
 
 <template>
   <section class="wishlist">
-    <AppHeading :level="1" size="md">Wishlist ({{ favorites.count }})</AppHeading>
+    <AppHeading :level="1" size="md">Favorilerim ({{ favorites.count }})</AppHeading>
     <ErrorState v-if="error" :message="error" @retry="load" />
-    <EmptyState v-else-if="!loading && products.length === 0" title="Your wishlist is empty" text="Tap the heart on a product to save it here." action-label="Discover products" action-to="/collections/all" />
+    <EmptyState v-else-if="!loading && products.length === 0" title="Favori listen boş" text="Bir ürünü buraya kaydetmek için kalbe dokun." action-label="Ürünleri keşfet" action-to="/collections/all" />
     <ProductGrid v-else :products="products" :loading="loading" :skeleton-count="3" />
   </section>
 </template>

@@ -12,7 +12,7 @@ onMounted(async () => {
     await addresses.fetch()
     checkout.address ??= addresses.defaultAddress
   } catch (e) {
-    error.value = e instanceof Error ? e.message : 'Could not load your addresses.'
+    error.value = e instanceof Error ? e.message : 'Adresleriniz yüklenemedi.'
   }
 })
 
@@ -29,7 +29,7 @@ function onSaved(id: string): void {
 }
 async function next(): Promise<void> {
   if (!checkout.address) {
-    toast.error('Please choose a delivery address.')
+    toast.error('Lütfen bir teslimat adresi seçin.')
     return
   }
   await navigateTo('/checkout/shipping')
@@ -38,11 +38,11 @@ async function next(): Promise<void> {
 
 <template>
   <section class="step">
-    <AppHeading :level="1" size="sm">Delivery address</AppHeading>
+    <AppHeading :level="1" size="sm">Teslimat adresi</AppHeading>
     <div v-if="addresses.loading" class="step__loading"><AppSpinner /></div>
     <ErrorState v-else-if="error" :message="error" @retry="addresses.fetch()" />
     <template v-else>
-      <p v-if="addresses.items.length === 0" class="step__empty">You have no saved addresses yet.</p>
+      <p v-if="addresses.items.length === 0" class="step__empty">Henüz kayıtlı adresin yok.</p>
       <div class="step__list">
         <AddressCard
           v-for="address in addresses.items"
@@ -55,10 +55,10 @@ async function next(): Promise<void> {
           @remove="addresses.remove(address.id)"
         />
       </div>
-      <AppButton variant="secondary" @click="addNew"><AppIcon name="plus" :size="14" /> Add new address</AppButton>
+      <AppButton variant="secondary" @click="addNew"><AppIcon name="plus" :size="14" /> Yeni adres ekle</AppButton>
       <div class="step__nav">
-        <AppButton to="/cart" variant="link">Back to cart</AppButton>
-        <AppButton size="lg" @click="next">Continue to shipping</AppButton>
+        <AppButton to="/cart" variant="link">Sepete dön</AppButton>
+        <AppButton size="lg" @click="next">Kargoya devam et</AppButton>
       </div>
     </template>
     <AddressModal @saved="onSaved" />

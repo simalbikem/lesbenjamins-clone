@@ -2,10 +2,10 @@
 import type { Banner, Collection, Product, ProductImage } from '~/types'
 
 useSeoMeta({
-  title: 'Home',
-  description: 'Streetwear from Istanbul. Educational front-end clone.',
+  title: 'Ana sayfa',
+  description: 'İstanbul\'dan streetwear. Eğitim amaçlı front-end klonu.',
   ogTitle: 'LB Clone',
-  ogDescription: 'Streetwear from Istanbul. Educational front-end clone.',
+  ogDescription: 'İstanbul\'dan streetwear. Eğitim amaçlı front-end klonu.',
   ogType: 'website',
 })
 
@@ -29,7 +29,8 @@ const { data, status, error, refresh } = await useAsyncData('home', async () => 
   return {
     hero: banners.filter((b) => b.placement === 'hero'),
     // Women first, like the target site. Kids stay reachable from the menu.
-    promo: ['Women', 'Men'].flatMap((title) => banners.filter((b) => b.placement === 'promo' && b.title === title)),
+    // Matched by link, so translating the titles does not break it.
+    promo: ['/collections/women', '/collections/men'].flatMap((link) => banners.filter((b) => b.placement === 'promo' && b.ctaLink === link)),
     travelImage: image('silk-route'),
     classicsImage: image('essentials-line'),
     collections, season, travel, newest, women, men, classics, bags,
@@ -43,27 +44,27 @@ const loading = computed(() => status.value === 'pending')
     <ErrorState v-if="error" @retry="refresh()" />
     <template v-else-if="data">
       <HeroCarousel :banners="data.hero" />
-      <ProductCarousel title="Anatolian Dream" :tabs="[{ label: 'All', products: data.season }]" :loading="loading" link="/collections/anatolian-dream" />
+      <ProductCarousel title="Anadolu Rüyası" :tabs="[{ label: 'Tümü', products: data.season }]" :loading="loading" link="/collections/anatolian-dream" />
       <EditorialBanner
         :image="data.travelImage"
-        title="Silk Route"
+        title="İpek Yolu"
         subtitle="FW26 MAINLINE"
-        :links="[{ label: 'Shop now', to: '/collections/silk-route' }, { label: 'Discover the story', to: '/pages/about' }]"
+        :links="[{ label: 'Alışverişe başla', to: '/collections/silk-route' }, { label: 'Hikâyeyi keşfet', to: '/pages/about' }]"
       />
-      <ProductCarousel title="Silk Route" :tabs="[{ label: 'All', products: data.travel }]" :loading="loading" link="/collections/silk-route" />
+      <ProductCarousel title="İpek Yolu" :tabs="[{ label: 'Tümü', products: data.travel }]" :loading="loading" link="/collections/silk-route" />
       <PromoTiles :banners="data.promo" />
       <ProductCarousel
-        title="New arrivals"
-        :tabs="[{ label: 'All', products: data.newest }, { label: 'Women', products: data.women }, { label: 'Men', products: data.men }]"
+        title="Yeni gelenler"
+        :tabs="[{ label: 'Tümü', products: data.newest }, { label: 'Kadın', products: data.women }, { label: 'Erkek', products: data.men }]"
         :loading="loading"
         link="/collections/new-arrivals"
       />
-      <EditorialBanner :image="data.classicsImage" title="Classics" :links="[{ label: 'Shop now', to: '/collections/essentials-line' }]" />
-      <ProductCarousel title="Classics" :tabs="[{ label: 'All', products: data.classics }]" :loading="loading" link="/collections/essentials-line" />
+      <EditorialBanner :image="data.classicsImage" title="Klasikler" :links="[{ label: 'Alışverişe başla', to: '/collections/essentials-line' }]" />
+      <ProductCarousel title="Klasikler" :tabs="[{ label: 'Tümü', products: data.classics }]" :loading="loading" link="/collections/essentials-line" />
       <section class="home__collections">
         <CollectionStrip :collections="data.collections" />
       </section>
-      <ProductCarousel title="Bags" :tabs="[{ label: 'All', products: data.bags }]" :loading="loading" link="/collections/bags" />
+      <ProductCarousel title="Çantalar" :tabs="[{ label: 'Tümü', products: data.bags }]" :loading="loading" link="/collections/bags" />
     </template>
   </div>
 </template>

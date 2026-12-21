@@ -12,7 +12,7 @@ const { data: info, error: infoError } = await useAsyncData(
   () => get<ListingInfo>(`/collections/${slug.value}`).then((r) => r.data),
 )
 if (infoError.value || !info.value) {
-  throw createError({ statusCode: 404, statusMessage: 'Collection not found', fatal: true })
+  throw createError({ statusCode: 404, statusMessage: 'Koleksiyon bulunamadı', fatal: true })
 }
 
 const listing = await useProductListing(`collection-${slug.value}`, computed(() => ({ collection: slug.value })))
@@ -20,22 +20,22 @@ const listing = await useProductListing(`collection-${slug.value}`, computed(() 
 const catalog = useCatalogStore()
 const { data: categories } = await useAsyncData('categories', () => catalog.fetchCategories())
 const pills = computed(() => [
-  { label: 'All', to: '/collections/all' },
+  { label: 'Tümü', to: '/collections/all' },
   ...(categories.value ?? []).map((c) => ({ label: c.name, to: `/collections/${c.slug}` })),
 ])
 
-const title = computed(() => info.value?.name ?? 'Collection')
+const title = computed(() => info.value?.name ?? 'Koleksiyon')
 useSeoMeta({
   title,
-  description: () => info.value?.description || `Shop ${title.value} at LB Clone.`,
+  description: () => info.value?.description || `LB Clone'da ${title.value} ürünlerini keşfet.`,
   ogTitle: title,
-  ogDescription: () => info.value?.description || `Shop ${title.value} at LB Clone.`,
+  ogDescription: () => info.value?.description || `LB Clone'da ${title.value} ürünlerini keşfet.`,
   ogImage: () => info.value?.banner?.url,
 })
 
 const breadcrumb = computed<BreadcrumbItem[]>(() => [
-  { label: 'Home', to: '/' },
-  { label: 'Collections', to: '/collections/all' },
+  { label: 'Ana sayfa', to: '/' },
+  { label: 'Koleksiyonlar', to: '/collections/all' },
   { label: title.value },
 ])
 </script>

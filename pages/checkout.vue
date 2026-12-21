@@ -5,15 +5,15 @@ import type { CheckoutStep } from '~/types'
 // layout: false because this page fills the checkout layout's named slots itself.
 // The template wraps NuxtLayout in a div: the page transition needs one element root.
 definePageMeta({ layout: false, middleware: 'auth' })
-useSeoMeta({ title: 'Checkout', description: 'Complete your order.', robots: 'noindex' })
+useSeoMeta({ title: 'Ödeme', description: 'Siparişinizi tamamlayın.', robots: 'noindex' })
 
 const route = useRoute()
 const checkout = useCheckoutStore()
 
 const steps: CheckoutStep[] = [
-  { key: 'address', label: 'Address', to: '/checkout/address' },
-  { key: 'shipping', label: 'Shipping', to: '/checkout/shipping' },
-  { key: 'payment', label: 'Payment', to: '/checkout/payment' },
+  { key: 'address', label: 'Adres', to: '/checkout/address' },
+  { key: 'shipping', label: 'Kargo', to: '/checkout/shipping' },
+  { key: 'payment', label: 'Ödeme', to: '/checkout/payment' },
 ]
 const current = computed(() => route.path.split('/').pop() ?? 'address')
 const isSuccess = computed(() => current.value === 'success')

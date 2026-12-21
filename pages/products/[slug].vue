@@ -13,7 +13,7 @@ const { data: product, error } = await useAsyncData(
   () => get<Product>(`/products/${slug.value}`).then((r) => r.data),
 )
 if (error.value || !product.value) {
-  throw createError({ statusCode: 404, statusMessage: 'Product not found', fatal: true })
+  throw createError({ statusCode: 404, statusMessage: 'Ürün bulunamadı', fatal: true })
 }
 
 const { data: categories } = await useAsyncData('categories', () => catalog.fetchCategories())
@@ -28,15 +28,15 @@ const category = computed<Category | undefined>(() =>
   categories.value?.find((c) => c.id === product.value?.categoryIds[0]),
 )
 const breadcrumb = computed<BreadcrumbItem[]>(() => [
-  { label: 'Home', to: '/' },
+  { label: 'Ana sayfa', to: '/' },
   ...(category.value ? [{ label: category.value.name, to: `/collections/${category.value.slug}` }] : []),
   { label: product.value?.name ?? '' },
 ])
 
 useSeoMeta({
-  title: () => product.value?.name ?? 'Product',
+  title: () => product.value?.name ?? 'Ürün',
   description: () => product.value?.description ?? '',
-  ogTitle: () => product.value?.name ?? 'Product',
+  ogTitle: () => product.value?.name ?? 'Ürün',
   ogDescription: () => product.value?.description ?? '',
   ogImage: () => product.value?.images[0]?.url,
   ogType: 'website',
@@ -54,7 +54,7 @@ useSeoMeta({
       <ProductReviews :product-id="product.id" :rating="product.rating" :review-count="product.reviewCount" />
     </section>
     <section class="pdp__section">
-      <AppHeading :level="2" size="md" class="pdp__title">You may also like</AppHeading>
+      <AppHeading :level="2" size="md" class="pdp__title">Bunları da beğenebilirsin</AppHeading>
       <ProductGrid :products="related ?? []" :loading="relatedStatus === 'pending'" :skeleton-count="4" />
     </section>
   </div>

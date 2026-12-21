@@ -1,6 +1,6 @@
 <script setup lang="ts">
 definePageMeta({ layout: 'account', middleware: 'auth' })
-useSeoMeta({ title: 'My profile', description: 'Your account details.', robots: 'noindex' })
+useSeoMeta({ title: 'Profilim', description: 'Hesap bilgileriniz.', robots: 'noindex' })
 
 const auth = useAuthStore()
 const toast = useToast()
@@ -8,7 +8,7 @@ const form = ref({ firstName: auth.user?.firstName ?? '', lastName: auth.user?.l
 const { errors, touch, validate } = useFormValidation(form, {
   firstName: [rules.required()],
   lastName: [rules.required()],
-  phone: [rules.pattern(/^\+?\d{10,13}$/, 'Enter a valid phone number.')],
+  phone: [rules.pattern(/^\+?\d{10,13}$/, 'Geçerli bir telefon numarası girin.')],
 })
 
 async function save(): Promise<void> {
@@ -19,32 +19,32 @@ async function save(): Promise<void> {
       lastName: form.value.lastName.trim(),
       phone: form.value.phone.trim() || null,
     })
-    toast.success('Profile saved')
+    toast.success('Profil kaydedildi')
   } catch (error) {
-    toast.error(error instanceof Error ? error.message : 'Could not save your profile.')
+    toast.error(error instanceof Error ? error.message : 'Profiliniz kaydedilemedi.')
   }
 }
 </script>
 
 <template>
   <section class="account-page">
-    <AppHeading :level="1" size="md">My profile</AppHeading>
+    <AppHeading :level="1" size="md">Profilim</AppHeading>
     <form class="account-page__form" novalidate @submit.prevent="save">
       <div class="account-page__row">
-        <FormField label="First name" for-id="profile-first" :error="errors.firstName" required>
+        <FormField label="Ad" for-id="profile-first" :error="errors.firstName" required>
           <AppInput id="profile-first" v-model="form.firstName" :invalid="!!errors.firstName" @blur="touch('firstName')" />
         </FormField>
-        <FormField label="Last name" for-id="profile-last" :error="errors.lastName" required>
+        <FormField label="Soyad" for-id="profile-last" :error="errors.lastName" required>
           <AppInput id="profile-last" v-model="form.lastName" :invalid="!!errors.lastName" @blur="touch('lastName')" />
         </FormField>
       </div>
-      <FormField label="E-mail" for-id="profile-email" hint="E-mail cannot be changed here.">
+      <FormField label="E-posta" for-id="profile-email" hint="E-posta burada değiştirilemez.">
         <AppInput id="profile-email" :model-value="auth.user?.email ?? ''" disabled />
       </FormField>
-      <FormField label="Phone" for-id="profile-phone" :error="errors.phone">
+      <FormField label="Telefon" for-id="profile-phone" :error="errors.phone">
         <AppInput id="profile-phone" v-model="form.phone" type="tel" :invalid="!!errors.phone" @blur="touch('phone')" />
       </FormField>
-      <AppButton type="submit" :loading="auth.loading">Save changes</AppButton>
+      <AppButton type="submit" :loading="auth.loading">Değişiklikleri kaydet</AppButton>
     </form>
   </section>
 </template>

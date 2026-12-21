@@ -1,6 +1,6 @@
 <script setup lang="ts">
 definePageMeta({ layout: 'account', middleware: 'auth' })
-useSeoMeta({ title: 'Order details', description: 'Order details.', robots: 'noindex' })
+useSeoMeta({ title: 'Sipariş detayı', description: 'Sipariş detayı.', robots: 'noindex' })
 
 const route = useRoute()
 const orders = useOrdersStore()
@@ -13,7 +13,7 @@ async function load(): Promise<void> {
   try {
     await orders.fetchOne(id.value)
   } catch (e) {
-    error.value = e instanceof Error ? e.message : 'Could not load the order.'
+    error.value = e instanceof Error ? e.message : 'Sipariş yüklenemedi.'
   }
 }
 onMounted(load)
@@ -21,25 +21,25 @@ onMounted(load)
 async function cancel(): Promise<void> {
   try {
     await orders.cancel(id.value)
-    toast.info('Order cancelled')
+    toast.info('Sipariş iptal edildi')
   } catch (e) {
-    toast.error(e instanceof Error ? e.message : 'Could not cancel the order.')
+    toast.error(e instanceof Error ? e.message : 'Sipariş iptal edilemedi.')
   }
 }
 </script>
 
 <template>
   <section class="order">
-    <BreadcrumbNav :items="[{ label: 'My orders', to: '/account/orders' }, { label: `#${id.slice(0, 8).toUpperCase()}` }]" />
+    <BreadcrumbNav :items="[{ label: 'Siparişlerim', to: '/account/orders' }, { label: `#${id.slice(0, 8).toUpperCase()}` }]" />
     <div v-if="orders.loading" class="order__loading"><AppSpinner /></div>
     <ErrorState v-else-if="error" :message="error" @retry="load" />
-    <EmptyState v-else-if="!orders.current" title="Order not found" action-label="Back to orders" action-to="/account/orders" />
+    <EmptyState v-else-if="!orders.current" title="Sipariş bulunamadı" action-label="Siparişlere dön" action-to="/account/orders" />
     <template v-else>
       <div class="order__head">
-        <AppHeading :level="1" size="md">Order #{{ id.slice(0, 8).toUpperCase() }}</AppHeading>
+        <AppHeading :level="1" size="md">Sipariş #{{ id.slice(0, 8).toUpperCase() }}</AppHeading>
         <OrderStatusBadge :status="orders.current.status" />
       </div>
-      <p class="order__date">Placed on {{ orders.current.createdAt.slice(0, 10) }} · {{ orders.current.shippingMethod === 'express' ? 'Express' : 'Standard' }} delivery</p>
+      <p class="order__date">{{ orders.current.createdAt.slice(0, 10) }} tarihinde verildi · {{ orders.current.shippingMethod === 'express' ? 'Hızlı' : 'Standart' }} teslimat</p>
       <div class="order__grid">
         <div>
           <CartItemRow v-for="item in orders.current.items" :key="item.variantId" :item="item" :editable="false" />
@@ -47,11 +47,11 @@ async function cancel(): Promise<void> {
         <div class="order__side">
           <AddressCard :address="orders.current.shippingAddress" :actions="false" />
           <dl class="order__totals">
-            <div><dt>Subtotal</dt><dd><AppPrice :amount="orders.current.subtotal" /></dd></div>
-            <div><dt>Shipping</dt><dd><AppPrice :amount="orders.current.shippingCost" /></dd></div>
-            <div class="order__total"><dt>Total</dt><dd><AppPrice :amount="orders.current.total" /></dd></div>
+            <div><dt>Ara toplam</dt><dd><AppPrice :amount="orders.current.subtotal" /></dd></div>
+            <div><dt>Kargo</dt><dd><AppPrice :amount="orders.current.shippingCost" /></dd></div>
+            <div class="order__total"><dt>Toplam</dt><dd><AppPrice :amount="orders.current.total" /></dd></div>
           </dl>
-          <AppButton v-if="orders.current.status === 'paid' || orders.current.status === 'pending'" variant="secondary" block @click="cancel">Cancel order</AppButton>
+          <AppButton v-if="orders.current.status === 'paid' || orders.current.status === 'pending'" variant="secondary" block @click="cancel">Siparişi iptal et</AppButton>
         </div>
       </div>
     </template>

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 definePageMeta({ layout: 'account', middleware: 'auth' })
-useSeoMeta({ title: 'My reviews', description: 'Reviews you wrote.', robots: 'noindex' })
+useSeoMeta({ title: 'Yorumlarım', description: 'Yazdığınız yorumlar.', robots: 'noindex' })
 
 const reviews = useReviewsStore()
 const error = ref<string | null>(null)
@@ -10,7 +10,7 @@ async function load(): Promise<void> {
   try {
     await reviews.fetchMine()
   } catch (e) {
-    error.value = e instanceof Error ? e.message : 'Could not load your reviews.'
+    error.value = e instanceof Error ? e.message : 'Yorumlarınız yüklenemedi.'
   }
 }
 onMounted(load)
@@ -18,10 +18,10 @@ onMounted(load)
 
 <template>
   <section class="my-reviews">
-    <AppHeading :level="1" size="md">My reviews</AppHeading>
+    <AppHeading :level="1" size="md">Yorumlarım</AppHeading>
     <div v-if="reviews.loading" class="my-reviews__loading"><AppSpinner /></div>
     <ErrorState v-else-if="error" :message="error" @retry="load" />
-    <EmptyState v-else-if="reviews.mine.length === 0" title="No reviews yet" text="Share your thoughts on products you bought." />
+    <EmptyState v-else-if="reviews.mine.length === 0" title="Henüz yorum yok" text="Satın aldığın ürünler hakkındaki düşüncelerini paylaş." />
     <ul v-else class="my-reviews__list">
       <li v-for="review in reviews.mine" :key="review.id" class="my-reviews__item">
         <AppRating :value="review.rating" />
@@ -29,7 +29,7 @@ onMounted(load)
         <p class="my-reviews__body">{{ review.body }}</p>
         <p class="my-reviews__meta">
           {{ review.createdAt.slice(0, 10) }} ·
-          <NuxtLink :to="`/products/${review.productId}`" class="my-reviews__link">View product</NuxtLink>
+          <NuxtLink :to="`/products/${review.productId}`" class="my-reviews__link">Ürünü görüntüle</NuxtLink>
         </p>
       </li>
     </ul>

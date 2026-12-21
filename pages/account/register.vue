@@ -1,6 +1,6 @@
 <script setup lang="ts">
 definePageMeta({ layout: 'auth', middleware: 'guest' })
-useSeoMeta({ title: 'Create account', description: 'Create a new account.', robots: 'noindex' })
+useSeoMeta({ title: 'Hesap oluştur', description: 'Yeni bir hesap oluşturun.', robots: 'noindex' })
 
 const auth = useAuthStore()
 const toast = useToast()
@@ -12,9 +12,9 @@ const { errors, touch, validate } = useFormValidation(form, {
   firstName: [rules.required()],
   lastName: [rules.required()],
   email: [rules.required(), rules.email()],
-  password: [rules.required(), rules.minLength(8), rules.pattern(/\d/, 'Use at least one number.')],
-  confirm: [rules.required(), rules.sameAs(() => form.value.password, 'Passwords do not match.')],
-  terms: [rules.required('Please accept the terms.')],
+  password: [rules.required(), rules.minLength(8), rules.pattern(/\d/, 'En az bir rakam kullanın.')],
+  confirm: [rules.required(), rules.sameAs(() => form.value.password, 'Şifreler eşleşmiyor.')],
+  terms: [rules.required('Lütfen koşulları kabul edin.')],
 })
 const serverError = ref<string | null>(null)
 
@@ -28,43 +28,43 @@ async function submit(): Promise<void> {
       email: form.value.email.trim(),
       password: form.value.password,
     })
-    toast.success('Your account was created.')
+    toast.success('Hesabın oluşturuldu.')
     await navigateTo('/account')
   } catch (error) {
-    serverError.value = error instanceof Error ? error.message : 'Registration failed.'
+    serverError.value = error instanceof Error ? error.message : 'Kayıt başarısız.'
   }
 }
 </script>
 
 <template>
   <div class="auth-page">
-    <AppHeading :level="1" size="md">Create account</AppHeading>
+    <AppHeading :level="1" size="md">Hesap oluştur</AppHeading>
     <form class="auth-page__form" novalidate @submit.prevent="submit">
       <p v-if="serverError" class="auth-page__error" role="alert">{{ serverError }}</p>
       <div class="auth-page__row">
-        <FormField label="First name" for-id="reg-first" :error="errors.firstName" required>
+        <FormField label="Ad" for-id="reg-first" :error="errors.firstName" required>
           <AppInput id="reg-first" v-model="form.firstName" autocomplete="given-name" :invalid="!!errors.firstName" @blur="touch('firstName')" />
         </FormField>
-        <FormField label="Last name" for-id="reg-last" :error="errors.lastName" required>
+        <FormField label="Soyad" for-id="reg-last" :error="errors.lastName" required>
           <AppInput id="reg-last" v-model="form.lastName" autocomplete="family-name" :invalid="!!errors.lastName" @blur="touch('lastName')" />
         </FormField>
       </div>
-      <FormField label="E-mail" for-id="reg-email" :error="errors.email" required>
+      <FormField label="E-posta" for-id="reg-email" :error="errors.email" required>
         <AppInput id="reg-email" v-model="form.email" type="email" autocomplete="email" :invalid="!!errors.email" @blur="touch('email')" />
       </FormField>
-      <FormField label="Password" for-id="reg-password" :error="errors.password" hint="At least 8 characters and one number." required>
+      <FormField label="Şifre" for-id="reg-password" :error="errors.password" hint="En az 8 karakter ve bir rakam." required>
         <AppInput id="reg-password" v-model="form.password" type="password" autocomplete="new-password" :invalid="!!errors.password" @blur="touch('password')" />
       </FormField>
-      <FormField label="Confirm password" for-id="reg-confirm" :error="errors.confirm" required>
+      <FormField label="Şifre tekrar" for-id="reg-confirm" :error="errors.confirm" required>
         <AppInput id="reg-confirm" v-model="form.confirm" type="password" autocomplete="new-password" :invalid="!!errors.confirm" @blur="touch('confirm')" />
       </FormField>
       <div>
-        <AppCheckbox id="reg-terms" v-model="accepted">I accept the <NuxtLink to="/policies/terms-of-service" class="auth-page__link">terms of service</NuxtLink></AppCheckbox>
+        <AppCheckbox id="reg-terms" v-model="accepted"><NuxtLink to="/policies/terms-of-service" class="auth-page__link">Kullanım koşullarını</NuxtLink> kabul ediyorum</AppCheckbox>
         <p v-if="errors.terms" class="auth-page__field-error" role="alert">{{ errors.terms }}</p>
       </div>
-      <AppButton type="submit" block :loading="auth.loading">Create account</AppButton>
+      <AppButton type="submit" block :loading="auth.loading">Hesap oluştur</AppButton>
     </form>
-    <p class="auth-page__switch">Already have an account? <NuxtLink to="/account/login" class="auth-page__link">Sign in</NuxtLink></p>
+    <p class="auth-page__switch">Zaten hesabın var mı? <NuxtLink to="/account/login" class="auth-page__link">Giriş yap</NuxtLink></p>
   </div>
 </template>
 

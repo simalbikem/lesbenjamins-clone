@@ -2,24 +2,24 @@
 import { faqGroups } from '~/utils/content'
 
 useSeoMeta({
-  title: 'FAQ',
-  description: 'Answers to common questions about orders, shipping and returns.',
-  ogTitle: 'FAQ',
-  ogDescription: 'Answers to common questions about orders, shipping and returns.',
+  title: 'SSS',
+  description: 'Sipariş, kargo ve iadeyle ilgili sık sorulan soruların yanıtları.',
+  ogTitle: 'SSS',
+  ogDescription: 'Sipariş, kargo ve iadeyle ilgili sık sorulan soruların yanıtları.',
 })
 </script>
 
 <template>
   <div class="faq">
-    <BreadcrumbNav :items="[{ label: 'Home', to: '/' }, { label: 'FAQ' }]" />
-    <AppHeading :level="1" size="lg">Frequently asked questions</AppHeading>
+    <BreadcrumbNav :items="[{ label: 'Ana sayfa', to: '/' }, { label: 'SSS' }]" />
+    <AppHeading :level="1" size="lg">Sık sorulan sorular</AppHeading>
     <section v-for="group in faqGroups" :key="group.title" class="faq__group">
       <AppHeading :level="2" size="sm">{{ group.title }}</AppHeading>
       <AccordionItem v-for="item in group.items" :key="item.question" :title="item.question">
         <p>{{ item.answer }}</p>
       </AccordionItem>
     </section>
-    <p class="faq__more">Still need help? <NuxtLink to="/pages/contact">Contact us</NuxtLink>.</p>
+    <p class="faq__more">Hâlâ yardıma mı ihtiyacın var? <NuxtLink to="/pages/contact">Bize ulaş</NuxtLink>.</p>
   </div>
 </template>
 

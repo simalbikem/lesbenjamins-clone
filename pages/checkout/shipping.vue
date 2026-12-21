@@ -19,24 +19,24 @@ function priceFor(price: number, method: string): number {
 
 <template>
   <section class="step">
-    <AppHeading :level="1" size="sm">Shipping method</AppHeading>
+    <AppHeading :level="1" size="sm">Kargo yöntemi</AppHeading>
     <div v-if="checkout.address" class="step__address">
-      <span>Ship to: {{ checkout.address.fullName }}, {{ checkout.address.line1 }}, {{ checkout.address.city }}</span>
-      <NuxtLink to="/checkout/address" class="step__change">Change</NuxtLink>
+      <span>Teslimat: {{ checkout.address.fullName }}, {{ checkout.address.line1 }}, {{ checkout.address.city }}</span>
+      <NuxtLink to="/checkout/address" class="step__change">Değiştir</NuxtLink>
     </div>
-    <div class="step__options" role="radiogroup" aria-label="Shipping method">
+    <div class="step__options" role="radiogroup" aria-label="Kargo yöntemi">
       <label v-for="option in SHIPPING_OPTIONS" :key="option.method" class="step__option" :class="{ 'step__option--active': method === option.method }">
         <AppRadio v-model="method" :value="option.method" name="shipping">
           <span class="step__label">{{ option.label }}</span>
           <span class="step__days">{{ option.days }}</span>
         </AppRadio>
-        <span v-if="priceFor(option.price, option.method) === 0" class="step__price">Free</span>
+        <span v-if="priceFor(option.price, option.method) === 0" class="step__price">Ücretsiz</span>
         <AppPrice v-else :amount="option.price" class="step__price" />
       </label>
     </div>
     <div class="step__nav">
-      <AppButton to="/checkout/address" variant="link">Back</AppButton>
-      <AppButton size="lg" to="/checkout/payment">Continue to payment</AppButton>
+      <AppButton to="/checkout/address" variant="link">Geri</AppButton>
+      <AppButton size="lg" to="/checkout/payment">Ödemeye devam et</AppButton>
     </div>
   </section>
 </template>

@@ -12,10 +12,10 @@ async function submit(value: string): Promise<void> {
 const listing = await useProductListing('search', computed(() => ({ q: q.value || undefined })))
 
 useSeoMeta({
-  title: () => (q.value ? `Search: ${q.value}` : 'Search'),
-  description: 'Search the LB Clone catalog.',
-  ogTitle: 'Search',
-  ogDescription: 'Search the LB Clone catalog.',
+  title: () => (q.value ? `Arama: ${q.value}` : 'Arama'),
+  description: 'LB Clone kataloğunda arama yapın.',
+  ogTitle: 'Arama',
+  ogDescription: 'LB Clone kataloğunda arama yapın.',
   robots: 'noindex, follow',
 })
 </script>
@@ -23,13 +23,13 @@ useSeoMeta({
 <template>
   <div class="page">
     <header class="page__header">
-      <AppHeading :level="1" size="lg">Search</AppHeading>
+      <AppHeading :level="1" size="lg">Arama</AppHeading>
       <SearchBar v-model="input" class="page__search" @submit="submit" />
       <p v-if="q" class="page__summary">
-        {{ listing.meta.value?.total ?? 0 }} results for “{{ q }}”
+        “{{ q }}” için {{ listing.meta.value?.total ?? 0 }} sonuç
       </p>
     </header>
-    <EmptyState v-if="!q" title="What are you looking for?" text="Type a product name, category or color." />
+    <EmptyState v-if="!q" title="Ne arıyorsun?" text="Bir ürün adı, kategori veya renk yaz." />
     <ProductListing
       v-else
       :products="listing.products.value"

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 definePageMeta({ layout: 'auth', middleware: 'guest' })
-useSeoMeta({ title: 'Reset password', description: 'Reset your password.', robots: 'noindex' })
+useSeoMeta({ title: 'Şifre sıfırlama', description: 'Şifrenizi sıfırlayın.', robots: 'noindex' })
 
 const auth = useAuthStore()
 const form = ref({ email: '' })
@@ -15,26 +15,26 @@ async function submit(): Promise<void> {
     await auth.resetPassword(form.value.email.trim())
     sent.value = true
   } catch (error) {
-    serverError.value = error instanceof Error ? error.message : 'Could not send the e-mail.'
+    serverError.value = error instanceof Error ? error.message : 'E-posta gönderilemedi.'
   }
 }
 </script>
 
 <template>
   <div class="auth-page">
-    <AppHeading :level="1" size="md">Reset your password</AppHeading>
+    <AppHeading :level="1" size="md">Şifreni sıfırla</AppHeading>
     <template v-if="sent">
-      <p>If an account exists for <strong>{{ form.email }}</strong>, you will receive an e-mail with a reset link.</p>
-      <AppButton to="/account/login" block>Back to login</AppButton>
+      <p><strong>{{ form.email }}</strong> adresine ait bir hesap varsa, sıfırlama bağlantısı içeren bir e-posta alacaksın.</p>
+      <AppButton to="/account/login" block>Girişe dön</AppButton>
     </template>
     <form v-else class="auth-page__form" novalidate @submit.prevent="submit">
-      <p class="auth-page__text">We will send you an e-mail to reset your password.</p>
+      <p class="auth-page__text">Şifreni sıfırlaman için sana bir e-posta göndereceğiz.</p>
       <p v-if="serverError" class="auth-page__error" role="alert">{{ serverError }}</p>
-      <FormField label="E-mail" for-id="reset-email" :error="errors.email" required>
+      <FormField label="E-posta" for-id="reset-email" :error="errors.email" required>
         <AppInput id="reset-email" v-model="form.email" type="email" autocomplete="email" :invalid="!!errors.email" @blur="touch('email')" />
       </FormField>
-      <AppButton type="submit" block :loading="auth.loading">Send reset link</AppButton>
-      <NuxtLink to="/account/login" class="auth-page__link">Cancel</NuxtLink>
+      <AppButton type="submit" block :loading="auth.loading">Sıfırlama bağlantısı gönder</AppButton>
+      <NuxtLink to="/account/login" class="auth-page__link">Vazgeç</NuxtLink>
     </form>
   </div>
 </template>

@@ -3,7 +3,7 @@
 const route = useRoute()
 throw createError({
   statusCode: 404,
-  statusMessage: `Page not found: ${route.path}`,
+  statusMessage: `Sayfa bulunamadı: ${route.path}`,
   fatal: true,
 })
 </script>

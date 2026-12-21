@@ -4,27 +4,27 @@ import { policies } from '~/utils/content'
 const route = useRoute()
 const policy = computed(() => policies.find((p) => p.slug === route.params.slug))
 if (!policy.value) {
-  throw createError({ statusCode: 404, statusMessage: 'Policy not found', fatal: true })
+  throw createError({ statusCode: 404, statusMessage: 'Politika bulunamadı', fatal: true })
 }
 
 useSeoMeta({
-  title: () => policy.value?.title ?? 'Policy',
+  title: () => policy.value?.title ?? 'Politika',
   description: () => policy.value?.sections[0]?.body ?? '',
-  ogTitle: () => policy.value?.title ?? 'Policy',
+  ogTitle: () => policy.value?.title ?? 'Politika',
   ogDescription: () => policy.value?.sections[0]?.body ?? '',
 })
 </script>
 
 <template>
   <article v-if="policy" class="policy">
-    <BreadcrumbNav :items="[{ label: 'Home', to: '/' }, { label: policy.title }]" />
+    <BreadcrumbNav :items="[{ label: 'Ana sayfa', to: '/' }, { label: policy.title }]" />
     <AppHeading :level="1" size="lg">{{ policy.title }}</AppHeading>
-    <p class="policy__updated">Last updated: {{ policy.updated }}</p>
+    <p class="policy__updated">Son güncelleme: {{ policy.updated }}</p>
     <section v-for="section in policy.sections" :key="section.heading" class="policy__section">
       <h2>{{ section.heading }}</h2>
       <p>{{ section.body }}</p>
     </section>
-    <nav class="policy__nav" aria-label="Policies">
+    <nav class="policy__nav" aria-label="Politikalar">
       <NuxtLink v-for="p in policies" :key="p.slug" :to="`/policies/${p.slug}`">{{ p.title }}</NuxtLink>
     </nav>
   </article>

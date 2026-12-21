@@ -5,7 +5,7 @@ const props = defineProps<{ error: NuxtError }>()
 
 const is404 = computed(() => props.error.statusCode === 404)
 
-useHead({ title: is404.value ? 'Page not found' : 'Something went wrong' })
+useHead({ title: is404.value ? 'Sayfa bulunamadı' : 'Bir şeyler ters gitti' })
 
 function goHome(): void {
   clearError({ redirect: '/' })
@@ -17,12 +17,12 @@ function goHome(): void {
     <section class="error-page">
       <p class="error-page__code">{{ error.statusCode }}</p>
       <h1 class="error-page__title">
-        {{ is404 ? 'Page not found' : 'Something went wrong' }}
+        {{ is404 ? 'Sayfa bulunamadı' : 'Bir şeyler ters gitti' }}
       </h1>
       <p class="error-page__text">
-        {{ is404 ? 'The page you are looking for does not exist.' : 'Please try again in a moment.' }}
+        {{ is404 ? 'Aradığınız sayfa mevcut değil.' : 'Lütfen biraz sonra tekrar deneyin.' }}
       </p>
-      <button type="button" class="error-page__button" @click="goHome">Back to home</button>
+      <button type="button" class="error-page__button" @click="goHome">Ana sayfaya dön</button>
     </section>
   </NuxtLayout>
 </template>
