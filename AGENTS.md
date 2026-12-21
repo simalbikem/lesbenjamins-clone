@@ -17,6 +17,12 @@ course. Not published, not commercial. See `docs/page-inventory.md` for every pa
 - Express 5 API in `server-api/` serving local JSON from `server-api/data/` (no json-server)
 - Firebase Authentication + Cloud Firestore for user data, client plugin only (`*.client.ts`)
 
+## Language and currency
+
+- The UI is Turkish (`<html lang="tr">`) and prices are in Turkish lira (`TRY`, formatted with `tr-TR`).
+- Code, comments, commit messages and docs stay in English.
+- URL slugs use English words or transliterated Turkish (no `ç ğ ı ö ş ü`).
+
 ## Atomic Design rules
 
 | Layer     | Folder                    | May import                       | Must not                          |
