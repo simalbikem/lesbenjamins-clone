@@ -33,6 +33,7 @@ function onSubmit(): void {
 .newsletter { display: flex; flex-direction: column; gap: var(--space-2); }
 .newsletter__label { font-size: 14px; font-weight: 600; }
 .newsletter__row { display: flex; }
+.newsletter__row :deep(.app-button) { flex-shrink: 0; white-space: nowrap; }
 .newsletter__error { margin: 0; font-size: 14px; color: var(--color-sale); }
 .newsletter--inverted :deep(.app-button) { border-color: #fff; color: #fff; }
 </style>
