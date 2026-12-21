@@ -3,7 +3,7 @@
 import type { Collection } from '~/types'
 
 defineProps<{ collections: Collection[] }>()
-const TYPE_LABELS: Record<Collection['type'], string> = { season: 'Sezon', collab: 'İş birliği', drop: 'Drop', essentials: 'Essentials' }
+const TYPE_LABELS: Record<Collection['type'], string> = { season: 'Sezon', collab: 'İş birliği', drop: 'Drop', essentials: 'Temel' }
 </script>
 
 <template>

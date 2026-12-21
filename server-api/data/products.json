@@ -324,9 +324,9 @@
   },
   {
     "id": "p004",
-    "slug": "nakisli-meridyen-bowling-gomlek-p004",
-    "name": "Nakışlı Meridyen Bowling Gömlek",
-    "description": "İpek Yolu koleksiyonundan Nakışlı Meridyen Bowling Gömlek. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "nakisli-meridyen-kisa-kollu-gomlek-p004",
+    "name": "Nakışlı Meridyen Kısa Kollu Gömlek",
+    "description": "İpek Yolu koleksiyonundan Nakışlı Meridyen Kısa Kollu Gömlek. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 8750,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -348,19 +348,19 @@
     "images": [
       {
         "url": "/images/product/p004-1.jpg",
-        "alt": "Nakışlı Meridyen Bowling Gömlek görsel 1"
+        "alt": "Nakışlı Meridyen Kısa Kollu Gömlek görsel 1"
       },
       {
         "url": "/images/product/p004-2.jpg",
-        "alt": "Nakışlı Meridyen Bowling Gömlek görsel 2"
+        "alt": "Nakışlı Meridyen Kısa Kollu Gömlek görsel 2"
       },
       {
         "url": "/images/product/p004-3.jpg",
-        "alt": "Nakışlı Meridyen Bowling Gömlek görsel 3"
+        "alt": "Nakışlı Meridyen Kısa Kollu Gömlek görsel 3"
       },
       {
         "url": "/images/product/p004-4.jpg",
-        "alt": "Nakışlı Meridyen Bowling Gömlek görsel 4"
+        "alt": "Nakışlı Meridyen Kısa Kollu Gömlek görsel 4"
       }
     ],
     "variants": [
@@ -446,7 +446,7 @@
     "id": "p005",
     "slug": "logolu-meridyen-kargo-pantolon-p005",
     "name": "Logolu Meridyen Kargo Pantolon",
-    "description": "Essentials koleksiyonundan Logolu Meridyen Kargo Pantolon. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "description": "Temel Parçalar koleksiyonundan Logolu Meridyen Kargo Pantolon. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 10750,
     "compareAtPrice": 14500,
     "currency": "TRY",
@@ -601,9 +601,9 @@
   },
   {
     "id": "p006",
-    "slug": "oversize-fener-sort-p006",
-    "name": "Oversize Fener Şort",
-    "description": "İpek Yolu koleksiyonundan Oversize Fener Şort. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "bol-kesim-fener-sort-p006",
+    "name": "Bol Kesim Fener Şort",
+    "description": "İpek Yolu koleksiyonundan Bol Kesim Fener Şort. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 6250,
     "compareAtPrice": 7750,
     "currency": "TRY",
@@ -625,19 +625,19 @@
     "images": [
       {
         "url": "/images/product/p006-1.jpg",
-        "alt": "Oversize Fener Şort görsel 1"
+        "alt": "Bol Kesim Fener Şort görsel 1"
       },
       {
         "url": "/images/product/p006-2.jpg",
-        "alt": "Oversize Fener Şort görsel 2"
+        "alt": "Bol Kesim Fener Şort görsel 2"
       },
       {
         "url": "/images/product/p006-3.jpg",
-        "alt": "Oversize Fener Şort görsel 3"
+        "alt": "Bol Kesim Fener Şort görsel 3"
       },
       {
         "url": "/images/product/p006-4.jpg",
-        "alt": "Oversize Fener Şort görsel 4"
+        "alt": "Bol Kesim Fener Şort görsel 4"
       }
     ],
     "variants": [
@@ -804,9 +804,9 @@
   },
   {
     "id": "p008",
-    "slug": "nakisli-kervan-tote-canta-p008",
-    "name": "Nakışlı Kervan Tote Çanta",
-    "description": "Boğaz Geceleri koleksiyonundan Nakışlı Kervan Tote Çanta. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "nakisli-kervan-bez-canta-p008",
+    "name": "Nakışlı Kervan Bez Çanta",
+    "description": "Boğaz Geceleri koleksiyonundan Nakışlı Kervan Bez Çanta. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 10750,
     "compareAtPrice": 15000,
     "currency": "TRY",
@@ -829,19 +829,19 @@
     "images": [
       {
         "url": "/images/product/p008-1.jpg",
-        "alt": "Nakışlı Kervan Tote Çanta görsel 1"
+        "alt": "Nakışlı Kervan Bez Çanta görsel 1"
       },
       {
         "url": "/images/product/p008-2.jpg",
-        "alt": "Nakışlı Kervan Tote Çanta görsel 2"
+        "alt": "Nakışlı Kervan Bez Çanta görsel 2"
       },
       {
         "url": "/images/product/p008-3.jpg",
-        "alt": "Nakışlı Kervan Tote Çanta görsel 3"
+        "alt": "Nakışlı Kervan Bez Çanta görsel 3"
       },
       {
         "url": "/images/product/p008-4.jpg",
-        "alt": "Nakışlı Kervan Tote Çanta görsel 4"
+        "alt": "Nakışlı Kervan Bez Çanta görsel 4"
       }
     ],
     "variants": [
@@ -1697,9 +1697,9 @@
   },
   {
     "id": "p017",
-    "slug": "yikamali-gocebe-track-pantolon-p017",
-    "name": "Yıkamalı Göçebe Track Pantolon",
-    "description": "Essentials koleksiyonundan Yıkamalı Göçebe Track Pantolon. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "yikamali-gocebe-spor-pantolon-p017",
+    "name": "Yıkamalı Göçebe Spor Pantolon",
+    "description": "Temel Parçalar koleksiyonundan Yıkamalı Göçebe Spor Pantolon. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 10500,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -1722,19 +1722,19 @@
     "images": [
       {
         "url": "/images/product/p017-1.jpg",
-        "alt": "Yıkamalı Göçebe Track Pantolon görsel 1"
+        "alt": "Yıkamalı Göçebe Spor Pantolon görsel 1"
       },
       {
         "url": "/images/product/p017-2.jpg",
-        "alt": "Yıkamalı Göçebe Track Pantolon görsel 2"
+        "alt": "Yıkamalı Göçebe Spor Pantolon görsel 2"
       },
       {
         "url": "/images/product/p017-3.jpg",
-        "alt": "Yıkamalı Göçebe Track Pantolon görsel 3"
+        "alt": "Yıkamalı Göçebe Spor Pantolon görsel 3"
       },
       {
         "url": "/images/product/p017-4.jpg",
-        "alt": "Yıkamalı Göçebe Track Pantolon görsel 4"
+        "alt": "Yıkamalı Göçebe Spor Pantolon görsel 4"
       }
     ],
     "variants": [
@@ -1856,7 +1856,7 @@
     "id": "p018",
     "slug": "nakisli-hilal-sort-p018",
     "name": "Nakışlı Hilal Şort",
-    "description": "Essentials koleksiyonundan Nakışlı Hilal Şort. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "description": "Temel Parçalar koleksiyonundan Nakışlı Hilal Şort. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 5250,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -2057,9 +2057,9 @@
   },
   {
     "id": "p020",
-    "slug": "boxy-gocebe-tote-canta-p020",
-    "name": "Boxy Göçebe Tote Çanta",
-    "description": "Court Club koleksiyonundan Boxy Göçebe Tote Çanta. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "kutu-kesim-gocebe-bez-canta-p020",
+    "name": "Kutu Kesim Göçebe Bez Çanta",
+    "description": "Court Club koleksiyonundan Kutu Kesim Göçebe Bez Çanta. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 12750,
     "compareAtPrice": 18000,
     "currency": "TRY",
@@ -2083,19 +2083,19 @@
     "images": [
       {
         "url": "/images/product/p020-1.jpg",
-        "alt": "Boxy Göçebe Tote Çanta görsel 1"
+        "alt": "Kutu Kesim Göçebe Bez Çanta görsel 1"
       },
       {
         "url": "/images/product/p020-2.jpg",
-        "alt": "Boxy Göçebe Tote Çanta görsel 2"
+        "alt": "Kutu Kesim Göçebe Bez Çanta görsel 2"
       },
       {
         "url": "/images/product/p020-3.jpg",
-        "alt": "Boxy Göçebe Tote Çanta görsel 3"
+        "alt": "Kutu Kesim Göçebe Bez Çanta görsel 3"
       },
       {
         "url": "/images/product/p020-4.jpg",
-        "alt": "Boxy Göçebe Tote Çanta görsel 4"
+        "alt": "Kutu Kesim Göçebe Bez Çanta görsel 4"
       }
     ],
     "variants": [
@@ -2125,9 +2125,9 @@
   },
   {
     "id": "p021",
-    "slug": "yikamali-ufuk-bucket-sapka-p021",
-    "name": "Yıkamalı Ufuk Bucket Şapka",
-    "description": "Uzak Doğu Ekspresi koleksiyonundan Yıkamalı Ufuk Bucket Şapka. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "yikamali-ufuk-balikci-sapka-p021",
+    "name": "Yıkamalı Ufuk Balıkçı Şapka",
+    "description": "Uzak Doğu Ekspresi koleksiyonundan Yıkamalı Ufuk Balıkçı Şapka. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 3250,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -2151,19 +2151,19 @@
     "images": [
       {
         "url": "/images/product/p021-1.jpg",
-        "alt": "Yıkamalı Ufuk Bucket Şapka görsel 1"
+        "alt": "Yıkamalı Ufuk Balıkçı Şapka görsel 1"
       },
       {
         "url": "/images/product/p021-2.jpg",
-        "alt": "Yıkamalı Ufuk Bucket Şapka görsel 2"
+        "alt": "Yıkamalı Ufuk Balıkçı Şapka görsel 2"
       },
       {
         "url": "/images/product/p021-3.jpg",
-        "alt": "Yıkamalı Ufuk Bucket Şapka görsel 3"
+        "alt": "Yıkamalı Ufuk Balıkçı Şapka görsel 3"
       },
       {
         "url": "/images/product/p021-4.jpg",
-        "alt": "Yıkamalı Ufuk Bucket Şapka görsel 4"
+        "alt": "Yıkamalı Ufuk Balıkçı Şapka görsel 4"
       }
     ],
     "variants": [
@@ -2745,9 +2745,9 @@
   },
   {
     "id": "p027",
-    "slug": "oversize-pusula-kolej-ceket-p027",
-    "name": "Oversize Pusula Kolej Ceket",
-    "description": "Resort koleksiyonundan Oversize Pusula Kolej Ceket. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "bol-kesim-pusula-kolej-ceket-p027",
+    "name": "Bol Kesim Pusula Kolej Ceket",
+    "description": "Resort koleksiyonundan Bol Kesim Pusula Kolej Ceket. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 17000,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -2768,19 +2768,19 @@
     "images": [
       {
         "url": "/images/product/p027-1.jpg",
-        "alt": "Oversize Pusula Kolej Ceket görsel 1"
+        "alt": "Bol Kesim Pusula Kolej Ceket görsel 1"
       },
       {
         "url": "/images/product/p027-2.jpg",
-        "alt": "Oversize Pusula Kolej Ceket görsel 2"
+        "alt": "Bol Kesim Pusula Kolej Ceket görsel 2"
       },
       {
         "url": "/images/product/p027-3.jpg",
-        "alt": "Oversize Pusula Kolej Ceket görsel 3"
+        "alt": "Bol Kesim Pusula Kolej Ceket görsel 3"
       },
       {
         "url": "/images/product/p027-4.jpg",
-        "alt": "Oversize Pusula Kolej Ceket görsel 4"
+        "alt": "Bol Kesim Pusula Kolej Ceket görsel 4"
       }
     ],
     "variants": [
@@ -2828,9 +2828,9 @@
   },
   {
     "id": "p028",
-    "slug": "boxy-pusula-bowling-gomlek-p028",
-    "name": "Boxy Pusula Bowling Gömlek",
-    "description": "Resort koleksiyonundan Boxy Pusula Bowling Gömlek. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "kutu-kesim-pusula-kisa-kollu-gomlek-p028",
+    "name": "Kutu Kesim Pusula Kısa Kollu Gömlek",
+    "description": "Resort koleksiyonundan Kutu Kesim Pusula Kısa Kollu Gömlek. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 10750,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -2853,19 +2853,19 @@
     "images": [
       {
         "url": "/images/product/p028-1.jpg",
-        "alt": "Boxy Pusula Bowling Gömlek görsel 1"
+        "alt": "Kutu Kesim Pusula Kısa Kollu Gömlek görsel 1"
       },
       {
         "url": "/images/product/p028-2.jpg",
-        "alt": "Boxy Pusula Bowling Gömlek görsel 2"
+        "alt": "Kutu Kesim Pusula Kısa Kollu Gömlek görsel 2"
       },
       {
         "url": "/images/product/p028-3.jpg",
-        "alt": "Boxy Pusula Bowling Gömlek görsel 3"
+        "alt": "Kutu Kesim Pusula Kısa Kollu Gömlek görsel 3"
       },
       {
         "url": "/images/product/p028-4.jpg",
-        "alt": "Boxy Pusula Bowling Gömlek görsel 4"
+        "alt": "Kutu Kesim Pusula Kısa Kollu Gömlek görsel 4"
       }
     ],
     "variants": [
@@ -3142,9 +3142,9 @@
   },
   {
     "id": "p030",
-    "slug": "boxy-carsi-sort-p030",
-    "name": "Boxy Çarşı Şort",
-    "description": "Essentials koleksiyonundan Boxy Çarşı Şort. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "kutu-kesim-carsi-sort-p030",
+    "name": "Kutu Kesim Çarşı Şort",
+    "description": "Temel Parçalar koleksiyonundan Kutu Kesim Çarşı Şort. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 7000,
     "compareAtPrice": 8750,
     "currency": "TRY",
@@ -3165,19 +3165,19 @@
     "images": [
       {
         "url": "/images/product/p030-1.jpg",
-        "alt": "Boxy Çarşı Şort görsel 1"
+        "alt": "Kutu Kesim Çarşı Şort görsel 1"
       },
       {
         "url": "/images/product/p030-2.jpg",
-        "alt": "Boxy Çarşı Şort görsel 2"
+        "alt": "Kutu Kesim Çarşı Şort görsel 2"
       },
       {
         "url": "/images/product/p030-3.jpg",
-        "alt": "Boxy Çarşı Şort görsel 3"
+        "alt": "Kutu Kesim Çarşı Şort görsel 3"
       },
       {
         "url": "/images/product/p030-4.jpg",
-        "alt": "Boxy Çarşı Şort görsel 4"
+        "alt": "Kutu Kesim Çarşı Şort görsel 4"
       }
     ],
     "variants": [
@@ -3498,9 +3498,9 @@
   },
   {
     "id": "p034",
-    "slug": "oversize-lale-gunes-gozlugu-p034",
-    "name": "Oversize Lale Güneş Gözlüğü",
-    "description": "Resort koleksiyonundan Oversize Lale Güneş Gözlüğü. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "bol-kesim-lale-gunes-gozlugu-p034",
+    "name": "Bol Kesim Lale Güneş Gözlüğü",
+    "description": "Resort koleksiyonundan Bol Kesim Lale Güneş Gözlüğü. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 10250,
     "compareAtPrice": 12500,
     "currency": "TRY",
@@ -3524,19 +3524,19 @@
     "images": [
       {
         "url": "/images/product/p034-1.jpg",
-        "alt": "Oversize Lale Güneş Gözlüğü görsel 1"
+        "alt": "Bol Kesim Lale Güneş Gözlüğü görsel 1"
       },
       {
         "url": "/images/product/p034-2.jpg",
-        "alt": "Oversize Lale Güneş Gözlüğü görsel 2"
+        "alt": "Bol Kesim Lale Güneş Gözlüğü görsel 2"
       },
       {
         "url": "/images/product/p034-3.jpg",
-        "alt": "Oversize Lale Güneş Gözlüğü görsel 3"
+        "alt": "Bol Kesim Lale Güneş Gözlüğü görsel 3"
       },
       {
         "url": "/images/product/p034-4.jpg",
-        "alt": "Oversize Lale Güneş Gözlüğü görsel 4"
+        "alt": "Bol Kesim Lale Güneş Gözlüğü görsel 4"
       }
     ],
     "variants": [
@@ -3922,7 +3922,7 @@
     "id": "p039",
     "slug": "yikamali-kumul-sisme-mont-p039",
     "name": "Yıkamalı Kumul Şişme Mont",
-    "description": "Essentials koleksiyonundan Yıkamalı Kumul Şişme Mont. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "description": "Temel Parçalar koleksiyonundan Yıkamalı Kumul Şişme Mont. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 20250,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -4003,9 +4003,9 @@
   },
   {
     "id": "p040",
-    "slug": "grafik-gocebe-bowling-gomlek-p040",
-    "name": "Grafik Göçebe Bowling Gömlek",
-    "description": "Uçan Halı koleksiyonundan Grafik Göçebe Bowling Gömlek. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "grafik-gocebe-kisa-kollu-gomlek-p040",
+    "name": "Grafik Göçebe Kısa Kollu Gömlek",
+    "description": "Uçan Halı koleksiyonundan Grafik Göçebe Kısa Kollu Gömlek. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 8750,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -4026,19 +4026,19 @@
     "images": [
       {
         "url": "/images/product/p040-1.jpg",
-        "alt": "Grafik Göçebe Bowling Gömlek görsel 1"
+        "alt": "Grafik Göçebe Kısa Kollu Gömlek görsel 1"
       },
       {
         "url": "/images/product/p040-2.jpg",
-        "alt": "Grafik Göçebe Bowling Gömlek görsel 2"
+        "alt": "Grafik Göçebe Kısa Kollu Gömlek görsel 2"
       },
       {
         "url": "/images/product/p040-3.jpg",
-        "alt": "Grafik Göçebe Bowling Gömlek görsel 3"
+        "alt": "Grafik Göçebe Kısa Kollu Gömlek görsel 3"
       },
       {
         "url": "/images/product/p040-4.jpg",
-        "alt": "Grafik Göçebe Bowling Gömlek görsel 4"
+        "alt": "Grafik Göçebe Kısa Kollu Gömlek görsel 4"
       }
     ],
     "variants": [
@@ -4080,9 +4080,9 @@
   },
   {
     "id": "p041",
-    "slug": "baskili-mozaik-track-pantolon-p041",
-    "name": "Baskılı Mozaik Track Pantolon",
-    "description": "İpek Yolu koleksiyonundan Baskılı Mozaik Track Pantolon. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "baskili-mozaik-spor-pantolon-p041",
+    "name": "Baskılı Mozaik Spor Pantolon",
+    "description": "İpek Yolu koleksiyonundan Baskılı Mozaik Spor Pantolon. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 12250,
     "compareAtPrice": 15250,
     "currency": "TRY",
@@ -4104,19 +4104,19 @@
     "images": [
       {
         "url": "/images/product/p041-1.jpg",
-        "alt": "Baskılı Mozaik Track Pantolon görsel 1"
+        "alt": "Baskılı Mozaik Spor Pantolon görsel 1"
       },
       {
         "url": "/images/product/p041-2.jpg",
-        "alt": "Baskılı Mozaik Track Pantolon görsel 2"
+        "alt": "Baskılı Mozaik Spor Pantolon görsel 2"
       },
       {
         "url": "/images/product/p041-3.jpg",
-        "alt": "Baskılı Mozaik Track Pantolon görsel 3"
+        "alt": "Baskılı Mozaik Spor Pantolon görsel 3"
       },
       {
         "url": "/images/product/p041-4.jpg",
-        "alt": "Baskılı Mozaik Track Pantolon görsel 4"
+        "alt": "Baskılı Mozaik Spor Pantolon görsel 4"
       }
     ],
     "variants": [
@@ -4514,9 +4514,9 @@
   },
   {
     "id": "p044",
-    "slug": "nakisli-fener-tote-canta-p044",
-    "name": "Nakışlı Fener Tote Çanta",
-    "description": "Court Club koleksiyonundan Nakışlı Fener Tote Çanta. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "nakisli-fener-bez-canta-p044",
+    "name": "Nakışlı Fener Bez Çanta",
+    "description": "Court Club koleksiyonundan Nakışlı Fener Bez Çanta. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 9750,
     "compareAtPrice": 13500,
     "currency": "TRY",
@@ -4539,19 +4539,19 @@
     "images": [
       {
         "url": "/images/product/p044-1.jpg",
-        "alt": "Nakışlı Fener Tote Çanta görsel 1"
+        "alt": "Nakışlı Fener Bez Çanta görsel 1"
       },
       {
         "url": "/images/product/p044-2.jpg",
-        "alt": "Nakışlı Fener Tote Çanta görsel 2"
+        "alt": "Nakışlı Fener Bez Çanta görsel 2"
       },
       {
         "url": "/images/product/p044-3.jpg",
-        "alt": "Nakışlı Fener Tote Çanta görsel 3"
+        "alt": "Nakışlı Fener Bez Çanta görsel 3"
       },
       {
         "url": "/images/product/p044-4.jpg",
-        "alt": "Nakışlı Fener Tote Çanta görsel 4"
+        "alt": "Nakışlı Fener Bez Çanta görsel 4"
       }
     ],
     "variants": [
@@ -4575,9 +4575,9 @@
   },
   {
     "id": "p045",
-    "slug": "oversize-lale-bucket-sapka-p045",
-    "name": "Oversize Lale Bucket Şapka",
-    "description": "Uçan Halı koleksiyonundan Oversize Lale Bucket Şapka. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "bol-kesim-lale-balikci-sapka-p045",
+    "name": "Bol Kesim Lale Balıkçı Şapka",
+    "description": "Uçan Halı koleksiyonundan Bol Kesim Lale Balıkçı Şapka. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 3250,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -4600,19 +4600,19 @@
     "images": [
       {
         "url": "/images/product/p045-1.jpg",
-        "alt": "Oversize Lale Bucket Şapka görsel 1"
+        "alt": "Bol Kesim Lale Balıkçı Şapka görsel 1"
       },
       {
         "url": "/images/product/p045-2.jpg",
-        "alt": "Oversize Lale Bucket Şapka görsel 2"
+        "alt": "Bol Kesim Lale Balıkçı Şapka görsel 2"
       },
       {
         "url": "/images/product/p045-3.jpg",
-        "alt": "Oversize Lale Bucket Şapka görsel 3"
+        "alt": "Bol Kesim Lale Balıkçı Şapka görsel 3"
       },
       {
         "url": "/images/product/p045-4.jpg",
-        "alt": "Oversize Lale Bucket Şapka görsel 4"
+        "alt": "Bol Kesim Lale Balıkçı Şapka görsel 4"
       }
     ],
     "variants": [
@@ -4862,9 +4862,9 @@
   },
   {
     "id": "p049",
-    "slug": "klasik-pusula-basic-tisort-p049",
-    "name": "Klasik Pusula Basic Tişört",
-    "description": "Uçan Halı koleksiyonundan Klasik Pusula Basic Tişört. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "klasik-pusula-temel-tisort-p049",
+    "name": "Klasik Pusula Temel Tişört",
+    "description": "Uçan Halı koleksiyonundan Klasik Pusula Temel Tişört. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 4750,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -4887,19 +4887,19 @@
     "images": [
       {
         "url": "/images/product/p049-1.jpg",
-        "alt": "Klasik Pusula Basic Tişört görsel 1"
+        "alt": "Klasik Pusula Temel Tişört görsel 1"
       },
       {
         "url": "/images/product/p049-2.jpg",
-        "alt": "Klasik Pusula Basic Tişört görsel 2"
+        "alt": "Klasik Pusula Temel Tişört görsel 2"
       },
       {
         "url": "/images/product/p049-3.jpg",
-        "alt": "Klasik Pusula Basic Tişört görsel 3"
+        "alt": "Klasik Pusula Temel Tişört görsel 3"
       },
       {
         "url": "/images/product/p049-4.jpg",
-        "alt": "Klasik Pusula Basic Tişört görsel 4"
+        "alt": "Klasik Pusula Temel Tişört görsel 4"
       }
     ],
     "variants": [
@@ -5019,9 +5019,9 @@
   },
   {
     "id": "p050",
-    "slug": "oversize-gocebe-fermuarli-kapusonlu-p050",
-    "name": "Oversize Göçebe Fermuarlı Kapüşonlu",
-    "description": "Uzak Doğu Ekspresi koleksiyonundan Oversize Göçebe Fermuarlı Kapüşonlu. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "bol-kesim-gocebe-fermuarli-kapusonlu-p050",
+    "name": "Bol Kesim Göçebe Fermuarlı Kapüşonlu",
+    "description": "Uzak Doğu Ekspresi koleksiyonundan Bol Kesim Göçebe Fermuarlı Kapüşonlu. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 12000,
     "compareAtPrice": 16250,
     "currency": "TRY",
@@ -5044,19 +5044,19 @@
     "images": [
       {
         "url": "/images/product/p050-1.jpg",
-        "alt": "Oversize Göçebe Fermuarlı Kapüşonlu görsel 1"
+        "alt": "Bol Kesim Göçebe Fermuarlı Kapüşonlu görsel 1"
       },
       {
         "url": "/images/product/p050-2.jpg",
-        "alt": "Oversize Göçebe Fermuarlı Kapüşonlu görsel 2"
+        "alt": "Bol Kesim Göçebe Fermuarlı Kapüşonlu görsel 2"
       },
       {
         "url": "/images/product/p050-3.jpg",
-        "alt": "Oversize Göçebe Fermuarlı Kapüşonlu görsel 3"
+        "alt": "Bol Kesim Göçebe Fermuarlı Kapüşonlu görsel 3"
       },
       {
         "url": "/images/product/p050-4.jpg",
-        "alt": "Oversize Göçebe Fermuarlı Kapüşonlu görsel 4"
+        "alt": "Bol Kesim Göçebe Fermuarlı Kapüşonlu görsel 4"
       }
     ],
     "variants": [
@@ -5160,7 +5160,7 @@
     "id": "p051",
     "slug": "yikamali-pusula-kolej-ceket-p051",
     "name": "Yıkamalı Pusula Kolej Ceket",
-    "description": "Essentials koleksiyonundan Yıkamalı Pusula Kolej Ceket. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "description": "Temel Parçalar koleksiyonundan Yıkamalı Pusula Kolej Ceket. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 24750,
     "compareAtPrice": 36000,
     "currency": "TRY",
@@ -5315,9 +5315,9 @@
   },
   {
     "id": "p052",
-    "slug": "nakisli-gocebe-bowling-gomlek-p052",
-    "name": "Nakışlı Göçebe Bowling Gömlek",
-    "description": "İpek Yolu koleksiyonundan Nakışlı Göçebe Bowling Gömlek. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "nakisli-gocebe-kisa-kollu-gomlek-p052",
+    "name": "Nakışlı Göçebe Kısa Kollu Gömlek",
+    "description": "İpek Yolu koleksiyonundan Nakışlı Göçebe Kısa Kollu Gömlek. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 10750,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -5340,19 +5340,19 @@
     "images": [
       {
         "url": "/images/product/p052-1.jpg",
-        "alt": "Nakışlı Göçebe Bowling Gömlek görsel 1"
+        "alt": "Nakışlı Göçebe Kısa Kollu Gömlek görsel 1"
       },
       {
         "url": "/images/product/p052-2.jpg",
-        "alt": "Nakışlı Göçebe Bowling Gömlek görsel 2"
+        "alt": "Nakışlı Göçebe Kısa Kollu Gömlek görsel 2"
       },
       {
         "url": "/images/product/p052-3.jpg",
-        "alt": "Nakışlı Göçebe Bowling Gömlek görsel 3"
+        "alt": "Nakışlı Göçebe Kısa Kollu Gömlek görsel 3"
       },
       {
         "url": "/images/product/p052-4.jpg",
-        "alt": "Nakışlı Göçebe Bowling Gömlek görsel 4"
+        "alt": "Nakışlı Göçebe Kısa Kollu Gömlek görsel 4"
       }
     ],
     "variants": [
@@ -5714,7 +5714,7 @@
     "id": "p055",
     "slug": "logolu-vaha-hirka-p055",
     "name": "Logolu Vaha Hırka",
-    "description": "Essentials koleksiyonundan Logolu Vaha Hırka. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "description": "Temel Parçalar koleksiyonundan Logolu Vaha Hırka. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 12750,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -6151,9 +6151,9 @@
   },
   {
     "id": "p061",
-    "slug": "rahat-kervan-basic-tisort-p061",
-    "name": "Rahat Kervan Basic Tişört",
-    "description": "Essentials koleksiyonundan Rahat Kervan Basic Tişört. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "rahat-kervan-temel-tisort-p061",
+    "name": "Rahat Kervan Temel Tişört",
+    "description": "Temel Parçalar koleksiyonundan Rahat Kervan Temel Tişört. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 4750,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -6176,19 +6176,19 @@
     "images": [
       {
         "url": "/images/product/p061-1.jpg",
-        "alt": "Rahat Kervan Basic Tişört görsel 1"
+        "alt": "Rahat Kervan Temel Tişört görsel 1"
       },
       {
         "url": "/images/product/p061-2.jpg",
-        "alt": "Rahat Kervan Basic Tişört görsel 2"
+        "alt": "Rahat Kervan Temel Tişört görsel 2"
       },
       {
         "url": "/images/product/p061-3.jpg",
-        "alt": "Rahat Kervan Basic Tişört görsel 3"
+        "alt": "Rahat Kervan Temel Tişört görsel 3"
       },
       {
         "url": "/images/product/p061-4.jpg",
-        "alt": "Rahat Kervan Basic Tişört görsel 4"
+        "alt": "Rahat Kervan Temel Tişört görsel 4"
       }
     ],
     "variants": [
@@ -6308,9 +6308,9 @@
   },
   {
     "id": "p062",
-    "slug": "oversize-mozaik-sweatshirt-p062",
-    "name": "Oversize Mozaik Sweatshirt",
-    "description": "Essentials koleksiyonundan Oversize Mozaik Sweatshirt. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "bol-kesim-mozaik-sweatshirt-p062",
+    "name": "Bol Kesim Mozaik Sweatshirt",
+    "description": "Temel Parçalar koleksiyonundan Bol Kesim Mozaik Sweatshirt. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 11750,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -6333,19 +6333,19 @@
     "images": [
       {
         "url": "/images/product/p062-1.jpg",
-        "alt": "Oversize Mozaik Sweatshirt görsel 1"
+        "alt": "Bol Kesim Mozaik Sweatshirt görsel 1"
       },
       {
         "url": "/images/product/p062-2.jpg",
-        "alt": "Oversize Mozaik Sweatshirt görsel 2"
+        "alt": "Bol Kesim Mozaik Sweatshirt görsel 2"
       },
       {
         "url": "/images/product/p062-3.jpg",
-        "alt": "Oversize Mozaik Sweatshirt görsel 3"
+        "alt": "Bol Kesim Mozaik Sweatshirt görsel 3"
       },
       {
         "url": "/images/product/p062-4.jpg",
-        "alt": "Oversize Mozaik Sweatshirt görsel 4"
+        "alt": "Bol Kesim Mozaik Sweatshirt görsel 4"
       }
     ],
     "variants": [
@@ -6622,9 +6622,9 @@
   },
   {
     "id": "p064",
-    "slug": "kalin-meridyen-bowling-gomlek-p064",
-    "name": "Kalın Meridyen Bowling Gömlek",
-    "description": "Resort koleksiyonundan Kalın Meridyen Bowling Gömlek. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "kalin-meridyen-kisa-kollu-gomlek-p064",
+    "name": "Kalın Meridyen Kısa Kollu Gömlek",
+    "description": "Resort koleksiyonundan Kalın Meridyen Kısa Kollu Gömlek. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 12500,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -6647,19 +6647,19 @@
     "images": [
       {
         "url": "/images/product/p064-1.jpg",
-        "alt": "Kalın Meridyen Bowling Gömlek görsel 1"
+        "alt": "Kalın Meridyen Kısa Kollu Gömlek görsel 1"
       },
       {
         "url": "/images/product/p064-2.jpg",
-        "alt": "Kalın Meridyen Bowling Gömlek görsel 2"
+        "alt": "Kalın Meridyen Kısa Kollu Gömlek görsel 2"
       },
       {
         "url": "/images/product/p064-3.jpg",
-        "alt": "Kalın Meridyen Bowling Gömlek görsel 3"
+        "alt": "Kalın Meridyen Kısa Kollu Gömlek görsel 3"
       },
       {
         "url": "/images/product/p064-4.jpg",
-        "alt": "Kalın Meridyen Bowling Gömlek görsel 4"
+        "alt": "Kalın Meridyen Kısa Kollu Gömlek görsel 4"
       }
     ],
     "variants": [
@@ -6779,9 +6779,9 @@
   },
   {
     "id": "p065",
-    "slug": "grafik-lale-track-pantolon-p065",
-    "name": "Grafik Lale Track Pantolon",
-    "description": "Uçan Halı koleksiyonundan Grafik Lale Track Pantolon. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "grafik-lale-spor-pantolon-p065",
+    "name": "Grafik Lale Spor Pantolon",
+    "description": "Uçan Halı koleksiyonundan Grafik Lale Spor Pantolon. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 10000,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -6804,19 +6804,19 @@
     "images": [
       {
         "url": "/images/product/p065-1.jpg",
-        "alt": "Grafik Lale Track Pantolon görsel 1"
+        "alt": "Grafik Lale Spor Pantolon görsel 1"
       },
       {
         "url": "/images/product/p065-2.jpg",
-        "alt": "Grafik Lale Track Pantolon görsel 2"
+        "alt": "Grafik Lale Spor Pantolon görsel 2"
       },
       {
         "url": "/images/product/p065-3.jpg",
-        "alt": "Grafik Lale Track Pantolon görsel 3"
+        "alt": "Grafik Lale Spor Pantolon görsel 3"
       },
       {
         "url": "/images/product/p065-4.jpg",
-        "alt": "Grafik Lale Track Pantolon görsel 4"
+        "alt": "Grafik Lale Spor Pantolon görsel 4"
       }
     ],
     "variants": [
@@ -7250,9 +7250,9 @@
   },
   {
     "id": "p068",
-    "slug": "grafik-lale-tote-canta-p068",
-    "name": "Grafik Lale Tote Çanta",
-    "description": "Uzak Doğu Ekspresi koleksiyonundan Grafik Lale Tote Çanta. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "grafik-lale-bez-canta-p068",
+    "name": "Grafik Lale Bez Çanta",
+    "description": "Uzak Doğu Ekspresi koleksiyonundan Grafik Lale Bez Çanta. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 7250,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -7276,19 +7276,19 @@
     "images": [
       {
         "url": "/images/product/p068-1.jpg",
-        "alt": "Grafik Lale Tote Çanta görsel 1"
+        "alt": "Grafik Lale Bez Çanta görsel 1"
       },
       {
         "url": "/images/product/p068-2.jpg",
-        "alt": "Grafik Lale Tote Çanta görsel 2"
+        "alt": "Grafik Lale Bez Çanta görsel 2"
       },
       {
         "url": "/images/product/p068-3.jpg",
-        "alt": "Grafik Lale Tote Çanta görsel 3"
+        "alt": "Grafik Lale Bez Çanta görsel 3"
       },
       {
         "url": "/images/product/p068-4.jpg",
-        "alt": "Grafik Lale Tote Çanta görsel 4"
+        "alt": "Grafik Lale Bez Çanta görsel 4"
       }
     ],
     "variants": [
@@ -7447,9 +7447,9 @@
   },
   {
     "id": "p071",
-    "slug": "oversize-kumul-plaj-havlusu-p071",
-    "name": "Oversize Kumul Plaj Havlusu",
-    "description": "Uzak Doğu Ekspresi koleksiyonundan Oversize Kumul Plaj Havlusu. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "bol-kesim-kumul-plaj-havlusu-p071",
+    "name": "Bol Kesim Kumul Plaj Havlusu",
+    "description": "Uzak Doğu Ekspresi koleksiyonundan Bol Kesim Kumul Plaj Havlusu. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 4250,
     "compareAtPrice": 5500,
     "currency": "TRY",
@@ -7471,19 +7471,19 @@
     "images": [
       {
         "url": "/images/product/p071-1.jpg",
-        "alt": "Oversize Kumul Plaj Havlusu görsel 1"
+        "alt": "Bol Kesim Kumul Plaj Havlusu görsel 1"
       },
       {
         "url": "/images/product/p071-2.jpg",
-        "alt": "Oversize Kumul Plaj Havlusu görsel 2"
+        "alt": "Bol Kesim Kumul Plaj Havlusu görsel 2"
       },
       {
         "url": "/images/product/p071-3.jpg",
-        "alt": "Oversize Kumul Plaj Havlusu görsel 3"
+        "alt": "Bol Kesim Kumul Plaj Havlusu görsel 3"
       },
       {
         "url": "/images/product/p071-4.jpg",
-        "alt": "Oversize Kumul Plaj Havlusu görsel 4"
+        "alt": "Bol Kesim Kumul Plaj Havlusu görsel 4"
       }
     ],
     "variants": [
@@ -7501,9 +7501,9 @@
   },
   {
     "id": "p072",
-    "slug": "boxy-mozaik-terlik-p072",
-    "name": "Boxy Mozaik Terlik",
-    "description": "Boğaz Geceleri koleksiyonundan Boxy Mozaik Terlik. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "kutu-kesim-mozaik-terlik-p072",
+    "name": "Kutu Kesim Mozaik Terlik",
+    "description": "Boğaz Geceleri koleksiyonundan Kutu Kesim Mozaik Terlik. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 4750,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -7525,19 +7525,19 @@
     "images": [
       {
         "url": "/images/product/p072-1.jpg",
-        "alt": "Boxy Mozaik Terlik görsel 1"
+        "alt": "Kutu Kesim Mozaik Terlik görsel 1"
       },
       {
         "url": "/images/product/p072-2.jpg",
-        "alt": "Boxy Mozaik Terlik görsel 2"
+        "alt": "Kutu Kesim Mozaik Terlik görsel 2"
       },
       {
         "url": "/images/product/p072-3.jpg",
-        "alt": "Boxy Mozaik Terlik görsel 3"
+        "alt": "Kutu Kesim Mozaik Terlik görsel 3"
       },
       {
         "url": "/images/product/p072-4.jpg",
-        "alt": "Boxy Mozaik Terlik görsel 4"
+        "alt": "Kutu Kesim Mozaik Terlik görsel 4"
       }
     ],
     "variants": [
@@ -7591,9 +7591,9 @@
   },
   {
     "id": "p073",
-    "slug": "logolu-gocebe-basic-tisort-p073",
-    "name": "Logolu Göçebe Basic Tişört",
-    "description": "İpek Yolu koleksiyonundan Logolu Göçebe Basic Tişört. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "logolu-gocebe-temel-tisort-p073",
+    "name": "Logolu Göçebe Temel Tişört",
+    "description": "İpek Yolu koleksiyonundan Logolu Göçebe Temel Tişört. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 4500,
     "compareAtPrice": 6500,
     "currency": "TRY",
@@ -7616,19 +7616,19 @@
     "images": [
       {
         "url": "/images/product/p073-1.jpg",
-        "alt": "Logolu Göçebe Basic Tişört görsel 1"
+        "alt": "Logolu Göçebe Temel Tişört görsel 1"
       },
       {
         "url": "/images/product/p073-2.jpg",
-        "alt": "Logolu Göçebe Basic Tişört görsel 2"
+        "alt": "Logolu Göçebe Temel Tişört görsel 2"
       },
       {
         "url": "/images/product/p073-3.jpg",
-        "alt": "Logolu Göçebe Basic Tişört görsel 3"
+        "alt": "Logolu Göçebe Temel Tişört görsel 3"
       },
       {
         "url": "/images/product/p073-4.jpg",
-        "alt": "Logolu Göçebe Basic Tişört görsel 4"
+        "alt": "Logolu Göçebe Temel Tişört görsel 4"
       }
     ],
     "variants": [
@@ -7748,9 +7748,9 @@
   },
   {
     "id": "p074",
-    "slug": "oversize-vaha-kapusonlu-sweatshirt-p074",
-    "name": "Oversize Vaha Kapüşonlu Sweatshirt",
-    "description": "Essentials koleksiyonundan Oversize Vaha Kapüşonlu Sweatshirt. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "bol-kesim-vaha-kapusonlu-sweatshirt-p074",
+    "name": "Bol Kesim Vaha Kapüşonlu Sweatshirt",
+    "description": "Temel Parçalar koleksiyonundan Bol Kesim Vaha Kapüşonlu Sweatshirt. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 10500,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -7773,19 +7773,19 @@
     "images": [
       {
         "url": "/images/product/p074-1.jpg",
-        "alt": "Oversize Vaha Kapüşonlu Sweatshirt görsel 1"
+        "alt": "Bol Kesim Vaha Kapüşonlu Sweatshirt görsel 1"
       },
       {
         "url": "/images/product/p074-2.jpg",
-        "alt": "Oversize Vaha Kapüşonlu Sweatshirt görsel 2"
+        "alt": "Bol Kesim Vaha Kapüşonlu Sweatshirt görsel 2"
       },
       {
         "url": "/images/product/p074-3.jpg",
-        "alt": "Oversize Vaha Kapüşonlu Sweatshirt görsel 3"
+        "alt": "Bol Kesim Vaha Kapüşonlu Sweatshirt görsel 3"
       },
       {
         "url": "/images/product/p074-4.jpg",
-        "alt": "Oversize Vaha Kapüşonlu Sweatshirt görsel 4"
+        "alt": "Bol Kesim Vaha Kapüşonlu Sweatshirt görsel 4"
       }
     ],
     "variants": [
@@ -8025,9 +8025,9 @@
   },
   {
     "id": "p076",
-    "slug": "kalin-meridyen-overshirt-p076",
-    "name": "Kalın Meridyen Overshirt",
-    "description": "Resort koleksiyonundan Kalın Meridyen Overshirt. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "kalin-meridyen-gomlek-ceket-p076",
+    "name": "Kalın Meridyen Gömlek Ceket",
+    "description": "Resort koleksiyonundan Kalın Meridyen Gömlek Ceket. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 9750,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -8050,19 +8050,19 @@
     "images": [
       {
         "url": "/images/product/p076-1.jpg",
-        "alt": "Kalın Meridyen Overshirt görsel 1"
+        "alt": "Kalın Meridyen Gömlek Ceket görsel 1"
       },
       {
         "url": "/images/product/p076-2.jpg",
-        "alt": "Kalın Meridyen Overshirt görsel 2"
+        "alt": "Kalın Meridyen Gömlek Ceket görsel 2"
       },
       {
         "url": "/images/product/p076-3.jpg",
-        "alt": "Kalın Meridyen Overshirt görsel 3"
+        "alt": "Kalın Meridyen Gömlek Ceket görsel 3"
       },
       {
         "url": "/images/product/p076-4.jpg",
-        "alt": "Kalın Meridyen Overshirt görsel 4"
+        "alt": "Kalın Meridyen Gömlek Ceket görsel 4"
       }
     ],
     "variants": [
@@ -8566,9 +8566,9 @@
   },
   {
     "id": "p081",
-    "slug": "logolu-gocebe-bucket-sapka-p081",
-    "name": "Logolu Göçebe Bucket Şapka",
-    "description": "İpek Yolu koleksiyonundan Logolu Göçebe Bucket Şapka. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "logolu-gocebe-balikci-sapka-p081",
+    "name": "Logolu Göçebe Balıkçı Şapka",
+    "description": "İpek Yolu koleksiyonundan Logolu Göçebe Balıkçı Şapka. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 2750,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -8592,19 +8592,19 @@
     "images": [
       {
         "url": "/images/product/p081-1.jpg",
-        "alt": "Logolu Göçebe Bucket Şapka görsel 1"
+        "alt": "Logolu Göçebe Balıkçı Şapka görsel 1"
       },
       {
         "url": "/images/product/p081-2.jpg",
-        "alt": "Logolu Göçebe Bucket Şapka görsel 2"
+        "alt": "Logolu Göçebe Balıkçı Şapka görsel 2"
       },
       {
         "url": "/images/product/p081-3.jpg",
-        "alt": "Logolu Göçebe Bucket Şapka görsel 3"
+        "alt": "Logolu Göçebe Balıkçı Şapka görsel 3"
       },
       {
         "url": "/images/product/p081-4.jpg",
-        "alt": "Logolu Göçebe Bucket Şapka görsel 4"
+        "alt": "Logolu Göçebe Balıkçı Şapka görsel 4"
       }
     ],
     "variants": [
@@ -8744,7 +8744,7 @@
     "id": "p084",
     "slug": "kalin-fener-terlik-p084",
     "name": "Kalın Fener Terlik",
-    "description": "Essentials koleksiyonundan Kalın Fener Terlik. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "description": "Temel Parçalar koleksiyonundan Kalın Fener Terlik. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 5250,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -9235,9 +9235,9 @@
   },
   {
     "id": "p088",
-    "slug": "klasik-lale-bowling-gomlek-p088",
-    "name": "Klasik Lale Bowling Gömlek",
-    "description": "İpek Yolu koleksiyonundan Klasik Lale Bowling Gömlek. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "klasik-lale-kisa-kollu-gomlek-p088",
+    "name": "Klasik Lale Kısa Kollu Gömlek",
+    "description": "İpek Yolu koleksiyonundan Klasik Lale Kısa Kollu Gömlek. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 7750,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -9259,19 +9259,19 @@
     "images": [
       {
         "url": "/images/product/p088-1.jpg",
-        "alt": "Klasik Lale Bowling Gömlek görsel 1"
+        "alt": "Klasik Lale Kısa Kollu Gömlek görsel 1"
       },
       {
         "url": "/images/product/p088-2.jpg",
-        "alt": "Klasik Lale Bowling Gömlek görsel 2"
+        "alt": "Klasik Lale Kısa Kollu Gömlek görsel 2"
       },
       {
         "url": "/images/product/p088-3.jpg",
-        "alt": "Klasik Lale Bowling Gömlek görsel 3"
+        "alt": "Klasik Lale Kısa Kollu Gömlek görsel 3"
       },
       {
         "url": "/images/product/p088-4.jpg",
-        "alt": "Klasik Lale Bowling Gömlek görsel 4"
+        "alt": "Klasik Lale Kısa Kollu Gömlek görsel 4"
       }
     ],
     "variants": [
@@ -9355,9 +9355,9 @@
   },
   {
     "id": "p089",
-    "slug": "klasik-pusula-track-pantolon-p089",
-    "name": "Klasik Pusula Track Pantolon",
-    "description": "İpek Yolu koleksiyonundan Klasik Pusula Track Pantolon. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "klasik-pusula-spor-pantolon-p089",
+    "name": "Klasik Pusula Spor Pantolon",
+    "description": "İpek Yolu koleksiyonundan Klasik Pusula Spor Pantolon. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 13000,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -9379,19 +9379,19 @@
     "images": [
       {
         "url": "/images/product/p089-1.jpg",
-        "alt": "Klasik Pusula Track Pantolon görsel 1"
+        "alt": "Klasik Pusula Spor Pantolon görsel 1"
       },
       {
         "url": "/images/product/p089-2.jpg",
-        "alt": "Klasik Pusula Track Pantolon görsel 2"
+        "alt": "Klasik Pusula Spor Pantolon görsel 2"
       },
       {
         "url": "/images/product/p089-3.jpg",
-        "alt": "Klasik Pusula Track Pantolon görsel 3"
+        "alt": "Klasik Pusula Spor Pantolon görsel 3"
       },
       {
         "url": "/images/product/p089-4.jpg",
-        "alt": "Klasik Pusula Track Pantolon görsel 4"
+        "alt": "Klasik Pusula Spor Pantolon görsel 4"
       }
     ],
     "variants": [
@@ -9475,9 +9475,9 @@
   },
   {
     "id": "p090",
-    "slug": "oversize-carsi-sort-p090",
-    "name": "Oversize Çarşı Şort",
-    "description": "Essentials koleksiyonundan Oversize Çarşı Şort. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "bol-kesim-carsi-sort-p090",
+    "name": "Bol Kesim Çarşı Şort",
+    "description": "Temel Parçalar koleksiyonundan Bol Kesim Çarşı Şort. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 7000,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -9498,19 +9498,19 @@
     "images": [
       {
         "url": "/images/product/p090-1.jpg",
-        "alt": "Oversize Çarşı Şort görsel 1"
+        "alt": "Bol Kesim Çarşı Şort görsel 1"
       },
       {
         "url": "/images/product/p090-2.jpg",
-        "alt": "Oversize Çarşı Şort görsel 2"
+        "alt": "Bol Kesim Çarşı Şort görsel 2"
       },
       {
         "url": "/images/product/p090-3.jpg",
-        "alt": "Oversize Çarşı Şort görsel 3"
+        "alt": "Bol Kesim Çarşı Şort görsel 3"
       },
       {
         "url": "/images/product/p090-4.jpg",
-        "alt": "Oversize Çarşı Şort görsel 4"
+        "alt": "Bol Kesim Çarşı Şort görsel 4"
       }
     ],
     "variants": [
@@ -9672,9 +9672,9 @@
   },
   {
     "id": "p092",
-    "slug": "logolu-kervan-tote-canta-p092",
-    "name": "Logolu Kervan Tote Çanta",
-    "description": "Essentials koleksiyonundan Logolu Kervan Tote Çanta. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "logolu-kervan-bez-canta-p092",
+    "name": "Logolu Kervan Bez Çanta",
+    "description": "Temel Parçalar koleksiyonundan Logolu Kervan Bez Çanta. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 10750,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -9696,19 +9696,19 @@
     "images": [
       {
         "url": "/images/product/p092-1.jpg",
-        "alt": "Logolu Kervan Tote Çanta görsel 1"
+        "alt": "Logolu Kervan Bez Çanta görsel 1"
       },
       {
         "url": "/images/product/p092-2.jpg",
-        "alt": "Logolu Kervan Tote Çanta görsel 2"
+        "alt": "Logolu Kervan Bez Çanta görsel 2"
       },
       {
         "url": "/images/product/p092-3.jpg",
-        "alt": "Logolu Kervan Tote Çanta görsel 3"
+        "alt": "Logolu Kervan Bez Çanta görsel 3"
       },
       {
         "url": "/images/product/p092-4.jpg",
-        "alt": "Logolu Kervan Tote Çanta görsel 4"
+        "alt": "Logolu Kervan Bez Çanta görsel 4"
       }
     ],
     "variants": [
@@ -9728,7 +9728,7 @@
     "id": "p093",
     "slug": "logolu-carsi-sapka-p093",
     "name": "Logolu Çarşı Şapka",
-    "description": "Essentials koleksiyonundan Logolu Çarşı Şapka. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "description": "Temel Parçalar koleksiyonundan Logolu Çarşı Şapka. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 3500,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -9843,7 +9843,7 @@
     "id": "p095",
     "slug": "baskili-pusula-plaj-havlusu-p095",
     "name": "Baskılı Pusula Plaj Havlusu",
-    "description": "Essentials koleksiyonundan Baskılı Pusula Plaj Havlusu. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "description": "Temel Parçalar koleksiyonundan Baskılı Pusula Plaj Havlusu. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 3250,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -9999,9 +9999,9 @@
   },
   {
     "id": "p097",
-    "slug": "rahat-meridyen-basic-tisort-p097",
-    "name": "Rahat Meridyen Basic Tişört",
-    "description": "Essentials koleksiyonundan Rahat Meridyen Basic Tişört. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "rahat-meridyen-temel-tisort-p097",
+    "name": "Rahat Meridyen Temel Tişört",
+    "description": "Temel Parçalar koleksiyonundan Rahat Meridyen Temel Tişört. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 4000,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -10023,19 +10023,19 @@
     "images": [
       {
         "url": "/images/product/p097-1.jpg",
-        "alt": "Rahat Meridyen Basic Tişört görsel 1"
+        "alt": "Rahat Meridyen Temel Tişört görsel 1"
       },
       {
         "url": "/images/product/p097-2.jpg",
-        "alt": "Rahat Meridyen Basic Tişört görsel 2"
+        "alt": "Rahat Meridyen Temel Tişört görsel 2"
       },
       {
         "url": "/images/product/p097-3.jpg",
-        "alt": "Rahat Meridyen Basic Tişört görsel 3"
+        "alt": "Rahat Meridyen Temel Tişört görsel 3"
       },
       {
         "url": "/images/product/p097-4.jpg",
-        "alt": "Rahat Meridyen Basic Tişört görsel 4"
+        "alt": "Rahat Meridyen Temel Tişört görsel 4"
       }
     ],
     "variants": [
@@ -10285,9 +10285,9 @@
   },
   {
     "id": "p100",
-    "slug": "nakisli-pusula-overshirt-p100",
-    "name": "Nakışlı Pusula Overshirt",
-    "description": "Boğaz Geceleri koleksiyonundan Nakışlı Pusula Overshirt. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "nakisli-pusula-gomlek-ceket-p100",
+    "name": "Nakışlı Pusula Gömlek Ceket",
+    "description": "Boğaz Geceleri koleksiyonundan Nakışlı Pusula Gömlek Ceket. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 9000,
     "compareAtPrice": 13500,
     "currency": "TRY",
@@ -10310,19 +10310,19 @@
     "images": [
       {
         "url": "/images/product/p100-1.jpg",
-        "alt": "Nakışlı Pusula Overshirt görsel 1"
+        "alt": "Nakışlı Pusula Gömlek Ceket görsel 1"
       },
       {
         "url": "/images/product/p100-2.jpg",
-        "alt": "Nakışlı Pusula Overshirt görsel 2"
+        "alt": "Nakışlı Pusula Gömlek Ceket görsel 2"
       },
       {
         "url": "/images/product/p100-3.jpg",
-        "alt": "Nakışlı Pusula Overshirt görsel 3"
+        "alt": "Nakışlı Pusula Gömlek Ceket görsel 3"
       },
       {
         "url": "/images/product/p100-4.jpg",
-        "alt": "Nakışlı Pusula Overshirt görsel 4"
+        "alt": "Nakışlı Pusula Gömlek Ceket görsel 4"
       }
     ],
     "variants": [
@@ -10424,9 +10424,9 @@
   },
   {
     "id": "p101",
-    "slug": "oversize-meridyen-esofman-alti-p101",
-    "name": "Oversize Meridyen Eşofman Altı",
-    "description": "Uzak Doğu Ekspresi koleksiyonundan Oversize Meridyen Eşofman Altı. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "bol-kesim-meridyen-esofman-alti-p101",
+    "name": "Bol Kesim Meridyen Eşofman Altı",
+    "description": "Uzak Doğu Ekspresi koleksiyonundan Bol Kesim Meridyen Eşofman Altı. Yumuşak ve dayanıklı kumaştan, rahat kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 7500,
     "compareAtPrice": 9500,
     "currency": "TRY",
@@ -10447,19 +10447,19 @@
     "images": [
       {
         "url": "/images/product/p101-1.jpg",
-        "alt": "Oversize Meridyen Eşofman Altı görsel 1"
+        "alt": "Bol Kesim Meridyen Eşofman Altı görsel 1"
       },
       {
         "url": "/images/product/p101-2.jpg",
-        "alt": "Oversize Meridyen Eşofman Altı görsel 2"
+        "alt": "Bol Kesim Meridyen Eşofman Altı görsel 2"
       },
       {
         "url": "/images/product/p101-3.jpg",
-        "alt": "Oversize Meridyen Eşofman Altı görsel 3"
+        "alt": "Bol Kesim Meridyen Eşofman Altı görsel 3"
       },
       {
         "url": "/images/product/p101-4.jpg",
-        "alt": "Oversize Meridyen Eşofman Altı görsel 4"
+        "alt": "Bol Kesim Meridyen Eşofman Altı görsel 4"
       }
     ],
     "variants": [
@@ -10509,7 +10509,7 @@
     "id": "p102",
     "slug": "nakisli-carsi-sort-p102",
     "name": "Nakışlı Çarşı Şort",
-    "description": "Essentials koleksiyonundan Nakışlı Çarşı Şort. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "description": "Temel Parçalar koleksiyonundan Nakışlı Çarşı Şort. Yumuşak ve dayanıklı kumaştan, normal kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 4750,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -11264,9 +11264,9 @@
   },
   {
     "id": "p110",
-    "slug": "oversize-hilal-sweatshirt-p110",
-    "name": "Oversize Hilal Sweatshirt",
-    "description": "Court Club koleksiyonundan Oversize Hilal Sweatshirt. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "bol-kesim-hilal-sweatshirt-p110",
+    "name": "Bol Kesim Hilal Sweatshirt",
+    "description": "Court Club koleksiyonundan Bol Kesim Hilal Sweatshirt. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 11000,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -11288,19 +11288,19 @@
     "images": [
       {
         "url": "/images/product/p110-1.jpg",
-        "alt": "Oversize Hilal Sweatshirt görsel 1"
+        "alt": "Bol Kesim Hilal Sweatshirt görsel 1"
       },
       {
         "url": "/images/product/p110-2.jpg",
-        "alt": "Oversize Hilal Sweatshirt görsel 2"
+        "alt": "Bol Kesim Hilal Sweatshirt görsel 2"
       },
       {
         "url": "/images/product/p110-3.jpg",
-        "alt": "Oversize Hilal Sweatshirt görsel 3"
+        "alt": "Bol Kesim Hilal Sweatshirt görsel 3"
       },
       {
         "url": "/images/product/p110-4.jpg",
-        "alt": "Oversize Hilal Sweatshirt görsel 4"
+        "alt": "Bol Kesim Hilal Sweatshirt görsel 4"
       }
     ],
     "variants": [
@@ -11529,9 +11529,9 @@
   },
   {
     "id": "p112",
-    "slug": "boxy-hilal-bowling-gomlek-p112",
-    "name": "Boxy Hilal Bowling Gömlek",
-    "description": "Boğaz Geceleri koleksiyonundan Boxy Hilal Bowling Gömlek. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "kutu-kesim-hilal-kisa-kollu-gomlek-p112",
+    "name": "Kutu Kesim Hilal Kısa Kollu Gömlek",
+    "description": "Boğaz Geceleri koleksiyonundan Kutu Kesim Hilal Kısa Kollu Gömlek. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 10000,
     "compareAtPrice": 12750,
     "currency": "TRY",
@@ -11552,19 +11552,19 @@
     "images": [
       {
         "url": "/images/product/p112-1.jpg",
-        "alt": "Boxy Hilal Bowling Gömlek görsel 1"
+        "alt": "Kutu Kesim Hilal Kısa Kollu Gömlek görsel 1"
       },
       {
         "url": "/images/product/p112-2.jpg",
-        "alt": "Boxy Hilal Bowling Gömlek görsel 2"
+        "alt": "Kutu Kesim Hilal Kısa Kollu Gömlek görsel 2"
       },
       {
         "url": "/images/product/p112-3.jpg",
-        "alt": "Boxy Hilal Bowling Gömlek görsel 3"
+        "alt": "Kutu Kesim Hilal Kısa Kollu Gömlek görsel 3"
       },
       {
         "url": "/images/product/p112-4.jpg",
-        "alt": "Boxy Hilal Bowling Gömlek görsel 4"
+        "alt": "Kutu Kesim Hilal Kısa Kollu Gömlek görsel 4"
       }
     ],
     "variants": [
@@ -11695,9 +11695,9 @@
   },
   {
     "id": "p114",
-    "slug": "boxy-pusula-sort-p114",
-    "name": "Boxy Pusula Şort",
-    "description": "Uçan Halı koleksiyonundan Boxy Pusula Şort. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "kutu-kesim-pusula-sort-p114",
+    "name": "Kutu Kesim Pusula Şort",
+    "description": "Uçan Halı koleksiyonundan Kutu Kesim Pusula Şort. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 4500,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -11718,19 +11718,19 @@
     "images": [
       {
         "url": "/images/product/p114-1.jpg",
-        "alt": "Boxy Pusula Şort görsel 1"
+        "alt": "Kutu Kesim Pusula Şort görsel 1"
       },
       {
         "url": "/images/product/p114-2.jpg",
-        "alt": "Boxy Pusula Şort görsel 2"
+        "alt": "Kutu Kesim Pusula Şort görsel 2"
       },
       {
         "url": "/images/product/p114-3.jpg",
-        "alt": "Boxy Pusula Şort görsel 3"
+        "alt": "Kutu Kesim Pusula Şort görsel 3"
       },
       {
         "url": "/images/product/p114-4.jpg",
-        "alt": "Boxy Pusula Şort görsel 4"
+        "alt": "Kutu Kesim Pusula Şort görsel 4"
       }
     ],
     "variants": [
@@ -11778,9 +11778,9 @@
   },
   {
     "id": "p115",
-    "slug": "boxy-fener-triko-kazak-p115",
-    "name": "Boxy Fener Triko Kazak",
-    "description": "Resort koleksiyonundan Boxy Fener Triko Kazak. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "kutu-kesim-fener-triko-kazak-p115",
+    "name": "Kutu Kesim Fener Triko Kazak",
+    "description": "Resort koleksiyonundan Kutu Kesim Fener Triko Kazak. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 16500,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -11801,19 +11801,19 @@
     "images": [
       {
         "url": "/images/product/p115-1.jpg",
-        "alt": "Boxy Fener Triko Kazak görsel 1"
+        "alt": "Kutu Kesim Fener Triko Kazak görsel 1"
       },
       {
         "url": "/images/product/p115-2.jpg",
-        "alt": "Boxy Fener Triko Kazak görsel 2"
+        "alt": "Kutu Kesim Fener Triko Kazak görsel 2"
       },
       {
         "url": "/images/product/p115-3.jpg",
-        "alt": "Boxy Fener Triko Kazak görsel 3"
+        "alt": "Kutu Kesim Fener Triko Kazak görsel 3"
       },
       {
         "url": "/images/product/p115-4.jpg",
-        "alt": "Boxy Fener Triko Kazak görsel 4"
+        "alt": "Kutu Kesim Fener Triko Kazak görsel 4"
       }
     ],
     "variants": [
@@ -11922,9 +11922,9 @@
   },
   {
     "id": "p117",
-    "slug": "oversize-vaha-sapka-p117",
-    "name": "Oversize Vaha Şapka",
-    "description": "Uçan Halı koleksiyonundan Oversize Vaha Şapka. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
+    "slug": "bol-kesim-vaha-sapka-p117",
+    "name": "Bol Kesim Vaha Şapka",
+    "description": "Uçan Halı koleksiyonundan Bol Kesim Vaha Şapka. Yumuşak ve dayanıklı kumaştan, oversize kalıp. Eğitim amaçlı klon için örnek ürün.",
     "price": 3000,
     "compareAtPrice": null,
     "currency": "TRY",
@@ -11948,19 +11948,19 @@
     "images": [
       {
         "url": "/images/product/p117-1.jpg",
-        "alt": "Oversize Vaha Şapka görsel 1"
+        "alt": "Bol Kesim Vaha Şapka görsel 1"
       },
       {
         "url": "/images/product/p117-2.jpg",
-        "alt": "Oversize Vaha Şapka görsel 2"
+        "alt": "Bol Kesim Vaha Şapka görsel 2"
       },
       {
         "url": "/images/product/p117-3.jpg",
-        "alt": "Oversize Vaha Şapka görsel 3"
+        "alt": "Bol Kesim Vaha Şapka görsel 3"
       },
       {
         "url": "/images/product/p117-4.jpg",
-        "alt": "Oversize Vaha Şapka görsel 4"
+        "alt": "Bol Kesim Vaha Şapka görsel 4"
       }
     ],
     "variants": [

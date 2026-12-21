@@ -38,7 +38,7 @@ const secondImage = computed(() => props.product.images[1] ?? props.product.imag
     </div>
     <div class="product-card__body">
       <NuxtLink :to="`/products/${product.slug}`" class="product-card__name">{{ product.name }}</NuxtLink>
-      <p v-if="align === 'center'" class="product-card__brand">{{ product.brandName }}</p>
+      <p v-if="align === 'center'" class="product-card__brand" lang="en">{{ product.brandName }}</p>
       <ProductPrice :price="product.price" :compare-at-price="product.compareAtPrice" :currency="product.currency" />
     </div>
   </article>

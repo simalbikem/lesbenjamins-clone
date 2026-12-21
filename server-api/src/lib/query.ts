@@ -62,7 +62,7 @@ export function matchesListing(product: Product, slug: string): boolean {
 
 /** Values may be comma separated, e.g. size=S,M */
 function listOf(value: string | undefined): string[] {
-  return value ? value.split(',').map((v) => v.trim().toLowerCase()).filter(Boolean) : []
+  return value ? value.split(',').map((v) => v.trim().toLocaleLowerCase('tr-TR')).filter(Boolean) : []
 }
 
 export function filterProducts(products: Product[], query: ProductQuery): Product[] {
@@ -75,13 +75,13 @@ export function filterProducts(products: Product[], query: ProductQuery): Produc
     if (query.collection && !matchesListing(p, query.collection)) return false
     if (query.brand && !matchesListing(p, query.brand)) return false
     if (genders.length && !genders.includes(p.gender)) return false
-    if (sizes.length && !p.variants.some((v) => sizes.includes(v.size.toLowerCase()))) return false
-    if (colors.length && !p.variants.some((v) => colors.includes(v.color.toLowerCase()))) return false
+    if (sizes.length && !p.variants.some((v) => sizes.includes(v.size.toLocaleLowerCase('tr-TR')))) return false
+    if (colors.length && !p.variants.some((v) => colors.includes(v.color.toLocaleLowerCase('tr-TR')))) return false
     if (query.minPrice !== undefined && p.price < query.minPrice) return false
     if (query.maxPrice !== undefined && p.price > query.maxPrice) return false
     if (query.onSale && p.compareAtPrice === null) return false
     if (words.length) {
-      const haystack = `${p.name} ${p.description} ${p.tags.join(' ')}`.toLowerCase()
+      const haystack = `${p.name} ${p.description} ${p.tags.join(' ')}`.toLocaleLowerCase('tr-TR')
       if (!words.every((w) => haystack.includes(w))) return false
     }
     return true

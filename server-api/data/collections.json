@@ -79,12 +79,12 @@
   {
     "id": "col-8",
     "slug": "essentials-line",
-    "name": "Essentials",
+    "name": "Temel Parçalar",
     "type": "essentials",
     "description": "Her zaman bulunan gardırop temelleri.",
     "banner": {
       "url": "/images/banner/essentials-collection.jpg",
-      "alt": "Essentials koleksiyonu"
+      "alt": "Temel Parçalar koleksiyonu"
     }
   }
 ]

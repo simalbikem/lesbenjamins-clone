@@ -52,7 +52,7 @@ function toggleFavorite(): void {
     <div class="info__head">
       <p class="info__kind">{{ genderLabel }} / {{ color }}</p>
       <AppHeading :level="1" size="lg" class="info__name">{{ product.name }}</AppHeading>
-      <p class="info__brand">{{ product.brandName }}</p>
+      <p class="info__brand" lang="en">{{ product.brandName }}</p>
       <ProductPrice show-discount class="info__price" :price="product.price" :compare-at-price="product.compareAtPrice" :currency="product.currency" />
       <a href="#reviews" class="info__rating"><AppRating :value="product.rating" :count="product.reviewCount" /></a>
     </div>

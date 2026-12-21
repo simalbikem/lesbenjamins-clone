@@ -19,17 +19,17 @@ searchRouter.get('/', (req, res) => {
 
 /** GET /api/search/suggestions?q=...  live suggestions for the search overlay */
 searchRouter.get('/suggestions', (req, res) => {
-  const q = typeof req.query.q === 'string' ? req.query.q.trim().toLowerCase() : ''
+  const q = typeof req.query.q === 'string' ? req.query.q.trim().toLocaleLowerCase('tr-TR') : ''
   if (q.length < 2) {
     send(req, res, [] as SearchSuggestion[])
     return
   }
   const categories: SearchSuggestion[] = db.categories
-    .filter((c) => c.name.toLowerCase().includes(q))
+    .filter((c) => c.name.toLocaleLowerCase('tr-TR').includes(q))
     .slice(0, 3)
     .map((c) => ({ type: 'category', label: c.name, link: `/collections/${c.slug}` }))
   const products: SearchSuggestion[] = db.products
-    .filter((p) => p.name.toLowerCase().includes(q))
+    .filter((p) => p.name.toLocaleLowerCase('tr-TR').includes(q))
     .slice(0, 5)
     .map((p) => ({ type: 'product', label: p.name, link: `/products/${p.slug}` }))
   const queryItem: SearchSuggestion = { type: 'query', label: `Search for "${q}"`, link: `/search?q=${encodeURIComponent(q)}` }

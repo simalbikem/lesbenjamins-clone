@@ -101,7 +101,7 @@ const collectionDefs: Array<[string, string, Collection['type'], string]> = [
   ['resort', 'Resort', 'drop', 'Sıcak günler için hafif kumaşlar.'],
   ['court-club', 'Court Club', 'drop', 'Retro havalı, spordan ilham alan parçalar.'],
   ['flying-rug', 'Uçan Halı', 'drop', 'Eğlenceli grafikler ve canlı renkler.'],
-  ['essentials', 'Essentials', 'essentials', 'Her zaman bulunan gardırop temelleri.'],
+  ['essentials', 'Temel Parçalar', 'essentials', 'Her zaman bulunan gardırop temelleri.'],
 ]
 const collections: Collection[] = collectionDefs.map(([slug, name, type, description], i) => {
   return {
@@ -119,18 +119,19 @@ const apparelSizes = ['XS', 'S', 'M', 'L', 'XL', 'XXL'] as const
 const kidsSizes = ['4 Yaş', '6 Yaş', '8 Yaş', '10 Yaş', '12 Yaş'] as const
 const slideSizes = ['38', '39', '40', '41', '42', '43', '44'] as const
 // The list lengths must stay the same: the seeded picks then give the same products.
-const adjectives = ['Oversize', 'Klasik', 'Boxy', 'Rahat', 'Grafik', 'Nakışlı', 'Yıkamalı', 'Logolu', 'Baskılı', 'Kalın']
+// Names avoid English words with an "i": the Turkish uppercase rule would show it as "İ".
+const adjectives = ['Bol Kesim', 'Klasik', 'Kutu Kesim', 'Rahat', 'Grafik', 'Nakışlı', 'Yıkamalı', 'Logolu', 'Baskılı', 'Kalın']
 const motifs = ['Göçebe', 'Kervan', 'Mozaik', 'Hilal', 'Çarşı', 'Lale', 'Pusula', 'Vaha', 'Ufuk', 'Fener', 'Meridyen', 'Kumul']
 const nouns: Record<string, string[]> = {
-  't-shirts': ['Tişört', 'Basic Tişört'],
+  't-shirts': ['Tişört', 'Temel Tişört'],
   'hoodies-sweatshirts': ['Kapüşonlu Sweatshirt', 'Sweatshirt', 'Fermuarlı Kapüşonlu'],
   jackets: ['Bomber Ceket', 'Kolej Ceket', 'Eşofman Ceketi', 'Şişme Mont'],
-  shirts: ['Gömlek', 'Overshirt', 'Bowling Gömlek'],
-  pants: ['Eşofman Altı', 'Kargo Pantolon', 'Track Pantolon'],
+  shirts: ['Gömlek', 'Gömlek Ceket', 'Kısa Kollu Gömlek'],
+  pants: ['Eşofman Altı', 'Kargo Pantolon', 'Spor Pantolon'],
   shorts: ['Şort', 'Deniz Şortu'],
   knitwear: ['Triko Kazak', 'Hırka'],
-  bags: ['Tote Çanta', 'Çapraz Çanta', 'Sırt Çantası'],
-  caps: ['Şapka', 'Bucket Şapka', 'Bere'],
+  bags: ['Bez Çanta', 'Çapraz Çanta', 'Sırt Çantası'],
+  caps: ['Şapka', 'Balıkçı Şapka', 'Bere'],
   eyewear: ['Güneş Gözlüğü'],
   towels: ['Plaj Havlusu'],
   slides: ['Terlik'],

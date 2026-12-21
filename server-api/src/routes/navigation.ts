@@ -37,7 +37,7 @@ navigationRouter.get('/', (req, res) => {
         { label: 'Sezonlar', link: '/collections/all', children: seasons.map(toItem) },
         { label: 'İş birlikleri', link: '/collections/all', children: collabs.map((b) => ({ label: b.name, link: `/collabs/${b.slug}` })) },
         { label: 'Drops', link: '/collections/all', children: drops.map(toItem) },
-        { label: 'Essentials', link: '/collections/essentials-line' },
+        { label: 'Temel Parçalar', link: '/collections/essentials-line' },
       ],
     },
     { label: 'Aksesuarlar', link: '/collections/accessories', children: accessories.map(toItem) },
