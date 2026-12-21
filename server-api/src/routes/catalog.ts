@@ -40,12 +40,12 @@ catalogRouter.get('/collections', (req, res) => {
 catalogRouter.get('/collections/:slug', (req, res) => {
   const slug = req.params.slug
   const special: Record<string, { name: string; description: string }> = {
-    all: { name: 'All products', description: 'The full catalog.' },
-    'new-arrivals': { name: 'New arrivals', description: 'The latest pieces.' },
-    sale: { name: 'Sale', description: 'Selected styles at reduced prices.' },
-    men: { name: 'Men', description: 'Classics for men.' },
-    women: { name: 'Women', description: 'Classics for women.' },
-    kids: { name: 'Kids', description: 'Classics for kids.' },
+    all: { name: 'Tüm ürünler', description: 'Kataloğun tamamı.' },
+    'new-arrivals': { name: 'Yeni gelenler', description: 'En yeni parçalar.' },
+    sale: { name: 'İndirim', description: 'Seçili ürünlerde indirimli fiyatlar.' },
+    men: { name: 'Erkek', description: 'Erkekler için klasikler.' },
+    women: { name: 'Kadın', description: 'Kadınlar için klasikler.' },
+    kids: { name: 'Çocuk', description: 'Çocuklar için klasikler.' },
   }
   const specialEntry = special[slug]
   if (specialEntry) {

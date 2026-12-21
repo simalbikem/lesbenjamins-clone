@@ -35,7 +35,7 @@ export default defineNuxtConfig({
 
   app: {
     head: {
-      htmlAttrs: { lang: 'en' },
+      htmlAttrs: { lang: 'tr' },
       titleTemplate: '%s | LB Clone',
       meta: [{ name: 'viewport', content: 'width=device-width, initial-scale=1' }],
     },

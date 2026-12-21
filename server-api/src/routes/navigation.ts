@@ -14,33 +14,33 @@ navigationRouter.get('/', (req, res) => {
   const clothing = db.categories.filter((c) => c.parentId === null && c.slug !== 'accessories')
   const toItem = (c: { name: string; slug: string }): MenuItem => ({ label: c.name, link: `/collections/${c.slug}` })
   const menu: MenuItem[] = [
-    { label: 'Sale', link: '/sale' },
-    { label: 'Women', link: '/collections/women' },
-    { label: 'Men', link: '/collections/men' },
-    { label: 'New', link: '/collections/new-arrivals' },
+    { label: 'İndirim', link: '/sale' },
+    { label: 'Kadın', link: '/collections/women' },
+    { label: 'Erkek', link: '/collections/men' },
+    { label: 'Yeni', link: '/collections/new-arrivals' },
     {
-      label: 'Classics',
+      label: 'Klasikler',
       link: '/collections/essentials-line',
       children: [
-        { label: 'Shop by line', link: '/collections/essentials-line', children: [
-          { label: 'Men', link: '/collections/men' },
-          { label: 'Women', link: '/collections/women' },
-          { label: 'Kids', link: '/collections/kids' },
+        { label: 'Seriye göre', link: '/collections/essentials-line', children: [
+          { label: 'Erkek', link: '/collections/men' },
+          { label: 'Kadın', link: '/collections/women' },
+          { label: 'Çocuk', link: '/collections/kids' },
         ] },
-        { label: 'Clothing', link: '/collections/all', children: clothing.map(toItem) },
+        { label: 'Giyim', link: '/collections/all', children: clothing.map(toItem) },
       ],
     },
     {
-      label: 'Collections',
+      label: 'Koleksiyonlar',
       link: '/collections/all',
       children: [
-        { label: 'Seasons', link: '/collections/all', children: seasons.map(toItem) },
-        { label: 'Collabs', link: '/collections/all', children: collabs.map((b) => ({ label: b.name, link: `/collabs/${b.slug}` })) },
+        { label: 'Sezonlar', link: '/collections/all', children: seasons.map(toItem) },
+        { label: 'İş birlikleri', link: '/collections/all', children: collabs.map((b) => ({ label: b.name, link: `/collabs/${b.slug}` })) },
         { label: 'Drops', link: '/collections/all', children: drops.map(toItem) },
         { label: 'Essentials', link: '/collections/essentials-line' },
       ],
     },
-    { label: 'Accessories', link: '/collections/accessories', children: accessories.map(toItem) },
+    { label: 'Aksesuarlar', link: '/collections/accessories', children: accessories.map(toItem) },
     { label: 'Halo', link: '/collabs/halo', secondary: true },
     { label: 'Core', link: '/collabs/core', secondary: true },
   ]
