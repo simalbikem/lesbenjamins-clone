@@ -6,7 +6,7 @@ defineProps<{ steps: CheckoutStep[]; current: string }>()
 </script>
 
 <template>
-  <ol class="steps" aria-label="Checkout steps">
+  <ol class="steps" aria-label="Ödeme adımları">
     <li
       v-for="(step, i) in steps"
       :key="step.key"

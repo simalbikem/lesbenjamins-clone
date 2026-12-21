@@ -5,11 +5,11 @@ import type { ProductSort } from '~/types'
 const model = defineModel<ProductSort>({ default: 'featured' })
 
 const options: Array<{ value: ProductSort; label: string }> = [
-  { value: 'featured', label: 'Featured' },
-  { value: 'newest', label: 'Newest' },
-  { value: 'price-asc', label: 'Price, low to high' },
-  { value: 'price-desc', label: 'Price, high to low' },
-  { value: 'rating', label: 'Best rated' },
+  { value: 'featured', label: 'Öne çıkanlar' },
+  { value: 'newest', label: 'En yeniler' },
+  { value: 'price-asc', label: 'Fiyat, artan' },
+  { value: 'price-desc', label: 'Fiyat, azalan' },
+  { value: 'rating', label: 'En yüksek puan' },
 ]
 
 const value = computed<string>({
@@ -23,7 +23,7 @@ const value = computed<string>({
 
 <template>
   <div class="sort-select">
-    <label for="sort-select" class="sort-select__label visually-hidden">Sort by</label>
+    <label for="sort-select" class="sort-select__label visually-hidden">Sırala</label>
     <AppSelect id="sort-select" v-model="value" :options="options" />
   </div>
 </template>

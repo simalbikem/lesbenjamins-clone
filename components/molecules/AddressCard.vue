@@ -14,7 +14,7 @@ defineEmits<{ select: []; edit: []; remove: [] }>()
   <div class="address-card" :class="{ 'address-card--selected': selected, 'address-card--selectable': selectable }" @click="selectable && $emit('select')">
     <div class="address-card__head">
       <strong>{{ address.title }}</strong>
-      <AppBadge v-if="address.isDefault" variant="new">Default</AppBadge>
+      <AppBadge v-if="address.isDefault" variant="new">Varsayılan</AppBadge>
       <AppIcon v-if="selected" name="check" class="address-card__check" />
     </div>
     <p class="address-card__text">
@@ -24,8 +24,8 @@ defineEmits<{ select: []; edit: []; remove: [] }>()
       {{ address.phone }}
     </p>
     <div v-if="actions" class="address-card__actions">
-      <AppButton variant="link" size="sm" @click.stop="$emit('edit')">Edit</AppButton>
-      <AppButton variant="link" size="sm" @click.stop="$emit('remove')">Delete</AppButton>
+      <AppButton variant="link" size="sm" @click.stop="$emit('edit')">Düzenle</AppButton>
+      <AppButton variant="link" size="sm" @click.stop="$emit('remove')">Sil</AppButton>
     </div>
   </div>
 </template>

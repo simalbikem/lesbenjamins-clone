@@ -32,7 +32,7 @@ onBeforeUnmount(() => {
         <div class="modal__panel" role="dialog" aria-modal="true" :aria-labelledby="titleId" :style="{ maxWidth: width }">
           <header class="modal__header">
             <h2 :id="titleId" class="modal__title">{{ title }}</h2>
-            <AppIconButton label="Close" @click="emit('close')"><AppIcon name="close" /></AppIconButton>
+            <AppIconButton label="Kapat" @click="emit('close')"><AppIcon name="close" /></AppIconButton>
           </header>
           <div class="modal__body"><slot /></div>
         </div>

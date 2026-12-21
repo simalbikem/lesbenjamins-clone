@@ -4,7 +4,7 @@ withDefaults(defineProps<{ inverted?: boolean }>(), { inverted: false })
 </script>
 
 <template>
-  <NuxtLink to="/" class="app-logo" :class="{ 'app-logo--inverted': inverted }" aria-label="LB Clone home">
+  <NuxtLink to="/" class="app-logo" :class="{ 'app-logo--inverted': inverted }" aria-label="LB Clone ana sayfa">
     LB&nbsp;CLONE
   </NuxtLink>
 </template>

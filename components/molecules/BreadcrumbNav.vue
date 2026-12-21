@@ -6,7 +6,7 @@ defineProps<{ items: BreadcrumbItem[] }>()
 </script>
 
 <template>
-  <nav class="breadcrumb" aria-label="Breadcrumb">
+  <nav class="breadcrumb" aria-label="Sayfa yolu">
     <ol class="breadcrumb__list">
       <li v-for="(item, i) in items" :key="`${item.label}-${i}`" class="breadcrumb__item">
         <NuxtLink v-if="item.to && i < items.length - 1" :to="item.to">{{ item.label }}</NuxtLink>

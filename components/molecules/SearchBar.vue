@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /** Molecule: search input with submit and clear buttons. */
-withDefaults(defineProps<{ placeholder?: string }>(), { placeholder: 'Search products' })
+withDefaults(defineProps<{ placeholder?: string }>(), { placeholder: 'Ürün ara' })
 const query = defineModel<string>({ default: '' })
 const emit = defineEmits<{ submit: [query: string]; clear: [] }>()
 
@@ -24,7 +24,7 @@ function onClear(): void {
       autocomplete="off"
       class="search-bar__input"
     />
-    <AppButton v-if="query" variant="link" size="sm" @click="onClear">Clear</AppButton>
+    <AppButton v-if="query" variant="link" size="sm" @click="onClear">Temizle</AppButton>
   </form>
 </template>
 

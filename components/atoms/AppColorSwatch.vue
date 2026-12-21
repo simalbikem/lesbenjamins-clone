@@ -7,10 +7,10 @@ const props = withDefaults(defineProps<{ color: string; selected?: boolean; disa
 defineEmits<{ select: [] }>()
 
 const COLOR_MAP: Record<string, string> = {
-  black: '#111111', white: '#ffffff', ecru: '#efe9dc', navy: '#1f2a44', olive: '#6b6b3a',
-  burgundy: '#6d1f2c', sand: '#d8c6a4', grey: '#9a9a9a',
+  siyah: '#111111', beyaz: '#ffffff', ekru: '#efe9dc', lacivert: '#1f2a44', haki: '#6b6b3a',
+  bordo: '#6d1f2c', kum: '#d8c6a4', gri: '#9a9a9a',
 }
-const hex = computed(() => COLOR_MAP[props.color.toLowerCase()] ?? '#cccccc')
+const hex = computed(() => COLOR_MAP[props.color.toLocaleLowerCase('tr-TR')] ?? '#cccccc')
 </script>
 
 <template>

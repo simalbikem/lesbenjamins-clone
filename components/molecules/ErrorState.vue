@@ -1,13 +1,13 @@
 <script setup lang="ts">
 /** Molecule: error message with a retry button for failed data loads. */
-withDefaults(defineProps<{ message?: string }>(), { message: 'Something went wrong while loading this content.' })
+withDefaults(defineProps<{ message?: string }>(), { message: 'İçerik yüklenirken bir sorun oluştu.' })
 defineEmits<{ retry: [] }>()
 </script>
 
 <template>
   <div class="error-state" role="alert">
     <p class="error-state__text">{{ message }}</p>
-    <AppButton variant="secondary" @click="$emit('retry')">Try again</AppButton>
+    <AppButton variant="secondary" @click="$emit('retry')">Tekrar dene</AppButton>
   </div>
 </template>
 

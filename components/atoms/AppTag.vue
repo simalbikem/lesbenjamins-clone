@@ -7,7 +7,7 @@ defineEmits<{ remove: [] }>()
 <template>
   <span class="app-tag">
     <slot />
-    <button v-if="removable" type="button" class="app-tag__remove" aria-label="Remove" @click="$emit('remove')">×</button>
+    <button v-if="removable" type="button" class="app-tag__remove" aria-label="Kaldır" @click="$emit('remove')">×</button>
   </span>
 </template>
 

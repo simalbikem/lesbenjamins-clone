@@ -10,7 +10,7 @@ defineEmits<{ dismiss: [id: number] }>()
   <div class="toast" :class="`toast--${toast.type}`" role="status">
     <AppIcon :name="toast.type === 'error' ? 'close' : 'check'" :size="16" />
     <span class="toast__text">{{ toast.message }}</span>
-    <AppIconButton label="Dismiss" @click="$emit('dismiss', toast.id)">
+    <AppIconButton label="Kapat" @click="$emit('dismiss', toast.id)">
       <AppIcon name="close" :size="14" />
     </AppIconButton>
   </div>

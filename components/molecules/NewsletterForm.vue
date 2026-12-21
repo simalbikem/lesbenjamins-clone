@@ -9,7 +9,7 @@ const error = ref<string | null>(null)
 function onSubmit(): void {
   const value = email.value.trim()
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
-    error.value = 'Please enter a valid e-mail address.'
+    error.value = 'Lütfen geçerli bir e-posta adresi girin.'
     return
   }
   error.value = null
@@ -20,10 +20,10 @@ function onSubmit(): void {
 
 <template>
   <form class="newsletter" :class="{ 'newsletter--inverted': inverted }" novalidate @submit.prevent="onSubmit">
-    <label for="newsletter-email" class="newsletter__label">Subscribe to our newsletter</label>
+    <label for="newsletter-email" class="newsletter__label">Bültenimize abone olun</label>
     <div class="newsletter__row">
-      <AppInput id="newsletter-email" v-model="email" type="email" placeholder="E-mail" autocomplete="email" :invalid="!!error" />
-      <AppButton type="submit" :variant="inverted ? 'secondary' : 'primary'" :loading="loading">Subscribe</AppButton>
+      <AppInput id="newsletter-email" v-model="email" type="email" placeholder="E-posta" autocomplete="email" :invalid="!!error" />
+      <AppButton type="submit" :variant="inverted ? 'secondary' : 'primary'" :loading="loading">Abone ol</AppButton>
     </div>
     <p v-if="error" class="newsletter__error" role="alert">{{ error }}</p>
   </form>

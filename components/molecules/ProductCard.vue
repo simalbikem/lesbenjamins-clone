@@ -21,19 +21,19 @@ const secondImage = computed(() => props.product.images[1] ?? props.product.imag
         <AppImage v-if="secondImage" :src="secondImage.url" :alt="secondImage.alt" class="product-card__hover" />
       </NuxtLink>
       <div class="product-card__badges">
-        <AppBadge v-if="soldOut" variant="muted">Sold out</AppBadge>
-        <AppBadge v-else-if="product.compareAtPrice" variant="sale">Sale</AppBadge>
-        <AppBadge v-else-if="product.isNew" variant="new">New</AppBadge>
+        <AppBadge v-if="soldOut" variant="muted">Tükendi</AppBadge>
+        <AppBadge v-else-if="product.compareAtPrice" variant="sale">İndirim</AppBadge>
+        <AppBadge v-else-if="product.isNew" variant="new">Yeni</AppBadge>
       </div>
       <AppIconButton
         class="product-card__fav"
-        :label="favorite ? 'Remove from wishlist' : 'Add to wishlist'"
+        :label="favorite ? 'Favorilerden çıkar' : 'Favorilere ekle'"
         @click="$emit('toggle-favorite', product)"
       >
         <AppIcon :name="favorite ? 'heart-filled' : 'heart'" :size="18" />
       </AppIconButton>
       <AppButton class="product-card__quick" variant="secondary" size="sm" block @click="$emit('quick-view', product)">
-        Quick view
+        Hızlı bakış
       </AppButton>
     </div>
     <div class="product-card__body">

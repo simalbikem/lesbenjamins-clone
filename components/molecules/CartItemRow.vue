@@ -25,9 +25,9 @@ const quantity = computed({
       <AppPrice :amount="item.unitPrice * item.quantity" />
       <div v-if="editable" class="cart-item__actions">
         <QuantitySelector v-model="quantity" size="sm" />
-        <AppButton variant="link" size="sm" @click="emit('remove')">Remove</AppButton>
+        <AppButton variant="link" size="sm" @click="emit('remove')">Kaldır</AppButton>
       </div>
-      <p v-else class="cart-item__meta">Qty: {{ item.quantity }}</p>
+      <p v-else class="cart-item__meta">Adet: {{ item.quantity }}</p>
     </div>
   </article>
 </template>

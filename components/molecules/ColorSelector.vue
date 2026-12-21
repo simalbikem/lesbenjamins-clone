@@ -6,7 +6,7 @@ const selected = defineModel<string>({ default: '' })
 
 <template>
   <div class="color-selector">
-    <p class="color-selector__label"><strong>Color:</strong> {{ selected }}</p>
+    <p class="color-selector__label"><strong>Renk:</strong> {{ selected }}</p>
     <div class="color-selector__row">
       <AppColorSwatch
         v-for="color in colors"

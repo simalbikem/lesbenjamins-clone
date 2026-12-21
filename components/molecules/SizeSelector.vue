@@ -8,7 +8,7 @@ const selected = defineModel<string>({ default: '' })
 
 <template>
   <fieldset class="size-selector">
-    <legend class="size-selector__legend">Size</legend>
+    <legend class="size-selector__legend">Beden</legend>
     <div class="size-selector__grid">
       <button
         v-for="option in options"

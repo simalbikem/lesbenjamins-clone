@@ -35,7 +35,7 @@ onBeforeUnmount(() => {
         <aside class="drawer__panel" role="dialog" aria-modal="true" :aria-labelledby="titleId" :style="{ maxWidth: width }">
           <header class="drawer__header">
             <h2 :id="titleId" class="drawer__title">{{ title }}</h2>
-            <AppIconButton label="Close" @click="emit('close')"><AppIcon name="close" /></AppIconButton>
+            <AppIconButton label="Kapat" @click="emit('close')"><AppIcon name="close" /></AppIconButton>
           </header>
           <div class="drawer__body"><slot /></div>
           <footer v-if="$slots.footer" class="drawer__footer"><slot name="footer" /></footer>

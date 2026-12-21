@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /** Atom: loading spinner. */
-withDefaults(defineProps<{ size?: number; label?: string }>(), { size: 24, label: 'Loading' })
+withDefaults(defineProps<{ size?: number; label?: string }>(), { size: 24, label: 'Yükleniyor' })
 </script>
 
 <template>

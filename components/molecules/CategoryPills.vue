@@ -4,7 +4,7 @@ defineProps<{ items: Array<{ label: string; to: string }> }>()
 </script>
 
 <template>
-  <nav class="pills" aria-label="Categories">
+  <nav class="pills" aria-label="Kategoriler">
     <NuxtLink v-for="item in items" :key="item.to" :to="item.to" class="pills__item" active-class="pills__item--active">{{ item.label }}</NuxtLink>
   </nav>
 </template>

@@ -14,11 +14,11 @@ function change(step: number): void {
 
 <template>
   <div class="qty" :class="`qty--${size}`">
-    <AppIconButton label="Decrease quantity" :disabled="quantity <= min" @click="change(-1)">
+    <AppIconButton label="Adedi azalt" :disabled="quantity <= min" @click="change(-1)">
       <AppIcon name="minus" :size="14" />
     </AppIconButton>
     <span class="qty__value" aria-live="polite">{{ quantity }}</span>
-    <AppIconButton label="Increase quantity" :disabled="quantity >= max" @click="change(1)">
+    <AppIconButton label="Adedi artır" :disabled="quantity >= max" @click="change(1)">
       <AppIcon name="plus" :size="14" />
     </AppIconButton>
   </div>

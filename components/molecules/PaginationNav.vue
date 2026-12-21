@@ -19,8 +19,8 @@ function go(page: number): void {
 </script>
 
 <template>
-  <nav v-if="totalPages > 1" class="pagination" aria-label="Pagination">
-    <AppIconButton label="Previous page" :disabled="page <= 1" @click="go(page - 1)">
+  <nav v-if="totalPages > 1" class="pagination" aria-label="Sayfalar">
+    <AppIconButton label="Önceki sayfa" :disabled="page <= 1" @click="go(page - 1)">
       <AppIcon name="chevron-left" :size="16" />
     </AppIconButton>
     <template v-for="(item, i) in pages" :key="i">
@@ -34,7 +34,7 @@ function go(page: number): void {
         @click="go(item)"
       >{{ item }}</button>
     </template>
-    <AppIconButton label="Next page" :disabled="page >= totalPages" @click="go(page + 1)">
+    <AppIconButton label="Sonraki sayfa" :disabled="page >= totalPages" @click="go(page + 1)">
       <AppIcon name="chevron-right" :size="16" />
     </AppIconButton>
   </nav>

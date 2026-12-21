@@ -12,7 +12,7 @@ const stars = computed(() => {
 </script>
 
 <template>
-  <span class="app-rating" :aria-label="`Rated ${value} out of 5`">
+  <span class="app-rating" :aria-label="`5 üzerinden ${value} puan`">
     <span
       v-for="(state, i) in stars"
       :key="i"
