@@ -10,6 +10,7 @@ const query = ref('')
 const debounced = useDebounce(query, 250)
 const suggestions = ref<SearchSuggestion[]>([])
 const loading = ref(false)
+const TYPE_LABELS: Record<SearchSuggestion['type'], string> = { product: 'Ürün', category: 'Kategori', query: 'Arama' }
 
 watch(debounced, async (value) => {
   if (value.trim().length < 2) {
@@ -50,20 +51,20 @@ async function submit(q: string): Promise<void> {
   <Teleport to="body">
     <Transition name="search">
       <div v-if="ui.activeDrawer === 'search'" class="search-overlay" @click.self="close">
-        <div class="search-overlay__panel" role="dialog" aria-modal="true" aria-label="Search">
+        <div class="search-overlay__panel" role="dialog" aria-modal="true" aria-label="Arama">
           <div class="search-overlay__row">
             <SearchBar v-model="query" class="search-overlay__bar" @submit="submit" />
-            <AppIconButton label="Close search" @click="close"><AppIcon name="close" /></AppIconButton>
+            <AppIconButton label="Aramayı kapat" @click="close"><AppIcon name="close" /></AppIconButton>
           </div>
           <AppSpinner v-if="loading" :size="18" />
           <ul v-else-if="suggestions.length" class="search-overlay__list">
             <li v-for="s in suggestions" :key="s.link">
               <NuxtLink :to="s.link" class="search-overlay__item" :class="`search-overlay__item--${s.type}`" @click="close">
-                <span class="search-overlay__type">{{ s.type }}</span> {{ s.label }}
+                <span class="search-overlay__type">{{ TYPE_LABELS[s.type] }}</span> {{ s.label }}
               </NuxtLink>
             </li>
           </ul>
-          <p v-else-if="debounced.trim().length >= 2" class="search-overlay__empty">No suggestions found.</p>
+          <p v-else-if="debounced.trim().length >= 2" class="search-overlay__empty">Öneri bulunamadı.</p>
         </div>
       </div>
     </Transition>

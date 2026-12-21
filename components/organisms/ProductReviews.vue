@@ -27,16 +27,16 @@ function writeReview(): void {
 <template>
   <div class="reviews">
     <div class="reviews__summary">
-      <AppHeading :level="2" size="md">Reviews</AppHeading>
+      <AppHeading :level="2" size="md">Yorumlar</AppHeading>
       <div class="reviews__score">
         <span class="reviews__number">{{ rating.toFixed(1) }}</span>
         <AppRating :value="rating" :count="reviewCount" :size="16" />
       </div>
-      <AppButton variant="secondary" size="sm" @click="writeReview">Write a review</AppButton>
+      <AppButton variant="secondary" size="sm" @click="writeReview">Yorum yaz</AppButton>
     </div>
     <ClientOnly>
       <div v-if="reviews.loading" class="reviews__loading"><AppSpinner /></div>
-      <p v-else-if="list.length === 0" class="reviews__empty">No reviews from customers yet. Be the first to write one.</p>
+      <p v-else-if="list.length === 0" class="reviews__empty">Henüz müşteri yorumu yok. İlk yorumu sen yaz.</p>
       <ul v-else class="reviews__list">
         <li v-for="review in list" :key="review.id" class="reviews__item">
           <AppRating :value="review.rating" />

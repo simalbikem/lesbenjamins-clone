@@ -11,9 +11,9 @@ const rating = ref(0)
 const form = ref({ title: '', body: '', rating: '' })
 watch(rating, (value) => { form.value.rating = value ? String(value) : '' })
 const { errors, touch, validate, reset } = useFormValidation(form, {
-  rating: [rules.required('Please choose a rating.')],
+  rating: [rules.required('Lütfen bir puan seçin.')],
   title: [rules.required()],
-  body: [rules.required(), rules.minLength(20, 'Please write at least 20 characters.')],
+  body: [rules.required(), rules.minLength(20, 'Lütfen en az 20 karakter yazın.')],
 })
 const saving = ref(false)
 
@@ -25,10 +25,10 @@ async function submit(): Promise<void> {
   saving.value = true
   try {
     await reviews.add({ productId: productId.value, rating: rating.value, title: form.value.title.trim(), body: form.value.body.trim() })
-    toast.success('Thanks for your review!')
+    toast.success('Yorumun için teşekkürler!')
     close()
   } catch (error) {
-    toast.error(error instanceof Error ? error.message : 'Could not save the review.')
+    toast.error(error instanceof Error ? error.message : 'Yorum kaydedilemedi.')
   } finally {
     saving.value = false
   }
@@ -47,29 +47,29 @@ watch(() => route.path, () => {
 </script>
 
 <template>
-  <BaseModal :open="ui.activeModal === 'review'" title="Write a review" @close="close">
+  <BaseModal :open="ui.activeModal === 'review'" title="Yorum yaz" @close="close">
     <form class="review-form" novalidate @submit.prevent="submit">
       <fieldset class="review-form__stars">
-        <legend class="review-form__legend">Your rating</legend>
+        <legend class="review-form__legend">Puanın</legend>
         <button
           v-for="n in 5"
           :key="n"
           type="button"
           class="review-form__star"
           :class="{ 'review-form__star--on': n <= rating }"
-          :aria-label="`${n} star${n > 1 ? 's' : ''}`"
+          :aria-label="`${n} yıldız`"
           :aria-pressed="n === rating"
           @click="rating = n"
         >★</button>
         <p v-if="errors.rating" class="review-form__error" role="alert">{{ errors.rating }}</p>
       </fieldset>
-      <FormField label="Title" for-id="review-title" :error="errors.title" required>
+      <FormField label="Başlık" for-id="review-title" :error="errors.title" required>
         <AppInput id="review-title" v-model="form.title" :invalid="!!errors.title" @blur="touch('title')" />
       </FormField>
-      <FormField label="Review" for-id="review-body" :error="errors.body" required>
+      <FormField label="Yorum" for-id="review-body" :error="errors.body" required>
         <textarea id="review-body" v-model="form.body" class="review-form__textarea" rows="5" @blur="touch('body')" />
       </FormField>
-      <AppButton type="submit" :loading="saving">Submit review</AppButton>
+      <AppButton type="submit" :loading="saving">Yorumu gönder</AppButton>
     </form>
   </BaseModal>
 </template>

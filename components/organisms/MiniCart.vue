@@ -8,16 +8,16 @@ const progress = computed(() => Math.min(100, (cart.subtotal / FREE_SHIPPING_THR
 </script>
 
 <template>
-  <BaseDrawer :open="ui.activeDrawer === 'mini-cart'" :title="`Cart (${cart.count})`" @close="ui.closeDrawer()">
+  <BaseDrawer :open="ui.activeDrawer === 'mini-cart'" :title="`Sepet (${cart.count})`" @close="ui.closeDrawer()">
     <div v-if="cart.isEmpty">
-      <EmptyState title="Your cart is empty" text="Add something you like." action-label="Continue shopping" action-to="/collections/all" />
+      <EmptyState title="Sepetin boş" text="Beğendiğin bir ürün ekle." action-label="Alışverişe devam et" action-to="/collections/all" />
     </div>
     <template v-else>
       <div class="mini-cart__shipping">
         <p v-if="cart.remainingForFreeShipping > 0">
-          Add <AppPrice :amount="cart.remainingForFreeShipping" /> more for free delivery.
+          Ücretsiz kargo için <AppPrice :amount="cart.remainingForFreeShipping" /> daha ekle.
         </p>
-        <p v-else>You have free delivery!</p>
+        <p v-else>Kargon ücretsiz!</p>
         <div class="mini-cart__bar"><span :style="{ width: `${progress}%` }" /></div>
       </div>
       <CartItemRow
@@ -31,13 +31,13 @@ const progress = computed(() => Math.min(100, (cart.subtotal / FREE_SHIPPING_THR
     </template>
     <template v-if="!cart.isEmpty" #footer>
       <div class="mini-cart__total">
-        <span>Subtotal</span>
+        <span>Ara toplam</span>
         <AppPrice :amount="cart.subtotal" />
       </div>
-      <p class="mini-cart__note">Shipping and taxes are calculated at checkout.</p>
+      <p class="mini-cart__note">Kargo ve vergiler ödeme adımında hesaplanır.</p>
       <div class="mini-cart__actions">
-        <AppButton to="/cart" variant="secondary" block @click="ui.closeDrawer()">View cart</AppButton>
-        <AppButton to="/checkout/address" block @click="ui.closeDrawer()">Checkout</AppButton>
+        <AppButton to="/cart" variant="secondary" block @click="ui.closeDrawer()">Sepete git</AppButton>
+        <AppButton to="/checkout/address" block @click="ui.closeDrawer()">Ödemeye geç</AppButton>
       </div>
     </template>
   </BaseDrawer>

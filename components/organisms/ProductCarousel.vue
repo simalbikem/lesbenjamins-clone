@@ -33,7 +33,7 @@ function selectTab(i: number): void {
 }
 function onToggleFavorite(product: Product): void {
   const added = favorites.toggle(product.id)
-  toast.info(added ? 'Added to wishlist' : 'Removed from wishlist')
+  toast.info(added ? 'Favorilere eklendi' : 'Favorilerden çıkarıldı')
 }
 onMounted(updateArrows)
 </script>
@@ -54,8 +54,8 @@ onMounted(updateArrows)
         >{{ tab.label }}</button>
       </div>
       <div class="carousel__arrows">
-        <AppIconButton :label="`${title}: previous`" :disabled="atStart" @click="scroll(-1)"><AppIcon name="arrow-left" :size="30" /></AppIconButton>
-        <AppIconButton :label="`${title}: next`" :disabled="atEnd" @click="scroll(1)"><AppIcon name="arrow-right" :size="30" /></AppIconButton>
+        <AppIconButton :label="`${title}: önceki`" :disabled="atStart" @click="scroll(-1)"><AppIcon name="arrow-left" :size="30" /></AppIconButton>
+        <AppIconButton :label="`${title}: sonraki`" :disabled="atEnd" @click="scroll(1)"><AppIcon name="arrow-right" :size="30" /></AppIconButton>
       </div>
     </div>
     <div ref="track" class="carousel__track" @scroll.passive="updateArrows">
@@ -74,7 +74,7 @@ onMounted(updateArrows)
       </template>
     </div>
     <div v-if="link" class="carousel__more">
-      <AppButton :to="link" variant="secondary">View all</AppButton>
+      <AppButton :to="link" variant="secondary">Tümünü gör</AppButton>
     </div>
   </section>
 </template>

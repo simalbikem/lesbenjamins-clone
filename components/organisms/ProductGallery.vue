@@ -30,7 +30,7 @@ function goTo(i: number): void {
         type="button"
         class="gallery__dot"
         :class="{ 'gallery__dot--active': i === active }"
-        :aria-label="`Show image ${i + 1}`"
+        :aria-label="`${i + 1}. görseli göster`"
         @click="goTo(i)"
       />
     </div>

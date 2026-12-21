@@ -9,7 +9,7 @@ watch(() => route.fullPath, () => { openIndex.value = null })
 </script>
 
 <template>
-  <nav class="mega-menu" aria-label="Main">
+  <nav class="mega-menu" aria-label="Ana menü">
     <ul class="mega-menu__list">
       <li
         v-for="(item, i) in items"
@@ -21,7 +21,7 @@ watch(() => route.fullPath, () => { openIndex.value = null })
         <NuxtLink
           :to="item.link"
           class="mega-menu__link"
-          :class="{ 'mega-menu__link--sale': item.label === 'Sale' }"
+          :class="{ 'mega-menu__link--sale': item.link === '/sale' }"
           :aria-expanded="item.children ? openIndex === i : undefined"
           @focus="openIndex = item.children ? i : null"
         >{{ item.label }}</NuxtLink>

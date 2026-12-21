@@ -5,15 +5,15 @@ const toast = useToast()
 
 function onSuccess(): void {
   ui.closeModal()
-  toast.success('Welcome back!')
+  toast.success('Tekrar hoş geldin!')
 }
 </script>
 
 <template>
-  <BaseModal :open="ui.activeModal === 'login'" title="Sign in" @close="ui.closeModal()">
+  <BaseModal :open="ui.activeModal === 'login'" title="Giriş yap" @close="ui.closeModal()">
     <LoginForm @success="onSuccess" />
-    <AppDivider class="login-modal__divider">or</AppDivider>
-    <AppButton to="/account/register" variant="secondary" block @click="ui.closeModal()">Create account</AppButton>
+    <AppDivider class="login-modal__divider">veya</AppDivider>
+    <AppButton to="/account/register" variant="secondary" block @click="ui.closeModal()">Hesap oluştur</AppButton>
   </BaseModal>
 </template>
 

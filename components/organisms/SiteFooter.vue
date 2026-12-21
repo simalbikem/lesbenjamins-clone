@@ -4,49 +4,49 @@ const toast = useToast()
 
 const columns = [
   {
-    title: 'Special pages',
+    title: 'Özel sayfalar',
     links: [
-      { label: 'Winter sale', to: '/sale' },
-      { label: 'New arrivals', to: '/collections/new-arrivals' },
-      { label: 'Bags', to: '/collections/bags' },
-      { label: 'Caps', to: '/collections/caps' },
+      { label: 'Kış indirimi', to: '/sale' },
+      { label: 'Yeni gelenler', to: '/collections/new-arrivals' },
+      { label: 'Çantalar', to: '/collections/bags' },
+      { label: 'Şapkalar', to: '/collections/caps' },
     ],
   },
   {
-    title: 'Collections',
+    title: 'Koleksiyonlar',
     links: [
-      { label: 'All products', to: '/collections/all' },
-      { label: 'Classics', to: '/collections/essentials-line' },
-      { label: 'Silk Route', to: '/collections/silk-route' },
-      { label: 'Hoodies & Sweatshirts', to: '/collections/hoodies-sweatshirts' },
-      { label: 'Jackets', to: '/collections/jackets' },
-      { label: 'T-Shirts', to: '/collections/t-shirts' },
-      { label: 'Knitwear', to: '/collections/knitwear' },
-      { label: 'Shirts', to: '/collections/shirts' },
+      { label: 'Tüm ürünler', to: '/collections/all' },
+      { label: 'Klasikler', to: '/collections/essentials-line' },
+      { label: 'İpek Yolu', to: '/collections/silk-route' },
+      { label: 'Sweatshirt ve Kapüşonlular', to: '/collections/hoodies-sweatshirts' },
+      { label: 'Ceketler', to: '/collections/jackets' },
+      { label: 'Tişörtler', to: '/collections/t-shirts' },
+      { label: 'Triko', to: '/collections/knitwear' },
+      { label: 'Gömlekler', to: '/collections/shirts' },
     ],
   },
   {
-    title: 'Brand',
+    title: 'Marka',
     links: [
-      { label: 'About us', to: '/pages/about' },
-      { label: 'Contact', to: '/pages/contact' },
-      { label: 'FAQ', to: '/pages/faq' },
+      { label: 'Hakkımızda', to: '/pages/about' },
+      { label: 'İletişim', to: '/pages/contact' },
+      { label: 'SSS', to: '/pages/faq' },
     ],
   },
   {
-    title: 'Customer service',
+    title: 'Müşteri hizmetleri',
     links: [
-      { label: 'Return & refund policy', to: '/policies/refund-policy' },
-      { label: 'Terms of service', to: '/policies/terms-of-service' },
-      { label: 'Shipping policy', to: '/policies/shipping-policy' },
-      { label: 'Privacy policy', to: '/policies/privacy-policy' },
+      { label: 'İade ve geri ödeme politikası', to: '/policies/refund-policy' },
+      { label: 'Kullanım koşulları', to: '/policies/terms-of-service' },
+      { label: 'Kargo politikası', to: '/policies/shipping-policy' },
+      { label: 'Gizlilik politikası', to: '/policies/privacy-policy' },
     ],
   },
 ]
 const socials = ['Instagram', 'TikTok', 'Facebook', 'X']
 
 function onSubscribe(): void {
-  toast.success('Thanks for subscribing!')
+  toast.success('Abone olduğun için teşekkürler!')
 }
 </script>
 
@@ -70,11 +70,11 @@ function onSubscribe(): void {
     </div>
     <div class="site-footer__brand">
       <AppLogo inverted />
-      <p>Future from Istanbul</p>
+      <p>İstanbul'dan geleceğe</p>
     </div>
     <div class="site-footer__bottom">
-      <span>© 2026 LB Clone. Educational project, not a real store.</span>
-      <span class="site-footer__currency"><AppIcon name="globe" :size="14" /> Germany (EUR €)</span>
+      <span>© 2026 LB Clone. Eğitim projesi, gerçek bir mağaza değildir.</span>
+      <span class="site-footer__currency"><AppIcon name="globe" :size="14" /> Türkiye (TRY ₺)</span>
     </div>
   </div>
 </template>

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 /** Molecule: collapsible list of checkbox options for one filter (size, color...). */
-const props = withDefaults(defineProps<{ title: string; options: string[]; initiallyOpen?: boolean }>(), {
+const props = withDefaults(defineProps<{ title: string; options: string[]; labels?: Record<string, string>; initiallyOpen?: boolean }>(), {
+  labels: () => ({}),
   initiallyOpen: true,
 })
 const selected = defineModel<string[]>({ default: () => [] })
@@ -22,7 +23,7 @@ function toggle(option: string, checked: boolean): void {
         <AppCheckbox
           :model-value="selected.includes(option)"
           @update:model-value="toggle(option, $event)"
-        >{{ option }}</AppCheckbox>
+        >{{ labels[option] ?? option }}</AppCheckbox>
       </li>
     </ul>
   </div>

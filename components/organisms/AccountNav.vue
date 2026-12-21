@@ -4,29 +4,29 @@ const auth = useAuthStore()
 const toast = useToast()
 
 const links = [
-  { label: 'My profile', to: '/account' },
-  { label: 'My orders', to: '/account/orders' },
-  { label: 'Addresses', to: '/account/addresses' },
-  { label: 'Wishlist', to: '/account/wishlist' },
-  { label: 'My reviews', to: '/account/reviews' },
+  { label: 'Profilim', to: '/account' },
+  { label: 'Siparişlerim', to: '/account/orders' },
+  { label: 'Adreslerim', to: '/account/addresses' },
+  { label: 'Favorilerim', to: '/account/wishlist' },
+  { label: 'Yorumlarım', to: '/account/reviews' },
 ]
 
 async function logout(): Promise<void> {
   await auth.logout()
-  toast.info('You have been signed out.')
+  toast.info('Çıkış yaptınız.')
   await navigateTo('/')
 }
 </script>
 
 <template>
-  <nav class="account-nav" aria-label="Account">
-    <p v-if="auth.user" class="account-nav__hello">Hello, {{ auth.user.firstName || auth.user.email }}</p>
+  <nav class="account-nav" aria-label="Hesap">
+    <p v-if="auth.user" class="account-nav__hello">Merhaba, {{ auth.user.firstName || auth.user.email }}</p>
     <ul class="account-nav__list">
       <li v-for="link in links" :key="link.to">
         <NuxtLink :to="link.to" class="account-nav__link" exact-active-class="account-nav__link--active">{{ link.label }}</NuxtLink>
       </li>
     </ul>
-    <AppButton variant="link" size="sm" @click="logout">Sign out</AppButton>
+    <AppButton variant="link" size="sm" @click="logout">Çıkış yap</AppButton>
   </nav>
 </template>
 

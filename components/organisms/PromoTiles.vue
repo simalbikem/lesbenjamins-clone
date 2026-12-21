@@ -6,7 +6,7 @@ defineProps<{ banners: Banner[] }>()
 </script>
 
 <template>
-  <section class="promo-tiles" aria-label="Shop by category">
+  <section class="promo-tiles" aria-label="Kategoriye göre alışveriş">
     <div v-for="banner in banners" :key="banner.id" class="promo-tiles__tile">
       <AppImage :src="banner.image.url" :alt="banner.image.alt" ratio="auto" class="promo-tiles__image" />
       <div class="promo-tiles__label">

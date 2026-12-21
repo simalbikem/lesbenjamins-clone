@@ -20,7 +20,7 @@ const sizeOptions = computed(() =>
 )
 const variant = computed(() => props.product.variants.find((v) => v.color === color.value && v.size === size.value))
 const soldOut = computed(() => props.product.variants.every((v) => v.stock === 0))
-const genderLabel = computed(() => ({ men: "Men's", women: "Women's", kids: "Kids'", unisex: 'Unisex' })[props.product.gender])
+const genderLabel = computed(() => ({ men: 'Erkek', women: 'Kadın', kids: 'Çocuk', unisex: 'Unisex' })[props.product.gender])
 const lowStock = computed(() => (variant.value && variant.value.stock > 0 && variant.value.stock <= 3 ? variant.value.stock : 0))
 
 watch(color, () => {
@@ -33,17 +33,17 @@ watch(size, () => {
 
 function addToCart(): void {
   if (!variant.value) {
-    sizeError.value = 'Please select a size.'
+    sizeError.value = 'Lütfen bir beden seçin.'
     return
   }
   cart.add(props.product, variant.value, quantity.value)
-  toast.success(`${props.product.name} added to cart`)
+  toast.success(`${props.product.name} sepete eklendi`)
   ui.openDrawer('mini-cart')
 }
 
 function toggleFavorite(): void {
   const added = favorites.toggle(props.product.id)
-  toast.info(added ? 'Added to wishlist' : 'Removed from wishlist')
+  toast.info(added ? 'Favorilere eklendi' : 'Favorilerden çıkarıldı')
 }
 </script>
 
@@ -57,30 +57,30 @@ function toggleFavorite(): void {
       <a href="#reviews" class="info__rating"><AppRating :value="product.rating" :count="product.reviewCount" /></a>
     </div>
     <ColorSelector v-model="color" :colors="colors" />
-    <p class="info__sku">Product code: LB-{{ product.id.toUpperCase() }}</p>
+    <p class="info__sku">Ürün kodu: LB-{{ product.id.toUpperCase() }}</p>
     <SizeSelector v-model="size" :options="sizeOptions" :error="sizeError" />
-    <p v-if="soldOut" class="info__stock info__stock--low">Sold out</p>
-    <p v-else-if="lowStock" class="info__stock info__stock--low">Only {{ lowStock }} left in stock</p>
-    <p v-else class="info__stock">In stock and ready to ship.</p>
+    <p v-if="soldOut" class="info__stock info__stock--low">Tükendi</p>
+    <p v-else-if="lowStock" class="info__stock info__stock--low">Stokta yalnızca {{ lowStock }} adet kaldı</p>
+    <p v-else class="info__stock">Stokta, kargoya hazır.</p>
     <div class="info__buy">
       <QuantitySelector v-model="quantity" :max="variant?.stock || 10" class="info__qty" />
-      <AppButton block size="lg" :disabled="soldOut" @click="addToCart">{{ soldOut ? 'Sold out' : 'Add to cart' }}</AppButton>
+      <AppButton block size="lg" :disabled="soldOut" @click="addToCart">{{ soldOut ? 'Tükendi' : 'Sepete ekle' }}</AppButton>
       <ClientOnly>
-        <AppIconButton :label="favorites.has(product.id) ? 'Remove from wishlist' : 'Add to wishlist'" class="info__fav" @click="toggleFavorite">
+        <AppIconButton :label="favorites.has(product.id) ? 'Favorilerden çıkar' : 'Favorilere ekle'" class="info__fav" @click="toggleFavorite">
           <AppIcon :name="favorites.has(product.id) ? 'heart-filled' : 'heart'" />
         </AppIconButton>
       </ClientOnly>
     </div>
     <div class="info__details">
-      <AccordionItem title="Description" open>
+      <AccordionItem title="Açıklama" open>
         <p>{{ product.description }}</p>
       </AccordionItem>
-      <AccordionItem title="Size & fit">
-        <p>Model is 185 cm and wears size L. For a regular fit, take your usual size.</p>
+      <AccordionItem title="Beden ve kalıp">
+        <p>Model 185 cm boyunda ve L beden giyiyor. Normal kalıp için her zamanki bedeninizi seçin.</p>
       </AccordionItem>
-      <AccordionItem title="Shipping & returns">
-        <p>Free delivery on orders over €100. Returns accepted within 14 days.</p>
-        <NuxtLink to="/policies/refund-policy" class="info__link">Return & refund policy</NuxtLink>
+      <AccordionItem title="Kargo ve iade">
+        <p>5.000 TL üzeri siparişlerde ücretsiz kargo. 14 gün içinde iade kabul edilir.</p>
+        <NuxtLink to="/policies/refund-policy" class="info__link">İade ve geri ödeme politikası</NuxtLink>
       </AccordionItem>
     </div>
   </div>

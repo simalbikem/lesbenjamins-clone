@@ -30,7 +30,7 @@ await useAsyncData('menu', () => catalog.fetchMenu())
   <div class="site-header" :class="{ 'site-header--overlay': overlay, 'site-header--solid': !overlay || scrolled }">
     <div class="site-header__bar">
       <div class="site-header__left">
-        <AppIconButton class="site-header__burger" label="Open menu" @click="ui.openDrawer('mobile-menu')">
+        <AppIconButton class="site-header__burger" label="Menüyü aç" @click="ui.openDrawer('mobile-menu')">
           <AppIcon name="menu" />
         </AppIconButton>
         <MegaMenu class="site-header__nav" :items="mainItems" />
@@ -38,21 +38,21 @@ await useAsyncData('menu', () => catalog.fetchMenu())
       <AppLogo class="site-header__logo" />
       <div class="site-header__actions">
         <NuxtLink v-for="item in secondaryItems" :key="item.label" :to="item.link" class="site-header__secondary">{{ item.label }}</NuxtLink>
-        <AppIconButton label="Search" @click="ui.openDrawer('search')">
+        <AppIconButton label="Ara" @click="ui.openDrawer('search')">
           <AppIcon name="search" :size="23" />
         </AppIconButton>
-        <NuxtLink to="/account" class="site-header__icon-link" aria-label="Account">
+        <NuxtLink to="/account" class="site-header__icon-link" aria-label="Hesabım">
           <AppIcon name="user" :size="23" />
         </NuxtLink>
-        <NuxtLink to="/account/wishlist" class="site-header__icon-link site-header__wishlist" aria-label="Wishlist">
+        <NuxtLink to="/account/wishlist" class="site-header__icon-link site-header__wishlist" aria-label="Favorilerim">
           <AppIcon name="heart" :size="23" />
         </NuxtLink>
         <ClientOnly>
-          <AppIconButton label="Open cart" :count="cart.count" @click="ui.openDrawer('mini-cart')">
+          <AppIconButton label="Sepeti aç" :count="cart.count" @click="ui.openDrawer('mini-cart')">
             <AppIcon name="bag" :size="23" />
           </AppIconButton>
           <template #fallback>
-            <AppIconButton label="Open cart"><AppIcon name="bag" :size="23" /></AppIconButton>
+            <AppIconButton label="Sepeti aç"><AppIcon name="bag" :size="23" /></AppIconButton>
           </template>
         </ClientOnly>
       </div>

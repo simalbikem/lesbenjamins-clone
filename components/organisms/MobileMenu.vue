@@ -9,8 +9,8 @@ watch(() => route.fullPath, () => {
 </script>
 
 <template>
-  <BaseDrawer :open="ui.activeDrawer === 'mobile-menu'" title="Menu" side="left" width="360px" @close="ui.closeDrawer()">
-    <nav aria-label="Mobile">
+  <BaseDrawer :open="ui.activeDrawer === 'mobile-menu'" title="Menü" side="left" width="360px" @close="ui.closeDrawer()">
+    <nav aria-label="Mobil menü">
       <template v-for="item in catalog.menu" :key="item.label">
         <AccordionItem v-if="item.children" :title="item.label">
           <ul class="mobile-menu__list">
@@ -28,7 +28,7 @@ watch(() => route.fullPath, () => {
       </template>
     </nav>
     <template #footer>
-      <AppButton to="/account/login" variant="secondary" block>Login / Register</AppButton>
+      <AppButton to="/account/login" variant="secondary" block>Giriş yap / Kayıt ol</AppButton>
     </template>
   </BaseDrawer>
 </template>

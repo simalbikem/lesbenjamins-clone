@@ -1,9 +1,9 @@
 <script setup lang="ts">
 /** Organism: black strip at the very top with rotating messages and arrows. */
 const messages = [
-  { text: 'Free delivery on all orders over €100', link: '/policies/shipping-policy' },
-  { text: 'Winter Sale: up to 40% off', link: '/sale' },
-  { text: 'Easy returns within 14 days', link: '/policies/refund-policy' },
+  { text: '5.000 TL üzeri tüm siparişlerde ücretsiz kargo', link: '/policies/shipping-policy' },
+  { text: 'Kış indirimi: %40\'a varan indirim', link: '/sale' },
+  { text: '14 gün içinde kolay iade', link: '/policies/refund-policy' },
 ]
 const index = ref(0)
 const current = computed(() => messages[index.value] ?? { text: '', link: '/' })
@@ -22,9 +22,9 @@ onBeforeUnmount(() => {
 
 <template>
   <div class="announcement">
-    <AppIconButton label="Previous message" @click="go(-1)"><AppIcon name="chevron-left" :size="18" /></AppIconButton>
+    <AppIconButton label="Önceki mesaj" @click="go(-1)"><AppIcon name="chevron-left" :size="18" /></AppIconButton>
     <NuxtLink :to="current.link" class="announcement__link">{{ current.text }}</NuxtLink>
-    <AppIconButton label="Next message" @click="go(1)"><AppIcon name="chevron-right" :size="18" /></AppIconButton>
+    <AppIconButton label="Sonraki mesaj" @click="go(1)"><AppIcon name="chevron-right" :size="18" /></AppIconButton>
   </div>
 </template>
 

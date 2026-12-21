@@ -13,7 +13,7 @@ const toast = useToast()
 
 function onToggleFavorite(product: Product): void {
   const added = favorites.toggle(product.id)
-  toast.info(added ? 'Added to wishlist' : 'Removed from wishlist')
+  toast.info(added ? 'Favorilere eklendi' : 'Favorilerden çıkarıldı')
 }
 </script>
 

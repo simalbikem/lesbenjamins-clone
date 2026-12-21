@@ -26,11 +26,11 @@ function addToCart(): void {
   const p = product.value
   const variant = p?.variants.find((v) => v.color === color.value && v.size === size.value)
   if (!p || !variant) {
-    sizeError.value = 'Please select a size.'
+    sizeError.value = 'Lütfen bir beden seçin.'
     return
   }
   cart.add(p, variant)
-  toast.success(`${p.name} added to cart`)
+  toast.success(`${p.name} sepete eklendi`)
   ui.openDrawer('mini-cart')
 }
 </script>
@@ -44,8 +44,8 @@ function addToCart(): void {
         <AppRating :value="product.rating" :count="product.reviewCount" />
         <ColorSelector v-model="color" :colors="colors" />
         <SizeSelector v-model="size" :options="sizeOptions" :error="sizeError" />
-        <AppButton block @click="addToCart">Add to cart</AppButton>
-        <AppButton :to="`/products/${product.slug}`" variant="link" @click="ui.closeModal()">View full details</AppButton>
+        <AppButton block @click="addToCart">Sepete ekle</AppButton>
+        <AppButton :to="`/products/${product.slug}`" variant="link" @click="ui.closeModal()">Tüm detayları gör</AppButton>
       </div>
     </div>
   </BaseModal>

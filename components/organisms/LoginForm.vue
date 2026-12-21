@@ -17,7 +17,7 @@ async function submit(): Promise<void> {
     await auth.login(form.value.email.trim(), form.value.password)
     emit('success')
   } catch (error) {
-    serverError.value = error instanceof Error ? error.message : 'Login failed.'
+    serverError.value = error instanceof Error ? error.message : 'Giriş başarısız.'
   }
 }
 </script>
@@ -25,14 +25,14 @@ async function submit(): Promise<void> {
 <template>
   <form class="auth-form" novalidate @submit.prevent="submit">
     <p v-if="serverError" class="auth-form__error" role="alert">{{ serverError }}</p>
-    <FormField label="E-mail" for-id="login-email" :error="errors.email" required>
+    <FormField label="E-posta" for-id="login-email" :error="errors.email" required>
       <AppInput id="login-email" v-model="form.email" type="email" autocomplete="email" :invalid="!!errors.email" @blur="touch('email')" />
     </FormField>
-    <FormField label="Password" for-id="login-password" :error="errors.password" required>
+    <FormField label="Şifre" for-id="login-password" :error="errors.password" required>
       <AppInput id="login-password" v-model="form.password" type="password" autocomplete="current-password" :invalid="!!errors.password" @blur="touch('password')" />
     </FormField>
-    <NuxtLink to="/account/reset-password" class="auth-form__link">Forgot your password?</NuxtLink>
-    <AppButton type="submit" block :loading="auth.loading">Sign in</AppButton>
+    <NuxtLink to="/account/reset-password" class="auth-form__link">Şifreni mi unuttun?</NuxtLink>
+    <AppButton type="submit" block :loading="auth.loading">Giriş yap</AppButton>
   </form>
 </template>
 

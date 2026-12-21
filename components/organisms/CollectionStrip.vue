@@ -3,18 +3,19 @@
 import type { Collection } from '~/types'
 
 defineProps<{ collections: Collection[] }>()
+const TYPE_LABELS: Record<Collection['type'], string> = { season: 'Sezon', collab: 'İş birliği', drop: 'Drop', essentials: 'Essentials' }
 </script>
 
 <template>
   <section class="strip">
     <div class="strip__head">
-      <AppHeading :level="2">Collections</AppHeading>
+      <AppHeading :level="2">Koleksiyonlar</AppHeading>
     </div>
     <ul class="strip__list">
       <li v-for="collection in collections" :key="collection.id" class="strip__item">
         <NuxtLink :to="`/collections/${collection.slug}`" class="strip__link">
           <AppImage v-if="collection.banner" :src="collection.banner.url" :alt="collection.banner.alt" ratio="3 / 4" />
-          <span class="strip__type">{{ collection.type }}</span>
+          <span class="strip__type">{{ TYPE_LABELS[collection.type] }}</span>
           <span class="strip__name">{{ collection.name }}</span>
         </NuxtLink>
       </li>

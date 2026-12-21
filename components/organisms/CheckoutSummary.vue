@@ -9,22 +9,22 @@ const total = computed(() => cart.subtotal + (props.shippingCost ?? 0))
 </script>
 
 <template>
-  <section class="summary" aria-label="Order summary">
-    <AppHeading :level="2" size="sm">Order summary</AppHeading>
+  <section class="summary" aria-label="Sipariş özeti">
+    <AppHeading :level="2" size="sm">Sipariş özeti</AppHeading>
     <div v-if="showItems" class="summary__items">
       <CartItemRow v-for="item in cart.items" :key="item.variantId" :item="item" compact :editable="false" />
     </div>
     <dl class="summary__lines">
-      <div class="summary__line"><dt>Subtotal</dt><dd><AppPrice :amount="cart.subtotal" /></dd></div>
+      <div class="summary__line"><dt>Ara toplam</dt><dd><AppPrice :amount="cart.subtotal" /></dd></div>
       <div class="summary__line">
-        <dt>Shipping</dt>
+        <dt>Kargo</dt>
         <dd>
-          <span v-if="shippingCost === null" class="summary__muted">Calculated at next step</span>
-          <span v-else-if="shippingCost === 0">Free</span>
+          <span v-if="shippingCost === null" class="summary__muted">Sonraki adımda hesaplanır</span>
+          <span v-else-if="shippingCost === 0">Ücretsiz</span>
           <AppPrice v-else :amount="shippingCost" />
         </dd>
       </div>
-      <div class="summary__line summary__line--total"><dt>Total</dt><dd><AppPrice :amount="total" /></dd></div>
+      <div class="summary__line summary__line--total"><dt>Toplam</dt><dd><AppPrice :amount="total" /></dd></div>
     </dl>
     <slot />
   </section>

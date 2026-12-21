@@ -22,7 +22,7 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <section v-if="banners.length" class="hero" aria-roledescription="carousel" aria-label="Featured">
+  <section v-if="banners.length" class="hero" aria-roledescription="carousel" aria-label="Öne çıkanlar">
     <div class="hero__track" :style="{ transform: `translateX(-${index * 100}%)` }">
       <div
         v-for="(banner, i) in banners"
@@ -30,7 +30,7 @@ onBeforeUnmount(() => {
         class="hero__slide"
         role="group"
         aria-roledescription="slide"
-        :aria-label="`${i + 1} of ${banners.length}`"
+        :aria-label="`${i + 1} / ${banners.length}`"
         :aria-hidden="i !== index"
       >
         <AppImage :src="banner.image.url" :alt="banner.image.alt" ratio="auto" :eager="i === 0" class="hero__image" />
@@ -42,17 +42,17 @@ onBeforeUnmount(() => {
       </div>
     </div>
     <div class="hero__dots">
-      <AppIconButton label="Previous slide" @click="go(index - 1); restart()"><AppIcon name="chevron-left" :size="22" /></AppIconButton>
+      <AppIconButton label="Önceki slayt" @click="go(index - 1); restart()"><AppIcon name="chevron-left" :size="22" /></AppIconButton>
       <button
         v-for="(banner, i) in banners"
         :key="banner.id"
         type="button"
         class="hero__dot"
         :class="{ 'hero__dot--active': i === index }"
-        :aria-label="`Go to slide ${i + 1}`"
+        :aria-label="`${i + 1}. slayta git`"
         @click="go(i); restart()"
       />
-      <AppIconButton label="Next slide" @click="go(index + 1); restart()"><AppIcon name="chevron-right" :size="22" /></AppIconButton>
+      <AppIconButton label="Sonraki slayt" @click="go(index + 1); restart()"><AppIcon name="chevron-right" :size="22" /></AppIconButton>
     </div>
   </section>
 </template>

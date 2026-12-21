@@ -6,6 +6,7 @@
 import type { FilterFacets, FilterState } from '~/types'
 
 defineProps<{ facets: FilterFacets }>()
+const GENDER_LABELS: Record<string, string> = { men: 'Erkek', women: 'Kadın', unisex: 'Unisex', kids: 'Çocuk' }
 const state = defineModel<FilterState>({ required: true })
 const emit = defineEmits<{ clear: [] }>()
 
@@ -16,23 +17,24 @@ function update<K extends keyof FilterState>(key: K, value: FilterState[K]): voi
 
 <template>
   <div class="filter-sidebar">
-    <FilterGroup title="Size" :options="facets.sizes" :model-value="state.sizes" @update:model-value="update('sizes', $event)" />
-    <FilterGroup title="Color" :options="facets.colors" :model-value="state.colors" @update:model-value="update('colors', $event)" />
+    <FilterGroup title="Beden" :options="facets.sizes" :model-value="state.sizes" @update:model-value="update('sizes', $event)" />
+    <FilterGroup title="Renk" :options="facets.colors" :model-value="state.colors" @update:model-value="update('colors', $event)" />
     <FilterGroup
       v-if="facets.genders.length > 1"
-      title="Gender"
+      title="Cinsiyet"
       :options="facets.genders"
+      :labels="GENDER_LABELS"
       :model-value="state.genders"
       @update:model-value="update('genders', $event)"
     />
     <div class="filter-sidebar__price">
-      <p class="filter-sidebar__title">Price (€{{ facets.price.min }} to €{{ facets.price.max }})</p>
+      <p class="filter-sidebar__title">Fiyat ({{ facets.price.min }} TL - {{ facets.price.max }} TL)</p>
       <div class="filter-sidebar__row">
         <AppInput id="filter-min" type="number" placeholder="Min" :model-value="state.minPrice" @update:model-value="update('minPrice', $event)" />
         <AppInput id="filter-max" type="number" placeholder="Max" :model-value="state.maxPrice" @update:model-value="update('maxPrice', $event)" />
       </div>
     </div>
-    <AppButton variant="link" size="sm" @click="emit('clear')">Clear all</AppButton>
+    <AppButton variant="link" size="sm" @click="emit('clear')">Tümünü temizle</AppButton>
   </div>
 </template>
 
