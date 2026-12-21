@@ -2,45 +2,45 @@
   {
     "id": "col-1",
     "slug": "anatolian-dream",
-    "name": "Anatolian Dream",
+    "name": "Anadolu Rüyası",
     "type": "season",
-    "description": "Patterns inspired by old kilims and desert roads.",
+    "description": "Eski kilimlerden ve çöl yollarından ilham alan desenler.",
     "banner": {
       "url": "/images/banner/anatolian-dream-collection.jpg",
-      "alt": "Anatolian Dream collection"
+      "alt": "Anadolu Rüyası koleksiyonu"
     }
   },
   {
     "id": "col-2",
     "slug": "bosphorus-nights",
-    "name": "Bosphorus Nights",
+    "name": "Boğaz Geceleri",
     "type": "season",
-    "description": "Dark tones and city lights.",
+    "description": "Koyu tonlar ve şehir ışıkları.",
     "banner": {
       "url": "/images/banner/bosphorus-nights-collection.jpg",
-      "alt": "Bosphorus Nights collection"
+      "alt": "Boğaz Geceleri koleksiyonu"
     }
   },
   {
     "id": "col-3",
     "slug": "silk-route",
-    "name": "Silk Route",
+    "name": "İpek Yolu",
     "type": "season",
-    "description": "A journey across continents in prints.",
+    "description": "Baskılarla kıtalar arası bir yolculuk.",
     "banner": {
       "url": "/images/banner/silk-route-collection.jpg",
-      "alt": "Silk Route collection"
+      "alt": "İpek Yolu koleksiyonu"
     }
   },
   {
     "id": "col-4",
     "slug": "far-east-express",
-    "name": "Far East Express",
+    "name": "Uzak Doğu Ekspresi",
     "type": "season",
-    "description": "Travel themed graphics and utility pieces.",
+    "description": "Seyahat temalı grafikler ve kullanışlı parçalar.",
     "banner": {
       "url": "/images/banner/far-east-express-collection.jpg",
-      "alt": "Far East Express collection"
+      "alt": "Uzak Doğu Ekspresi koleksiyonu"
     }
   },
   {
@@ -48,10 +48,10 @@
     "slug": "resort",
     "name": "Resort",
     "type": "drop",
-    "description": "Light fabrics for warm days.",
+    "description": "Sıcak günler için hafif kumaşlar.",
     "banner": {
       "url": "/images/banner/resort-collection.jpg",
-      "alt": "Resort collection"
+      "alt": "Resort koleksiyonu"
     }
   },
   {
@@ -59,21 +59,21 @@
     "slug": "court-club",
     "name": "Court Club",
     "type": "drop",
-    "description": "Sport inspired pieces with a retro feel.",
+    "description": "Retro havalı, spordan ilham alan parçalar.",
     "banner": {
       "url": "/images/banner/court-club-collection.jpg",
-      "alt": "Court Club collection"
+      "alt": "Court Club koleksiyonu"
     }
   },
   {
     "id": "col-7",
     "slug": "flying-rug",
-    "name": "Flying Rug",
+    "name": "Uçan Halı",
     "type": "drop",
-    "description": "Playful graphics and bright colors.",
+    "description": "Eğlenceli grafikler ve canlı renkler.",
     "banner": {
       "url": "/images/banner/flying-rug-collection.jpg",
-      "alt": "Flying Rug collection"
+      "alt": "Uçan Halı koleksiyonu"
     }
   },
   {
@@ -81,10 +81,10 @@
     "slug": "essentials-line",
     "name": "Essentials",
     "type": "essentials",
-    "description": "Wardrobe basics, always available.",
+    "description": "Her zaman bulunan gardırop temelleri.",
     "banner": {
       "url": "/images/banner/essentials-collection.jpg",
-      "alt": "Essentials collection"
+      "alt": "Essentials koleksiyonu"
     }
   }
 ]

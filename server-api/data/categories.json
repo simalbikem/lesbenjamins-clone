@@ -2,131 +2,131 @@
   {
     "id": "cat-01",
     "slug": "t-shirts",
-    "name": "T-Shirts",
+    "name": "Tişörtler",
     "parentId": null,
     "image": {
       "url": "/images/category/t-shirts.jpg",
-      "alt": "T-Shirts"
+      "alt": "Tişörtler"
     }
   },
   {
     "id": "cat-02",
     "slug": "hoodies-sweatshirts",
-    "name": "Hoodies & Sweatshirts",
+    "name": "Sweatshirt ve Kapüşonlular",
     "parentId": null,
     "image": {
       "url": "/images/category/hoodies-sweatshirts.jpg",
-      "alt": "Hoodies & Sweatshirts"
+      "alt": "Sweatshirt ve Kapüşonlular"
     }
   },
   {
     "id": "cat-03",
     "slug": "jackets",
-    "name": "Jackets",
+    "name": "Ceketler",
     "parentId": null,
     "image": {
       "url": "/images/category/jackets.jpg",
-      "alt": "Jackets"
+      "alt": "Ceketler"
     }
   },
   {
     "id": "cat-04",
     "slug": "shirts",
-    "name": "Shirts",
+    "name": "Gömlekler",
     "parentId": null,
     "image": {
       "url": "/images/category/shirts.jpg",
-      "alt": "Shirts"
+      "alt": "Gömlekler"
     }
   },
   {
     "id": "cat-05",
     "slug": "pants",
-    "name": "Pants",
+    "name": "Pantolonlar",
     "parentId": null,
     "image": {
       "url": "/images/category/pants.jpg",
-      "alt": "Pants"
+      "alt": "Pantolonlar"
     }
   },
   {
     "id": "cat-06",
     "slug": "shorts",
-    "name": "Shorts",
+    "name": "Şortlar",
     "parentId": null,
     "image": {
       "url": "/images/category/shorts.jpg",
-      "alt": "Shorts"
+      "alt": "Şortlar"
     }
   },
   {
     "id": "cat-07",
     "slug": "knitwear",
-    "name": "Knitwear",
+    "name": "Triko",
     "parentId": null,
     "image": {
       "url": "/images/category/knitwear.jpg",
-      "alt": "Knitwear"
+      "alt": "Triko"
     }
   },
   {
     "id": "cat-08",
     "slug": "accessories",
-    "name": "Accessories",
+    "name": "Aksesuarlar",
     "parentId": null,
     "image": {
       "url": "/images/category/accessories.jpg",
-      "alt": "Accessories"
+      "alt": "Aksesuarlar"
     }
   },
   {
     "id": "cat-09",
     "slug": "bags",
-    "name": "Bags",
+    "name": "Çantalar",
     "parentId": "cat-08",
     "image": {
       "url": "/images/category/bags.jpg",
-      "alt": "Bags"
+      "alt": "Çantalar"
     }
   },
   {
     "id": "cat-10",
     "slug": "caps",
-    "name": "Caps",
+    "name": "Şapkalar",
     "parentId": "cat-08",
     "image": {
       "url": "/images/category/caps.jpg",
-      "alt": "Caps"
+      "alt": "Şapkalar"
     }
   },
   {
     "id": "cat-11",
     "slug": "eyewear",
-    "name": "Eyewear",
+    "name": "Gözlükler",
     "parentId": "cat-08",
     "image": {
       "url": "/images/category/eyewear.jpg",
-      "alt": "Eyewear"
+      "alt": "Gözlükler"
     }
   },
   {
     "id": "cat-12",
     "slug": "towels",
-    "name": "Towels",
+    "name": "Havlular",
     "parentId": "cat-08",
     "image": {
       "url": "/images/category/towels.jpg",
-      "alt": "Towels"
+      "alt": "Havlular"
     }
   },
   {
     "id": "cat-13",
     "slug": "slides",
-    "name": "Slides",
+    "name": "Terlikler",
     "parentId": "cat-08",
     "image": {
       "url": "/images/category/slides.jpg",
-      "alt": "Slides"
+      "alt": "Terlikler"
     }
   }
 ]

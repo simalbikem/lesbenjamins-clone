@@ -35,24 +35,32 @@ function pickMany<T>(items: readonly T[], count: number): T[] {
   }
   return result
 }
+const turkishLetters: Record<string, string> = { ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' }
 function slugify(text: string): string {
-  return text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
+  return text
+    .toLocaleLowerCase('tr-TR')
+    .replace(/[çğıöşü]/g, (letter) => turkishLetters[letter] ?? letter)
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/(^-|-$)/g, '')
 }
+/** Sample prices are picked in euros and shown in Turkish lira (fixed sample rate). */
+const TRY_PER_EUR = 50
 function img(kind: string, name: string, alt: string) {
   // Brand logos are SVG initials; products, categories and banners are stock photos.
   const ext = kind === 'brand' ? 'svg' : 'jpg'
   return { url: `/images/${kind}/${name}.${ext}`, alt }
 }
 
-// Categories: product types, accessories are children of "accessories"
-const categoryDefs: Array<[string, string | null]> = [
-  ['T-Shirts', null], ['Hoodies & Sweatshirts', null], ['Jackets', null], ['Shirts', null],
-  ['Pants', null], ['Shorts', null], ['Knitwear', null], ['Accessories', null],
-  ['Bags', 'accessories'], ['Caps', 'accessories'], ['Eyewear', 'accessories'],
-  ['Towels', 'accessories'], ['Slides', 'accessories'],
+// Categories: product types, accessories are children of "accessories".
+// Slugs stay English so URLs and photo pools do not change; names are Turkish.
+const categoryDefs: Array<[string, string, string | null]> = [
+  ['t-shirts', 'Tişörtler', null], ['hoodies-sweatshirts', 'Sweatshirt ve Kapüşonlular', null],
+  ['jackets', 'Ceketler', null], ['shirts', 'Gömlekler', null], ['pants', 'Pantolonlar', null],
+  ['shorts', 'Şortlar', null], ['knitwear', 'Triko', null], ['accessories', 'Aksesuarlar', null],
+  ['bags', 'Çantalar', 'accessories'], ['caps', 'Şapkalar', 'accessories'], ['eyewear', 'Gözlükler', 'accessories'],
+  ['towels', 'Havlular', 'accessories'], ['slides', 'Terlikler', 'accessories'],
 ]
-const categories: Category[] = categoryDefs.map(([name, parent], i) => {
-  const slug = slugify(name)
+const categories: Category[] = categoryDefs.map(([slug, name, parent], i) => {
   return {
     id: `cat-${String(i + 1).padStart(2, '0')}`,
     slug,
@@ -63,14 +71,14 @@ const categories: Category[] = categoryDefs.map(([name, parent], i) => {
 })
 
 const brandDefs = [
-  ['LB Mainline', 'The core seasonal line with bold prints and oversized fits.'],
-  ['Halo', 'Premium pieces with clean silhouettes and soft fabrics.'],
-  ['Core', 'Everyday staples built to last.'],
-  ['Essentials', 'Minimal basics in neutral colors.'],
-  ['LB x Orbit Motors', 'A fictional motorsport collaboration.'],
-  ['LB x Pixel Arcade', 'A fictional gaming collaboration with retro graphics.'],
-  ['LB x Atlas Surf', 'A fictional surf collaboration for summer.'],
-  ['LB Kids', 'Mini versions of the bestsellers.'],
+  ['LB Mainline', 'Cesur baskılar ve oversize kalıplarla sezonun ana koleksiyonu.'],
+  ['Halo', 'Sade siluetler ve yumuşak kumaşlarla premium parçalar.'],
+  ['Core', 'Uzun ömürlü, her gün giyilecek temel parçalar.'],
+  ['Essentials', 'Nötr renklerde minimal basic parçalar.'],
+  ['LB x Orbit Motors', 'Hayali bir motor sporları iş birliği.'],
+  ['LB x Pixel Arcade', 'Retro grafiklerle hayali bir oyun iş birliği.'],
+  ['LB x Atlas Surf', 'Yaz için hayali bir sörf iş birliği.'],
+  ['LB Kids', 'En çok satanların çocuk versiyonları.'],
 ] as const
 const brands: Brand[] = brandDefs.map(([name, description], i) => {
   const slug = slugify(name)
@@ -79,52 +87,53 @@ const brands: Brand[] = brandDefs.map(([name, description], i) => {
     slug,
     name,
     description,
-    logo: img('brand', `${slug}-logo`, `${name} logo`),
-    banner: img('banner', `${slug}-banner`, `${name} banner`),
+    logo: img('brand', `${slug}-logo`, `${name} logosu`),
+    banner: img('banner', `${slug}-banner`, `${name} afişi`),
   }
 })
 
-const collectionDefs: Array<[string, Collection['type'], string]> = [
-  ['Anatolian Dream', 'season', 'Patterns inspired by old kilims and desert roads.'],
-  ['Bosphorus Nights', 'season', 'Dark tones and city lights.'],
-  ['Silk Route', 'season', 'A journey across continents in prints.'],
-  ['Far East Express', 'season', 'Travel themed graphics and utility pieces.'],
-  ['Resort', 'drop', 'Light fabrics for warm days.'],
-  ['Court Club', 'drop', 'Sport inspired pieces with a retro feel.'],
-  ['Flying Rug', 'drop', 'Playful graphics and bright colors.'],
-  ['Essentials', 'essentials', 'Wardrobe basics, always available.'],
+// Slugs stay English so links and banner photos do not change; names are Turkish.
+const collectionDefs: Array<[string, string, Collection['type'], string]> = [
+  ['anatolian-dream', 'Anadolu Rüyası', 'season', 'Eski kilimlerden ve çöl yollarından ilham alan desenler.'],
+  ['bosphorus-nights', 'Boğaz Geceleri', 'season', 'Koyu tonlar ve şehir ışıkları.'],
+  ['silk-route', 'İpek Yolu', 'season', 'Baskılarla kıtalar arası bir yolculuk.'],
+  ['far-east-express', 'Uzak Doğu Ekspresi', 'season', 'Seyahat temalı grafikler ve kullanışlı parçalar.'],
+  ['resort', 'Resort', 'drop', 'Sıcak günler için hafif kumaşlar.'],
+  ['court-club', 'Court Club', 'drop', 'Retro havalı, spordan ilham alan parçalar.'],
+  ['flying-rug', 'Uçan Halı', 'drop', 'Eğlenceli grafikler ve canlı renkler.'],
+  ['essentials', 'Essentials', 'essentials', 'Her zaman bulunan gardırop temelleri.'],
 ]
-const collections: Collection[] = collectionDefs.map(([name, type, description], i) => {
-  const slug = slugify(name)
+const collections: Collection[] = collectionDefs.map(([slug, name, type, description], i) => {
   return {
     id: `col-${i + 1}`,
     slug: type === 'essentials' ? 'essentials-line' : slug,
     name,
     type,
     description,
-    banner: img('banner', `${slug}-collection`, `${name} collection`),
+    banner: img('banner', `${slug}-collection`, `${name} koleksiyonu`),
   }
 })
 
-const colors = ['Black', 'White', 'Ecru', 'Navy', 'Olive', 'Burgundy', 'Sand', 'Grey'] as const
+const colors = ['Siyah', 'Beyaz', 'Ekru', 'Lacivert', 'Haki', 'Bordo', 'Kum', 'Gri'] as const
 const apparelSizes = ['XS', 'S', 'M', 'L', 'XL', 'XXL'] as const
-const kidsSizes = ['4Y', '6Y', '8Y', '10Y', '12Y'] as const
+const kidsSizes = ['4 Yaş', '6 Yaş', '8 Yaş', '10 Yaş', '12 Yaş'] as const
 const slideSizes = ['38', '39', '40', '41', '42', '43', '44'] as const
-const adjectives = ['Oversized', 'Classic', 'Boxy', 'Relaxed', 'Graphic', 'Embroidered', 'Washed', 'Logo', 'Printed', 'Heavyweight']
-const motifs = ['Nomad', 'Caravan', 'Mosaic', 'Crescent', 'Bazaar', 'Tulip', 'Compass', 'Oasis', 'Horizon', 'Lantern', 'Meridian', 'Dune']
+// The list lengths must stay the same: the seeded picks then give the same products.
+const adjectives = ['Oversize', 'Klasik', 'Boxy', 'Rahat', 'Grafik', 'Nakışlı', 'Yıkamalı', 'Logolu', 'Baskılı', 'Kalın']
+const motifs = ['Göçebe', 'Kervan', 'Mozaik', 'Hilal', 'Çarşı', 'Lale', 'Pusula', 'Vaha', 'Ufuk', 'Fener', 'Meridyen', 'Kumul']
 const nouns: Record<string, string[]> = {
-  't-shirts': ['T-Shirt', 'Tee'],
-  'hoodies-sweatshirts': ['Hoodie', 'Sweatshirt', 'Zip Hoodie'],
-  jackets: ['Bomber Jacket', 'Varsity Jacket', 'Track Jacket', 'Puffer'],
-  shirts: ['Shirt', 'Overshirt', 'Bowling Shirt'],
-  pants: ['Sweatpants', 'Cargo Pants', 'Track Pants'],
-  shorts: ['Shorts', 'Swim Shorts'],
-  knitwear: ['Knit Sweater', 'Cardigan'],
-  bags: ['Tote Bag', 'Crossbody Bag', 'Backpack'],
-  caps: ['Cap', 'Bucket Hat', 'Beanie'],
-  eyewear: ['Sunglasses'],
-  towels: ['Beach Towel'],
-  slides: ['Slides'],
+  't-shirts': ['Tişört', 'Basic Tişört'],
+  'hoodies-sweatshirts': ['Kapüşonlu Sweatshirt', 'Sweatshirt', 'Fermuarlı Kapüşonlu'],
+  jackets: ['Bomber Ceket', 'Kolej Ceket', 'Eşofman Ceketi', 'Şişme Mont'],
+  shirts: ['Gömlek', 'Overshirt', 'Bowling Gömlek'],
+  pants: ['Eşofman Altı', 'Kargo Pantolon', 'Track Pantolon'],
+  shorts: ['Şort', 'Deniz Şortu'],
+  knitwear: ['Triko Kazak', 'Hırka'],
+  bags: ['Tote Çanta', 'Çapraz Çanta', 'Sırt Çantası'],
+  caps: ['Şapka', 'Bucket Şapka', 'Bere'],
+  eyewear: ['Güneş Gözlüğü'],
+  towels: ['Plaj Havlusu'],
+  slides: ['Terlik'],
 }
 const priceRange: Record<string, [number, number]> = {
   't-shirts': [70, 140], 'hoodies-sweatshirts': [160, 290], jackets: [290, 650], shirts: [150, 260],
@@ -142,17 +151,19 @@ for (let i = 0; i < 120; i++) {
   const brand = isKids ? brands[7] : pick(brands.slice(0, 7))
   if (!brand) continue
   const gender: Gender = isKids ? 'kids' : accessorySlugs.has(category.slug) ? 'unisex' : pick(['men', 'women', 'unisex'] as const)
-  const name = `${pick(adjectives)} ${pick(motifs)} ${pick(nouns[category.slug] ?? ['Item'])}`
+  const name = `${pick(adjectives)} ${pick(motifs)} ${pick(nouns[category.slug] ?? ['Ürün'])}`
   const id = `p${String(i + 1).padStart(3, '0')}`
   const slug = `${slugify(name)}-${id}`
   const [min, max] = priceRange[category.slug] ?? [50, 100]
-  const price = Math.round((min + rand() * (max - min)) / 5) * 5
+  const priceEur = Math.round((min + rand() * (max - min)) / 5) * 5
   const onSale = rand() < 0.25
-  const compareAtPrice = onSale ? Math.round((price * (1.2 + rand() * 0.3)) / 5) * 5 : null
+  const compareAtEur = onSale ? Math.round((priceEur * (1.2 + rand() * 0.3)) / 5) * 5 : null
+  const price = priceEur * TRY_PER_EUR
+  const compareAtPrice = compareAtEur === null ? null : compareAtEur * TRY_PER_EUR
   const productColors = pickMany(colors, 1 + Math.floor(rand() * 3))
   const sizes: readonly string[] = isKids ? kidsSizes
     : category.slug === 'slides' ? slideSizes
-    : accessorySlugs.has(category.slug) ? ['One Size']
+    : accessorySlugs.has(category.slug) ? ['Tek Beden']
     : apparelSizes
   const variants: ProductVariant[] = []
   for (const color of productColors) {
@@ -174,17 +185,17 @@ for (let i = 0; i < 120; i++) {
     id,
     slug,
     name,
-    description: `${name} from the ${collection.name} collection. Made from soft, durable fabric with ${pick(['a relaxed', 'a regular', 'an oversized'])} fit. Sample product for an educational clone.`,
+    description: `${collection.name} koleksiyonundan ${name}. Yumuşak ve dayanıklı kumaştan, ${pick(['rahat', 'normal', 'oversize'])} kalıp. Eğitim amaçlı klon için örnek ürün.`,
     price,
     compareAtPrice,
-    currency: 'EUR',
+    currency: 'TRY',
     categoryIds,
     brandId: brand.id,
     brandName: brand.name,
     collectionIds: [collection.id],
     gender,
-    tags: [category.slug, gender, ...productColors.map((c) => c.toLowerCase())],
-    images: [1, 2, 3, 4].map((n) => img('product', `${id}-${n}`, `${name} view ${n}`)),
+    tags: [category.slug, gender, ...productColors.map((c) => c.toLocaleLowerCase('tr-TR'))],
+    images: [1, 2, 3, 4].map((n) => img('product', `${id}-${n}`, `${name} görsel ${n}`)),
     variants,
     rating: Math.round((3.5 + rand() * 1.5) * 10) / 10,
     reviewCount: Math.floor(rand() * 80),
@@ -194,19 +205,19 @@ for (let i = 0; i < 120; i++) {
 }
 
 const campaigns: Campaign[] = [
-  { id: 'camp-1', slug: 'winter-sale', title: 'Winter Sale', subtitle: 'Up to 40% off selected styles', discountPercent: 40, startsAt: '2026-12-01T00:00:00.000Z', endsAt: '2027-01-31T23:59:59.000Z', banner: img('banner', 'winter-sale', 'Winter sale') },
-  { id: 'camp-2', slug: 'free-shipping', title: 'Free Shipping', subtitle: 'On all orders over €100', discountPercent: 0, startsAt: '2026-01-01T00:00:00.000Z', endsAt: '2027-12-31T23:59:59.000Z', banner: img('banner', 'free-shipping', 'Free shipping') },
-  { id: 'camp-3', slug: 'new-year-drop', title: 'New Year Drop', subtitle: 'Limited pieces for the new year', discountPercent: 15, startsAt: '2026-12-20T00:00:00.000Z', endsAt: '2027-01-10T23:59:59.000Z', banner: img('banner', 'new-year-drop', 'New year drop') },
+  { id: 'camp-1', slug: 'winter-sale', title: 'Kış İndirimi', subtitle: 'Seçili ürünlerde %40\'a varan indirim', discountPercent: 40, startsAt: '2026-12-01T00:00:00.000Z', endsAt: '2027-01-31T23:59:59.000Z', banner: img('banner', 'winter-sale', 'Kış indirimi') },
+  { id: 'camp-2', slug: 'free-shipping', title: 'Ücretsiz Kargo', subtitle: '5.000 TL üzeri tüm siparişlerde', discountPercent: 0, startsAt: '2026-01-01T00:00:00.000Z', endsAt: '2027-12-31T23:59:59.000Z', banner: img('banner', 'free-shipping', 'Ücretsiz kargo') },
+  { id: 'camp-3', slug: 'new-year-drop', title: 'Yılbaşı Drop', subtitle: 'Yeni yıl için sınırlı sayıda parça', discountPercent: 15, startsAt: '2026-12-20T00:00:00.000Z', endsAt: '2027-01-10T23:59:59.000Z', banner: img('banner', 'new-year-drop', 'Yılbaşı drop') },
 ]
 
 const banners: Banner[] = [
-  { id: 'ban-1', title: 'Anatolian Dream', subtitle: 'The new season is here', ctaLabel: 'Shop now', ctaLink: '/collections/anatolian-dream', image: img('banner', 'hero-1', 'New season hero'), placement: 'hero' },
-  { id: 'ban-2', title: 'LB x Pixel Arcade', subtitle: 'A playful collaboration', ctaLabel: 'Discover', ctaLink: '/collabs/lb-x-pixel-arcade', image: img('banner', 'hero-2', 'Collaboration hero'), placement: 'hero' },
-  { id: 'ban-3', title: 'Winter Sale', subtitle: 'Up to 40% off', ctaLabel: 'Shop sale', ctaLink: '/sale', image: img('banner', 'hero-3', 'Sale hero'), placement: 'hero' },
-  { id: 'ban-4', title: 'Men', subtitle: 'Classics', ctaLabel: 'Shop men', ctaLink: '/collections/men', image: img('banner', 'promo-men', 'Men'), placement: 'promo' },
-  { id: 'ban-5', title: 'Women', subtitle: 'Classics', ctaLabel: 'Shop women', ctaLink: '/collections/women', image: img('banner', 'promo-women', 'Women'), placement: 'promo' },
-  { id: 'ban-6', title: 'Kids', subtitle: 'Classics', ctaLabel: 'Shop kids', ctaLink: '/collections/kids', image: img('banner', 'promo-kids', 'Kids'), placement: 'promo' },
-  { id: 'ban-7', title: 'Free delivery on all orders over €100', subtitle: '', ctaLabel: '', ctaLink: '/policies/shipping-policy', image: img('banner', 'strip', 'Announcement'), placement: 'strip' },
+  { id: 'ban-1', title: 'Anadolu Rüyası', subtitle: 'Yeni sezon geldi', ctaLabel: 'Alışverişe başla', ctaLink: '/collections/anatolian-dream', image: img('banner', 'hero-1', 'Yeni sezon'), placement: 'hero' },
+  { id: 'ban-2', title: 'LB x Pixel Arcade', subtitle: 'Eğlenceli bir iş birliği', ctaLabel: 'Keşfet', ctaLink: '/collabs/lb-x-pixel-arcade', image: img('banner', 'hero-2', 'İş birliği'), placement: 'hero' },
+  { id: 'ban-3', title: 'Kış İndirimi', subtitle: '%40\'a varan indirim', ctaLabel: 'İndirimi keşfet', ctaLink: '/sale', image: img('banner', 'hero-3', 'İndirim'), placement: 'hero' },
+  { id: 'ban-4', title: 'Erkek', subtitle: 'Klasikler', ctaLabel: 'Erkek ürünleri', ctaLink: '/collections/men', image: img('banner', 'promo-men', 'Erkek'), placement: 'promo' },
+  { id: 'ban-5', title: 'Kadın', subtitle: 'Klasikler', ctaLabel: 'Kadın ürünleri', ctaLink: '/collections/women', image: img('banner', 'promo-women', 'Kadın'), placement: 'promo' },
+  { id: 'ban-6', title: 'Çocuk', subtitle: 'Klasikler', ctaLabel: 'Çocuk ürünleri', ctaLink: '/collections/kids', image: img('banner', 'promo-kids', 'Çocuk'), placement: 'promo' },
+  { id: 'ban-7', title: '5.000 TL üzeri tüm siparişlerde ücretsiz kargo', subtitle: '', ctaLabel: '', ctaLink: '/policies/shipping-policy', image: img('banner', 'strip', 'Duyuru'), placement: 'strip' },
 ]
 
 mkdirSync(outDir, { recursive: true })

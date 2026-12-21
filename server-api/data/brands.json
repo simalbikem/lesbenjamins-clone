@@ -3,112 +3,112 @@
     "id": "brand-1",
     "slug": "lb-mainline",
     "name": "LB Mainline",
-    "description": "The core seasonal line with bold prints and oversized fits.",
+    "description": "Cesur baskılar ve oversize kalıplarla sezonun ana koleksiyonu.",
     "logo": {
       "url": "/images/brand/lb-mainline-logo.svg",
-      "alt": "LB Mainline logo"
+      "alt": "LB Mainline logosu"
     },
     "banner": {
       "url": "/images/banner/lb-mainline-banner.jpg",
-      "alt": "LB Mainline banner"
+      "alt": "LB Mainline afişi"
     }
   },
   {
     "id": "brand-2",
     "slug": "halo",
     "name": "Halo",
-    "description": "Premium pieces with clean silhouettes and soft fabrics.",
+    "description": "Sade siluetler ve yumuşak kumaşlarla premium parçalar.",
     "logo": {
       "url": "/images/brand/halo-logo.svg",
-      "alt": "Halo logo"
+      "alt": "Halo logosu"
     },
     "banner": {
       "url": "/images/banner/halo-banner.jpg",
-      "alt": "Halo banner"
+      "alt": "Halo afişi"
     }
   },
   {
     "id": "brand-3",
     "slug": "core",
     "name": "Core",
-    "description": "Everyday staples built to last.",
+    "description": "Uzun ömürlü, her gün giyilecek temel parçalar.",
     "logo": {
       "url": "/images/brand/core-logo.svg",
-      "alt": "Core logo"
+      "alt": "Core logosu"
     },
     "banner": {
       "url": "/images/banner/core-banner.jpg",
-      "alt": "Core banner"
+      "alt": "Core afişi"
     }
   },
   {
     "id": "brand-4",
     "slug": "essentials",
     "name": "Essentials",
-    "description": "Minimal basics in neutral colors.",
+    "description": "Nötr renklerde minimal basic parçalar.",
     "logo": {
       "url": "/images/brand/essentials-logo.svg",
-      "alt": "Essentials logo"
+      "alt": "Essentials logosu"
     },
     "banner": {
       "url": "/images/banner/essentials-banner.jpg",
-      "alt": "Essentials banner"
+      "alt": "Essentials afişi"
     }
   },
   {
     "id": "brand-5",
     "slug": "lb-x-orbit-motors",
     "name": "LB x Orbit Motors",
-    "description": "A fictional motorsport collaboration.",
+    "description": "Hayali bir motor sporları iş birliği.",
     "logo": {
       "url": "/images/brand/lb-x-orbit-motors-logo.svg",
-      "alt": "LB x Orbit Motors logo"
+      "alt": "LB x Orbit Motors logosu"
     },
     "banner": {
       "url": "/images/banner/lb-x-orbit-motors-banner.jpg",
-      "alt": "LB x Orbit Motors banner"
+      "alt": "LB x Orbit Motors afişi"
     }
   },
   {
     "id": "brand-6",
     "slug": "lb-x-pixel-arcade",
     "name": "LB x Pixel Arcade",
-    "description": "A fictional gaming collaboration with retro graphics.",
+    "description": "Retro grafiklerle hayali bir oyun iş birliği.",
     "logo": {
       "url": "/images/brand/lb-x-pixel-arcade-logo.svg",
-      "alt": "LB x Pixel Arcade logo"
+      "alt": "LB x Pixel Arcade logosu"
     },
     "banner": {
       "url": "/images/banner/lb-x-pixel-arcade-banner.jpg",
-      "alt": "LB x Pixel Arcade banner"
+      "alt": "LB x Pixel Arcade afişi"
     }
   },
   {
     "id": "brand-7",
     "slug": "lb-x-atlas-surf",
     "name": "LB x Atlas Surf",
-    "description": "A fictional surf collaboration for summer.",
+    "description": "Yaz için hayali bir sörf iş birliği.",
     "logo": {
       "url": "/images/brand/lb-x-atlas-surf-logo.svg",
-      "alt": "LB x Atlas Surf logo"
+      "alt": "LB x Atlas Surf logosu"
     },
     "banner": {
       "url": "/images/banner/lb-x-atlas-surf-banner.jpg",
-      "alt": "LB x Atlas Surf banner"
+      "alt": "LB x Atlas Surf afişi"
     }
   },
   {
     "id": "brand-8",
     "slug": "lb-kids",
     "name": "LB Kids",
-    "description": "Mini versions of the bestsellers.",
+    "description": "En çok satanların çocuk versiyonları.",
     "logo": {
       "url": "/images/brand/lb-kids-logo.svg",
-      "alt": "LB Kids logo"
+      "alt": "LB Kids logosu"
     },
     "banner": {
       "url": "/images/banner/lb-kids-banner.jpg",
-      "alt": "LB Kids banner"
+      "alt": "LB Kids afişi"
     }
   }
 ]

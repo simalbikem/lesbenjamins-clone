@@ -2,40 +2,40 @@
   {
     "id": "camp-1",
     "slug": "winter-sale",
-    "title": "Winter Sale",
-    "subtitle": "Up to 40% off selected styles",
+    "title": "Kış İndirimi",
+    "subtitle": "Seçili ürünlerde %40'a varan indirim",
     "discountPercent": 40,
     "startsAt": "2026-12-01T00:00:00.000Z",
     "endsAt": "2027-01-31T23:59:59.000Z",
     "banner": {
       "url": "/images/banner/winter-sale.jpg",
-      "alt": "Winter sale"
+      "alt": "Kış indirimi"
     }
   },
   {
     "id": "camp-2",
     "slug": "free-shipping",
-    "title": "Free Shipping",
-    "subtitle": "On all orders over €100",
+    "title": "Ücretsiz Kargo",
+    "subtitle": "5.000 TL üzeri tüm siparişlerde",
     "discountPercent": 0,
     "startsAt": "2026-01-01T00:00:00.000Z",
     "endsAt": "2027-12-31T23:59:59.000Z",
     "banner": {
       "url": "/images/banner/free-shipping.jpg",
-      "alt": "Free shipping"
+      "alt": "Ücretsiz kargo"
     }
   },
   {
     "id": "camp-3",
     "slug": "new-year-drop",
-    "title": "New Year Drop",
-    "subtitle": "Limited pieces for the new year",
+    "title": "Yılbaşı Drop",
+    "subtitle": "Yeni yıl için sınırlı sayıda parça",
     "discountPercent": 15,
     "startsAt": "2026-12-20T00:00:00.000Z",
     "endsAt": "2027-01-10T23:59:59.000Z",
     "banner": {
       "url": "/images/banner/new-year-drop.jpg",
-      "alt": "New year drop"
+      "alt": "Yılbaşı drop"
     }
   }
 ]

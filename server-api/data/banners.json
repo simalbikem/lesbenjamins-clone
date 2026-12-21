@@ -1,85 +1,85 @@
 [
   {
     "id": "ban-1",
-    "title": "Anatolian Dream",
-    "subtitle": "The new season is here",
-    "ctaLabel": "Shop now",
+    "title": "Anadolu Rüyası",
+    "subtitle": "Yeni sezon geldi",
+    "ctaLabel": "Alışverişe başla",
     "ctaLink": "/collections/anatolian-dream",
     "image": {
       "url": "/images/banner/hero-1.jpg",
-      "alt": "New season hero"
+      "alt": "Yeni sezon"
     },
     "placement": "hero"
   },
   {
     "id": "ban-2",
     "title": "LB x Pixel Arcade",
-    "subtitle": "A playful collaboration",
-    "ctaLabel": "Discover",
+    "subtitle": "Eğlenceli bir iş birliği",
+    "ctaLabel": "Keşfet",
     "ctaLink": "/collabs/lb-x-pixel-arcade",
     "image": {
       "url": "/images/banner/hero-2.jpg",
-      "alt": "Collaboration hero"
+      "alt": "İş birliği"
     },
     "placement": "hero"
   },
   {
     "id": "ban-3",
-    "title": "Winter Sale",
-    "subtitle": "Up to 40% off",
-    "ctaLabel": "Shop sale",
+    "title": "Kış İndirimi",
+    "subtitle": "%40'a varan indirim",
+    "ctaLabel": "İndirimi keşfet",
     "ctaLink": "/sale",
     "image": {
       "url": "/images/banner/hero-3.jpg",
-      "alt": "Sale hero"
+      "alt": "İndirim"
     },
     "placement": "hero"
   },
   {
     "id": "ban-4",
-    "title": "Men",
-    "subtitle": "Classics",
-    "ctaLabel": "Shop men",
+    "title": "Erkek",
+    "subtitle": "Klasikler",
+    "ctaLabel": "Erkek ürünleri",
     "ctaLink": "/collections/men",
     "image": {
       "url": "/images/banner/promo-men.jpg",
-      "alt": "Men"
+      "alt": "Erkek"
     },
     "placement": "promo"
   },
   {
     "id": "ban-5",
-    "title": "Women",
-    "subtitle": "Classics",
-    "ctaLabel": "Shop women",
+    "title": "Kadın",
+    "subtitle": "Klasikler",
+    "ctaLabel": "Kadın ürünleri",
     "ctaLink": "/collections/women",
     "image": {
       "url": "/images/banner/promo-women.jpg",
-      "alt": "Women"
+      "alt": "Kadın"
     },
     "placement": "promo"
   },
   {
     "id": "ban-6",
-    "title": "Kids",
-    "subtitle": "Classics",
-    "ctaLabel": "Shop kids",
+    "title": "Çocuk",
+    "subtitle": "Klasikler",
+    "ctaLabel": "Çocuk ürünleri",
     "ctaLink": "/collections/kids",
     "image": {
       "url": "/images/banner/promo-kids.jpg",
-      "alt": "Kids"
+      "alt": "Çocuk"
     },
     "placement": "promo"
   },
   {
     "id": "ban-7",
-    "title": "Free delivery on all orders over €100",
+    "title": "5.000 TL üzeri tüm siparişlerde ücretsiz kargo",
     "subtitle": "",
     "ctaLabel": "",
     "ctaLink": "/policies/shipping-policy",
     "image": {
       "url": "/images/banner/strip.jpg",
-      "alt": "Announcement"
+      "alt": "Duyuru"
     },
     "placement": "strip"
   }
