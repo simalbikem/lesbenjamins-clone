@@ -15,9 +15,6 @@ That gives more than the required 15 pages and a good set of modals and drawers.
 Nuxt 3 · Vue 3 (`<script setup lang="ts">`) · TypeScript strict · Pinia · SSR / SSG / CSR via
 `routeRules` · Express 5 API on local JSON · Firebase Auth + Firestore · Atomic Design
 
-The store UI is in Turkish and prices are in Turkish lira (sample prices). Code, comments and
-commit messages are in English.
-
 ## Getting started
 
 ```bash
@@ -170,7 +167,6 @@ client (`<ClientOnly>` or `onMounted`) so the server HTML always matches the fir
 | 24 | `/pages/faq` | SSG | default |
 | 25 | `/policies/[slug]` | SSG | default |
 | 26 | 404 (any unknown path) | SSR | default |
-| 27 | General error | n/a | default |
 
 Files, middleware, modals and drawers are listed in [docs/page-inventory.md](docs/page-inventory.md).
 
@@ -181,4 +177,3 @@ Files, middleware, modals and drawers are listed in [docs/page-inventory.md](doc
 - The country / currency selector in the footer is display only.
 - Product `rating` and `reviewCount` come from the sample data and are not recalculated from Firestore reviews.
 - Google sign in (optional in the brief) is not implemented.
-- Demo video and the short report are produced by the student.
